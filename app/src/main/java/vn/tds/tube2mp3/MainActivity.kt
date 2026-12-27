@@ -9,12 +9,13 @@ import androidx.activity.viewModels
 
 class MainActivity : ComponentActivity() {
     private val model: MainViewModel by viewModels()
+    private val player: PlayerModel by viewModels()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         if (savedInstanceState == null) receive(intent)
-        setContent { AppTheme { MainScreen(model) } }
+        setContent { AppTheme { MainScreen(model, player) } }
     }
 
     override fun onNewIntent(intent: Intent) {

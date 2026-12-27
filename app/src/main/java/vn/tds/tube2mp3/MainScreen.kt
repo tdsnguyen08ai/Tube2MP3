@@ -3,7 +3,6 @@ package vn.tds.tube2mp3
 import android.Manifest
 import android.content.ClipboardManager
 import android.content.Context
-import android.content.Intent
 import android.content.pm.PackageManager
 import android.os.Build
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -11,23 +10,17 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
-import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.FilterChip
@@ -49,7 +42,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
-import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -88,12 +80,13 @@ fun AppTheme(content: @Composable () -> Unit) =
     MaterialTheme(colorScheme = if (isSystemInDarkTheme()) Dark else Light, content = content)
 
 @Composable
-fun MainScreen(model: MainViewModel) {
+fun MainScreen(model: MainViewModel, player: PlayerModel) {
     val ui by model.ui.collectAsStateWithLifecycle()
     val job by model.job.collectAsStateWithLifecycle()
     var tab by rememberSaveable { mutableIntStateOf(0) }
+    var playerOpen by rememberSaveable { mutableStateOf(false) }
 
-    Scaffold { inset ->
+    Scaffold(bottomBar = { MiniPlayer(player) { playerOpen = true } }) { inset ->
         Column(Modifier.fillMaxSize().padding(inset)) {
             Label(
                 "Tube2MP3",
@@ -104,12 +97,13 @@ fun MainScreen(model: MainViewModel) {
             TabRow(selectedTabIndex = tab) {
                 Tab(tab == 0, { tab = 0 }, text = { Label("Chuyển đổi") })
                 Tab(tab == 1, { tab = 1 }, text = {
-                    Label(if (ui.tracks.isEmpty()) "Đã tải" else "Đã tải (${ui.tracks.size})")
+                    Label(if (ui.tracks.isEmpty()) "Nghe nhạc" else "Nghe nhạc (${ui.tracks.size})")
                 })
             }
-            if (tab == 0) ConvertTab(ui, job, model) { tab = 1 } else TracksTab(ui, model)
+            if (tab == 0) ConvertTab(ui, job, model) { tab = 1 } else LibraryTab(ui.tracks, model, player)
         }
     }
+    if (playerOpen) PlayerScreen(player) { playerOpen = false }
 }
 
 @Composable
@@ -271,65 +265,6 @@ private fun EngineRow(ui: UiState, busy: Boolean, onUpdate: () -> Unit) {
     }
 }
 
-@Composable
-private fun TracksTab(ui: UiState, model: MainViewModel) {
-    val context = LocalContext.current
-    var deleting by remember { mutableStateOf<Track?>(null) }
-
-    if (ui.tracks.isEmpty()) {
-        Box(Modifier.fillMaxSize().padding(32.dp), contentAlignment = Alignment.Center) {
-            Label("Chưa có file nào. File tải xong sẽ nằm ở đây.",
-                color = MaterialTheme.colorScheme.onSurfaceVariant)
-        }
-    } else {
-        LazyColumn(Modifier.fillMaxSize()) {
-            items(ui.tracks, key = { it.uri.toString() }) { track ->
-                val playing = ui.playing == track.uri
-                Row(
-                    Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 8.dp),
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    IconButton({ model.toggle(track) }) {
-                        Icon(
-                            painterResource(if (playing) R.drawable.ic_stop else R.drawable.ic_play),
-                            if (playing) "Dừng" else "Nghe",
-                            tint = MaterialTheme.colorScheme.primary
-                        )
-                    }
-                    Column(Modifier.weight(1f)) {
-                        Label(track.name, maxLines = 2, overflow = TextOverflow.Ellipsis)
-                        Label(
-                            "${Text.duration(track.seconds)} · ${megabytes(track.bytes)}",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                    }
-                    IconButton({ share(context, track) }) {
-                        Icon(painterResource(R.drawable.ic_share), "Chia sẻ")
-                    }
-                    IconButton({ deleting = track }) {
-                        Icon(painterResource(R.drawable.ic_delete), "Xóa")
-                    }
-                }
-                HorizontalDivider()
-            }
-            item { Spacer(Modifier.height(24.dp)) }
-        }
-    }
-
-    deleting?.let { track ->
-        AlertDialog(
-            onDismissRequest = { deleting = null },
-            title = { Label("Xóa file này?") },
-            text = { Label("\"${track.name}\" sẽ bị xóa khỏi máy.") },
-            confirmButton = {
-                TextButton({ model.delete(track); deleting = null }) { Label("Xóa") }
-            },
-            dismissButton = { TextButton({ deleting = null }) { Label("Giữ lại") } }
-        )
-    }
-}
-
 private fun neededPermissions(): List<String> = when {
     Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU -> listOf(Manifest.permission.POST_NOTIFICATIONS)
     Build.VERSION.SDK_INT <= Build.VERSION_CODES.P -> listOf(Manifest.permission.WRITE_EXTERNAL_STORAGE)
@@ -341,15 +276,3 @@ private fun clipboardText(context: Context): String {
     return if (clip == null || clip.itemCount == 0) "" else clip.getItemAt(0).coerceToText(context).toString()
 }
 
-private fun megabytes(bytes: Long): String {
-    val tenths = bytes * 10 / (1024 * 1024)
-    return "${tenths / 10},${tenths % 10} MB"
-}
-
-private fun share(context: Context, track: Track) {
-    val send = Intent(Intent.ACTION_SEND)
-        .setType("audio/mpeg")
-        .putExtra(Intent.EXTRA_STREAM, track.uri)
-        .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
-    context.startActivity(Intent.createChooser(send, "Chia sẻ MP3"))
-}

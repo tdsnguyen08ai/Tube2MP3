@@ -4,6 +4,7 @@ import android.annotation.SuppressLint
 import android.app.Notification
 import android.app.PendingIntent
 import android.app.Service
+import android.content.ContentUris
 import android.content.Context
 import android.content.Intent
 import android.content.pm.ServiceInfo
@@ -105,7 +106,12 @@ class DownloadService : Service() {
             }
             if (cancelled) throw YoutubeDL.CanceledException()
             report(video, null, "Đang lưu vào máy")
-            Library.save(this, file, video.title)
+            val saved = Library.save(this, file, video.title)
+            val drive = Drive.state.value
+            if (saved != null && drive.connected && drive.auto) runCatching {
+                val id = ContentUris.parseId(saved)
+                Drive.enqueue(Library.list(this).filter { ContentUris.parseId(it.uri) == id })
+            }
             _state.value = Job.Done(video)
             finishNotification("Đã lưu vào Music/Tube2MP3", video.title)
         } catch (e: Exception) {

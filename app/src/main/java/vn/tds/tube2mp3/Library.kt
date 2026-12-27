@@ -13,7 +13,17 @@ import java.io.File
 import java.io.IOException
 import kotlin.coroutines.resume
 
-data class Track(val uri: Uri, val name: String, val seconds: Long, val bytes: Long, val path: String?)
+data class Track(
+    val uri: Uri,
+    val name: String,
+    val artist: String,
+    val seconds: Long,
+    val bytes: Long,
+    val path: String?
+) {
+    /** Dùng để nhớ bài nào đã lên Drive. */
+    val key get() = "$name|$bytes"
+}
 
 /** Lưu, liệt kê và xóa MP3 trong Music/Tube2MP3. */
 @Suppress("DEPRECATION")
@@ -25,12 +35,12 @@ object Library {
         Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_MUSIC), FOLDER
     )
 
-    suspend fun save(context: Context, source: File, title: String) {
+    suspend fun save(context: Context, source: File, title: String): Uri? {
         val name = Text.safeFileName(title)
-        if (scoped) saveScoped(context, source, name) else saveLegacy(context, source, name)
+        return if (scoped) saveScoped(context, source, name) else saveLegacy(context, source, name)
     }
 
-    private fun saveScoped(context: Context, source: File, name: String) {
+    private fun saveScoped(context: Context, source: File, name: String): Uri {
         val resolver = context.contentResolver
         val values = ContentValues().apply {
             put(MediaStore.MediaColumns.DISPLAY_NAME, "$name.mp3")
@@ -45,13 +55,14 @@ object Library {
             output.use { out -> source.inputStream().use { it.copyTo(out) } }
             val publish = ContentValues().apply { put(MediaStore.MediaColumns.IS_PENDING, 0) }
             resolver.update(uri, publish, null, null)
+            return uri
         } catch (e: Exception) {
             resolver.delete(uri, null, null)
             throw e
         }
     }
 
-    private suspend fun saveLegacy(context: Context, source: File, name: String) {
+    private suspend fun saveLegacy(context: Context, source: File, name: String): Uri? {
         val dir = legacyDir()
         if (!dir.exists() && !dir.mkdirs()) throw UserError("App chưa có quyền lưu file vào máy.")
         var target = File(dir, "$name.mp3")
@@ -63,10 +74,10 @@ object Library {
             target.delete()
             throw e
         }
-        suspendCancellableCoroutine<Unit> { done ->
+        return suspendCancellableCoroutine { done ->
             MediaScannerConnection.scanFile(
                 context, arrayOf(target.absolutePath), arrayOf("audio/mpeg")
-            ) { _, _ -> if (done.isActive) done.resume(Unit) }
+            ) { _, uri -> if (done.isActive) done.resume(uri) }
         }
     }
 
@@ -78,7 +89,8 @@ object Library {
             MediaStore.MediaColumns.DISPLAY_NAME,
             MediaStore.Audio.Media.DURATION,
             MediaStore.MediaColumns.SIZE,
-            MediaStore.MediaColumns.DATA
+            MediaStore.MediaColumns.DATA,
+            MediaStore.Audio.Media.ARTIST
         )
         val base = MediaStore.Audio.Media.EXTERNAL_CONTENT_URI
         val tracks = mutableListOf<Track>()
@@ -90,6 +102,7 @@ object Library {
                 tracks += Track(
                     uri = ContentUris.withAppendedId(base, c.getLong(0)),
                     name = c.getString(1).orEmpty().removeSuffix(".mp3"),
+                    artist = c.getString(5).orEmpty().takeIf { it != MediaStore.UNKNOWN_STRING }.orEmpty(),
                     seconds = c.getLong(2) / 1000,
                     bytes = c.getLong(3),
                     path = c.getString(4)

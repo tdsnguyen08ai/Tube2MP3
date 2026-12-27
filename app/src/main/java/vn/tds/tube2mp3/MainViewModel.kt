@@ -2,8 +2,6 @@ package vn.tds.tube2mp3
 
 import android.app.Application
 import android.content.Context
-import android.media.MediaPlayer
-import android.net.Uri
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import com.yausername.youtubedl_android.YoutubeDL
@@ -24,8 +22,7 @@ data class UiState(
     val updating: Boolean = false,
     val updateNote: String? = null,
     val version: String? = null,
-    val tracks: List<Track> = emptyList(),
-    val playing: Uri? = null
+    val tracks: List<Track> = emptyList()
 )
 
 class MainViewModel(private val app: Application) : AndroidViewModel(app) {
@@ -34,7 +31,6 @@ class MainViewModel(private val app: Application) : AndroidViewModel(app) {
     val ui = _ui.asStateFlow()
     val job = DownloadService.state
 
-    private var player: MediaPlayer? = null
     private var requested: String? = null
 
     init {
@@ -136,35 +132,10 @@ class MainViewModel(private val app: Application) : AndroidViewModel(app) {
         }
     }
 
-    fun toggle(track: Track) {
-        val same = _ui.value.playing == track.uri
-        stopPlayback()
-        if (same) return
-        runCatching {
-            player = MediaPlayer().apply {
-                setDataSource(app, track.uri)
-                setOnPreparedListener { it.start() }
-                setOnCompletionListener { stopPlayback() }
-                setOnErrorListener { _, _, _ -> stopPlayback(); true }
-                prepareAsync()
-            }
-            _ui.update { it.copy(playing = track.uri) }
-        }.onFailure { stopPlayback() }
-    }
-
-    private fun stopPlayback() {
-        player?.release()
-        player = null
-        _ui.update { it.copy(playing = null) }
-    }
-
     fun delete(track: Track) {
-        if (_ui.value.playing == track.uri) stopPlayback()
         viewModelScope.launch {
             withContext(Dispatchers.IO) { runCatching { Library.delete(app, track) } }
             refresh()
         }
     }
-
-    override fun onCleared() { player?.release() }
 }
