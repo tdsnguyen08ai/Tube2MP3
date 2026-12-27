@@ -1,7 +1,11 @@
 name: Build APK
 on:
   push:
+    branches: [main]
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
@@ -31,3 +35,13 @@ jobs:
           name: Tube2MP3-chua-ky
           path: out/
           if-no-files-found: error
+      # Nhánh tạm để lấy APK về ký, xóa được sau khi lấy xong.
+      - name: Đặt APK chưa ký vào nhánh apk-build
+        run: |
+          cd out
+          sha256sum *.apk apksigner.jar > SHA256SUMS
+          for f in *.apk; do split -b 45m "$f" "$f.part-"; rm "$f"; done
+          git init -q -b apk-build
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Unsigned APK from run $GITHUB_RUN_NUMBER"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" apk-build
