@@ -1,0 +1,19 @@
+x86_64
+
+Serving...
+Performing Incremental Install
+Failure [INSTALL_FAILED_NO_MATCHING_ABIS: INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res=-113]
+Performing Streamed Install
+adb: failed to install test.apk: Failure [INSTALL_FAILED_NO_MATCHING_ABIS: INSTALL_FAILED_NO_MATCHING_ABIS: Failed to extract native libraries, res=-113]
+
+
+start: Mon, Dec 28 | Gmail | Photos | YouTube | Phone | Messages | Chrome | Gmail
+KHONG THAY: Tìm trên YouTube hoặc dán link
+KHONG THAY: Tải xuống
+download ok: False
+downloads: Mon, Dec 28 | Gmail | Photos | YouTube | Phone | Messages | Chrome | Gmail
+KHONG THAY: Nghe nhạc
+library: Mon, Dec 28 | Gmail | Photos | YouTube | Phone | Messages | Chrome | Gmail
+KHONG THAY: Phát
+share: Mon, Dec 28 | Gmail | Photos | YouTube | Phone | Messages | Chrome | Gmail
+no crash
