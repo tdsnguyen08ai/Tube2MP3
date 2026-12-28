@@ -51,6 +51,13 @@ def wait(seconds, *needles):
 say(adb("shell", "getprop", "ro.product.cpu.abilist"))
 say(adb("install", "-r", "test.apk"))
 adb("shell", "pm", "grant", PKG, "android.permission.POST_NOTIFICATIONS")
+adb("shell", "pm", "grant", PKG, "android.permission.WRITE_EXTERNAL_STORAGE")
+# Android 9: đặt sẵn hai bài để thử phần nghe nhạc kể cả khi YouTube chặn máy của GitHub.
+adb("shell", "mkdir", "-p", "/sdcard/Music/Tube2MP3")
+for name in ("bai-thu", "bai-hai"):
+    adb("push", f"{name}.mp3", f"/sdcard/Music/Tube2MP3/{name}.mp3")
+    adb("shell", "am", "broadcast", "-a", "android.intent.action.MEDIA_SCANNER_SCAN_FILE",
+        "-d", f"file:///sdcard/Music/Tube2MP3/{name}.mp3")
 adb("logcat", "-c")
 adb("shell", "am", "start", "-W", "-n", f"{PKG}/.MainActivity")
 time.sleep(25)

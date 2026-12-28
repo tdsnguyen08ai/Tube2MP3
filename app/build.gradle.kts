@@ -7,6 +7,9 @@ plugins {
 // Khóa ký không nằm trong repository. Không có khóa thì build ra APK chưa ký.
 val keyFile = rootProject.file("signing/tube2mp3.p12")
 
+// -Psmoke: thêm chip x86_64 để chạy trên máy ảo khi kiểm tra, không dùng cho bản giao.
+val smoke = project.hasProperty("smoke")
+
 android {
     namespace = "vn.tds.tube2mp3"
     compileSdk = 35
@@ -42,6 +45,7 @@ android {
         isEnable = true
         reset()
         include("arm64-v8a", "armeabi-v7a")
+        if (smoke) include("x86_64")
         isUniversalApk = true
     }
 
@@ -49,7 +53,8 @@ android {
         // Bắt buộc: Python, FFmpeg, QuickJS phải được giải nén ra máy mới chạy được.
         jniLibs {
             useLegacyPackaging = true
-            excludes += setOf("lib/x86/**", "lib/x86_64/**")
+            excludes += "lib/x86/**"
+            if (!smoke) excludes += "lib/x86_64/**"
         }
         resources.excludes += setOf("META-INF/DEPENDENCIES", "META-INF/LICENSE*", "META-INF/NOTICE*")
     }
