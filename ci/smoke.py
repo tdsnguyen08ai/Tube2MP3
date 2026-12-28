@@ -30,7 +30,7 @@ def nodes():
         return []
     # Android hướng dẫn cách thoát toàn màn hình ở lần đầu, che mất app.
     for n in found:
-        if n.get("text", "").upper() == "GOT IT":
+        if n.get("text", "").upper() in ("GOT IT", "WAIT"):
             press(n)
             return nodes()
     return found
@@ -64,13 +64,17 @@ def wait(seconds, *needles):
 say(adb("shell", "getprop", "ro.product.cpu.abilist"))
 say(adb("install", "-r", "test.apk"))
 adb("shell", "pm", "grant", PKG, "android.permission.POST_NOTIFICATIONS")
-adb("shell", "pm", "grant", PKG, "android.permission.WRITE_EXTERNAL_STORAGE")
+for name in ("READ", "WRITE"):
+    adb("shell", "pm", "grant", PKG, f"android.permission.{name}_EXTERNAL_STORAGE")
 # Android 9: đặt sẵn hai bài để thử phần nghe nhạc kể cả khi YouTube chặn máy của GitHub.
 adb("shell", "mkdir", "-p", "/sdcard/Music/Tube2MP3")
 for name in ("bai-thu", "bai-hai"):
     adb("push", f"{name}.mp3", f"/sdcard/Music/Tube2MP3/{name}.mp3")
     adb("shell", "am", "broadcast", "-a", "android.intent.action.MEDIA_SCANNER_SCAN_FILE",
         "-d", f"file:///storage/emulated/0/Music/Tube2MP3/{name}.mp3")
+time.sleep(5)
+say("media: " + adb("shell", "content", "query", "--uri", "content://media/external/audio/media",
+                    "--projection", "_display_name:_data:duration")[:1500])
 adb("logcat", "-c")
 adb("shell", "am", "start", "-W", "-n", f"{PKG}/.MainActivity")
 time.sleep(25)
