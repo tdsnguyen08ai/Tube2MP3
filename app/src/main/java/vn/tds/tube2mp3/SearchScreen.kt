@@ -29,6 +29,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.style.TextOverflow
@@ -39,8 +40,10 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 fun SearchTab(model: SearchModel, context: VideoContext, updating: Boolean) {
     val s by model.state.collectAsStateWithLifecycle()
     val focus = LocalFocusManager.current
+    val keyboard = LocalSoftwareKeyboardController.current
     fun go(text: String) {
         focus.clearFocus()
+        keyboard?.hide()
         val id = Text.videoId(text)
         if (id != null) context.open(Video(id, "", "", 0)) else model.search(text)
     }
@@ -82,7 +85,8 @@ private fun Results(s: SearchState, model: SearchModel, context: VideoContext, u
     }
     LazyColumn(Modifier.fillMaxSize(), state = list) {
         items(shown, key = { it.id }) { VideoRow(it, context) }
-        item(key = "end") {
+        // Đổi khóa khi có kết quả đầu tiên, để danh sách không bám theo dòng cuối mà trôi xuống.
+        item(key = if (shown.isEmpty()) "first" else "end") {
             when {
                 s.error != null -> ErrorBlock(s.error, model::retry)
                 !s.end -> {

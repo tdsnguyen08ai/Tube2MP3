@@ -1,5 +1,6 @@
 """Mở app trên máy ảo, bấm qua các màn hình, chụp lại và ghi log lỗi."""
 import re, subprocess, time
+import xml.etree.ElementTree as ET
 
 PKG = "vn.tds.tube2mp3"
 report = open("smoke/report.txt", "w")
@@ -20,23 +21,35 @@ def screen():
     adb("shell", "uiautomator", "dump", "/sdcard/ui.xml")
     return adb("shell", "cat", "/sdcard/ui.xml")
 
+def nodes():
+    raw = screen()
+    start = raw.find("<?xml")
+    try:
+        found = list(ET.fromstring(raw[start:raw.rindex(">") + 1].encode()).iter("node"))
+    except (ET.ParseError, ValueError):
+        return []
+    # Android hướng dẫn cách thoát toàn màn hình ở lần đầu, che mất app.
+    for n in found:
+        if n.get("text", "").upper() == "GOT IT":
+            press(n)
+            return nodes()
+    return found
+
+def press(node):
+    a, b, c, d = map(int, re.findall(r"-?\d+", node.get("bounds")))
+    adb("shell", "input", "tap", str((a + c) // 2), str((b + d) // 2))
+    time.sleep(2)
+
 def texts():
-    return [t for t in re.findall(r' text="([^"]+)"', screen())]
+    return [n.get("text") for n in nodes() if n.get("text")]
 
 def tap(label, exact=True, index=0):
-    found = []
-    for node in re.findall(r"<node [^>]+>", screen()):
-        for attr in ("text", "content-desc"):
-            value = re.search(rf' {attr}="([^"]*)"', node).group(1)
-            if value == label if exact else label in value:
-                found.append(list(map(int, re.findall(r"\d+", re.search(r'bounds="([^"]+)"', node).group(1)))))
-                break
+    found = [n for n in nodes() if any(
+        (n.get(k, "") == label) if exact else (label in n.get(k, "")) for k in ("text", "content-desc"))]
     if len(found) <= index:
         say(f"KHONG THAY: {label}")
         return False
-    a, b, c, d = found[index]
-    adb("shell", "input", "tap", str((a + c) // 2), str((b + d) // 2))
-    time.sleep(2)
+    press(found[index])
     return True
 
 def wait(seconds, *needles):
@@ -76,7 +89,8 @@ if tap("Tìm trên YouTube hoặc dán link"):
         say("watch: " + " | ".join(texts()))
         tap("Lưu xem sau")
         tap("Tải MP3")
-        time.sleep(5)
+        time.sleep(20)
+        shot("3b-phat")
         if tap("Toàn màn hình", exact=True):
             time.sleep(4); shot("4-ngang")
             adb("shell", "input", "keyevent", "4"); time.sleep(4)
