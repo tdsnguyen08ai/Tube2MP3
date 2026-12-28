@@ -72,6 +72,8 @@ jobs:
       - name: Build bản chạy thử, ký tạm và kiểm tra yt-dlp
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          mkdir -p ci/assets
+          ffmpeg -v error -f lavfi -i "sine=frequency=520:duration=200" -metadata artist="Kênh thử" ci/assets/smoke.mp3
           gradle assembleRelease -Psmoke -q
           mkdir -p smoke
           ffmpeg -v error -f lavfi -i "sine=frequency=440:duration=60" -metadata title="Bài thử" -metadata artist="Kênh thử" bai-thu.mp3

@@ -34,7 +34,8 @@ class VideoContext(
     val open: (Video) -> Unit,
     val download: (Video) -> Unit,
     val cancel: (Video) -> Unit,
-    val listen: (Track) -> Unit
+    val listen: (Track) -> Unit,
+    val background: (Video) -> Unit
 )
 
 @Composable

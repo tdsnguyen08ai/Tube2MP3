@@ -31,7 +31,10 @@ data class Playing(
     val repeat: Int = Player.REPEAT_MODE_OFF,
     val speed: Float = 1f,
     val error: String? = null
-)
+) {
+    /** Mã video đang chờ tải để nghe nền. */
+    val waitingFor get() = uri?.takeIf { it.startsWith(Awaiting.PREFIX) }?.removePrefix(Awaiting.PREFIX)
+}
 
 /** Cầu nối giữa giao diện và PlaybackService. */
 class PlayerModel(app: Application) : AndroidViewModel(app) {
@@ -91,30 +94,52 @@ class PlayerModel(app: Application) : AndroidViewModel(app) {
         if (same && !previewing && c.playerError == null) toggle() else start(tracks, track)
     }
 
-    fun start(tracks: List<Track>, track: Track) {
+    fun start(tracks: List<Track>, track: Track, positionMs: Long = 0) {
         val c = controller ?: return
+        stopWaiting()
         previewing = false
-        c.setMediaItems(tracks.map { item(it).build() }, tracks.indexOf(track).coerceAtLeast(0), 0)
+        c.setMediaItems(tracks.map { trackItem(it).build() }, tracks.indexOf(track).coerceAtLeast(0), positionMs)
         c.prepare()
         c.play()
+    }
+
+    /** Giữ chỗ cho video đang tải; PlaybackService tự phát khi tải xong. */
+    fun waitFor(video: Video, startMs: Long) {
+        val c = controller ?: return
+        stopWaiting()
+        previewing = false
+        if (PlaybackService.sleep.value == Sleep.EndOfTrack) PlaybackService.sleep.value = Sleep.Off
+        val wait = Awaiting(video, startMs, c.repeatMode)
+        c.setMediaItem(
+            MediaItem.Builder().setMediaId(wait.mediaId).setMediaMetadata(
+                MediaMetadata.Builder().setTitle(video.title).setArtist("Đang tải để nghe nền").build()
+            ).build()
+        )
+        c.repeatMode = Player.REPEAT_MODE_ONE
+        c.prepare()
+        c.play()
+        PlaybackService.awaiting.value = wait
+    }
+
+    private fun stopWaiting() {
+        val wait = PlaybackService.awaiting.value ?: return
+        PlaybackService.awaiting.value = null
+        controller?.repeatMode = wait.repeat
     }
 
     /** Nghe thử một đoạn trước khi cắt. */
     fun preview(track: Track, startMs: Long, endMs: Long) {
         val c = controller ?: return
+        stopWaiting()
         previewing = true
         val clip = MediaItem.ClippingConfiguration.Builder()
             .setStartPositionMs(startMs).setEndPositionMs(endMs).build()
-        c.setMediaItem(item(track).setClippingConfiguration(clip).build())
+        c.setMediaItem(trackItem(track).setClippingConfiguration(clip).build())
         c.prepare()
         c.play()
     }
 
     fun endPreview() { if (previewing) close() }
-
-    private fun item(track: Track) = MediaItem.Builder()
-        .setMediaId(track.uri.toString())
-        .setMediaMetadata(MediaMetadata.Builder().setTitle(track.name).setArtist(track.artist).build())
 
     fun pause() { controller?.pause() }
 
@@ -152,6 +177,7 @@ class PlayerModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun close() {
+        stopWaiting()
         previewing = false
         PlaybackService.sleep.value = Sleep.Off
         controller?.run { stop(); clearMediaItems() }

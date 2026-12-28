@@ -25,6 +25,9 @@ class WatchModel : ViewModel() {
     val state = _state.asStateFlow()
     private var job: Job? = null
 
+    /** Vị trí đang xem, để nghe nền tiếp từ đúng đoạn đó. */
+    var positionMs = 0L
+
     fun open(video: Video) = show(_state.value.stack.filterNot { it.id == video.id } + video)
 
     fun back() {
@@ -42,6 +45,7 @@ class WatchModel : ViewModel() {
     private fun show(stack: List<Video>) {
         val video = stack.lastOrNull() ?: return
         job?.cancel()
+        if (video.id != _state.value.video?.id) positionMs = 0
         _state.value = WatchState(stack, infoLoading = true, relatedLoading = true)
         job = viewModelScope.launch {
             launch {

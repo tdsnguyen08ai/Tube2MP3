@@ -120,7 +120,9 @@ fun WatchScreen(state: WatchState, model: WatchModel, videos: VideoContext, onPl
                 val code = problem
                 if (code == null) {
                     key(video.id, reload) {
-                        YouTubePlayer(video.id, Modifier.fillMaxSize(), { problem = it }, onPlaying)
+                        YouTubePlayer(video.id, Modifier.fillMaxSize(), { problem = it }, onPlaying) {
+                            model.positionMs = it
+                        }
                     }
                 } else {
                     PlayerProblem(code, { openYouTube(context, video) }) {
@@ -185,7 +187,17 @@ private fun Details(
                     Label(line.joinToString(" · "), color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
                 // Mở từ link mà chưa đọc được tên thì chưa cho tải, vì chưa biết đặt tên file là gì.
-                if (video.title.isNotBlank()) DownloadControl(video, videos)
+                if (video.title.isNotBlank()) {
+                    if (!video.live) {
+                        Button({ videos.background(video) }, Modifier.fillMaxWidth()) { Label("Nghe nền") }
+                        Label(
+                            "Tải MP3 rồi tự phát tiếp từ đoạn đang xem. Tắt màn hình vẫn nghe được.",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                    DownloadControl(video, videos)
+                }
                 Row(
                     Modifier.horizontalScroll(rememberScrollState()),
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
@@ -245,8 +257,12 @@ private fun HideSystemBars(hide: Boolean) {
     }
 }
 
-/** Nhận tin từ trang chứa trình phát. Trang chỉ gửi được mã lỗi và tín hiệu đang phát. */
-private class Bridge(private val onError: (Int) -> Unit, private val onPlaying: () -> Unit) {
+/** Nhận tin từ trang chứa trình phát. Trang chỉ gửi được mã lỗi, tín hiệu đang phát và vị trí đang xem. */
+private class Bridge(
+    private val onError: (Int) -> Unit,
+    private val onPlaying: () -> Unit,
+    private val onTime: (Long) -> Unit
+) {
     private val main = Handler(Looper.getMainLooper())
 
     @JavascriptInterface
@@ -254,11 +270,21 @@ private class Bridge(private val onError: (Int) -> Unit, private val onPlaying: 
 
     @JavascriptInterface
     fun playing() { main.post { onPlaying() } }
+
+    @JavascriptInterface
+    fun time(seconds: Double) { main.post { onTime((seconds * 1000).toLong()) } }
 }
 
 @SuppressLint("SetJavaScriptEnabled")
 @Composable
-private fun YouTubePlayer(id: String, modifier: Modifier, onError: (Int) -> Unit, onPlaying: () -> Unit) {
+private fun YouTubePlayer(
+    id: String,
+    modifier: Modifier,
+    onError: (Int) -> Unit,
+    onPlaying: () -> Unit,
+    onTime: (Long) -> Unit
+) {
+    val time by rememberUpdatedState(onTime)
     val error by rememberUpdatedState(onError)
     val playing by rememberUpdatedState(onPlaying)
     var web by remember { mutableStateOf<WebView?>(null) }
@@ -291,7 +317,7 @@ private fun YouTubePlayer(id: String, modifier: Modifier, onError: (Int) -> Unit
                 settings.javaScriptEnabled = true
                 settings.domStorageEnabled = true
                 settings.mediaPlaybackRequiresUserGesture = false
-                addJavascriptInterface(Bridge({ error(it) }, { playing() }), "App")
+                addJavascriptInterface(Bridge({ error(it) }, { playing() }, { time(it) }), "App")
                 webViewClient = object : WebViewClient() {
                     // Link trong trình phát mở ra ngoài, không thay trang của trình phát.
                     override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
@@ -321,6 +347,7 @@ private fun page(id: String) = """
 <script>
 var player, ready=false;
 setTimeout(function(){if(!ready)App.error(-1)},20000);
+setInterval(function(){if(ready&&player.getCurrentTime)App.time(player.getCurrentTime()||0)},1000);
 function onYouTubeIframeAPIReady(){
   player=new YT.Player('p',{width:'100%',height:'100%',videoId:'$id',
     playerVars:{playsinline:1,autoplay:1,fs:0,rel:0,hl:'vi',origin:'$ORIGIN'},

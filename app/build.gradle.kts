@@ -20,7 +20,8 @@ android {
         targetSdk = 35
         // Mỗi lần build trên GitHub có số phiên bản cao hơn, nên cài đè được.
         versionCode = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInt()
-        versionName = "1.2.$versionCode"
+        versionName = "1.3.$versionCode"
+        buildConfigField("boolean", "SMOKE", smoke.toString())
     }
 
     signingConfigs {
@@ -64,7 +65,11 @@ android {
         targetCompatibility = JavaVersion.VERSION_17
     }
     kotlinOptions { jvmTarget = "17" }
-    buildFeatures { compose = true }
+    buildFeatures {
+        compose = true
+        buildConfig = true
+    }
+    if (smoke) sourceSets.getByName("main").assets.srcDir(rootProject.file("ci/assets"))
     lint { checkReleaseBuilds = false }
 }
 

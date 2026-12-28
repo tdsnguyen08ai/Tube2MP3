@@ -107,18 +107,33 @@ fun MainScreen(model: MainViewModel, player: PlayerModel, search: SearchModel, w
         tracks = ui.tracks,
         downloads = downloads,
         open = watch::open,
-        download = download,
+        download = { download(it) {} },
         cancel = { Downloads.cancel(it.id) },
         listen = { track ->
             watch.close()
             player.start(ui.tracks, track)
+        },
+        background = { video ->
+            val position = watch.positionMs
+            val track = saved.trackOf(video, ui.tracks)
+            if (track != null) {
+                watch.close()
+                player.start(listOf(track), track, position)
+                playerOpen = true
+            } else {
+                download(video) {
+                    watch.close()
+                    player.waitFor(video, position)
+                    playerOpen = true
+                }
+            }
         }
     )
 
     Scaffold(
         bottomBar = {
             Column {
-                MiniPlayer(player) { playerOpen = true }
+                MiniPlayer(player, downloads) { playerOpen = true }
                 NavigationBar {
                     destinations.forEachIndexed { index, item ->
                         NavigationBarItem(
@@ -159,14 +174,14 @@ fun MainScreen(model: MainViewModel, player: PlayerModel, search: SearchModel, w
         LaunchedEffect(Unit) { player.pause() }
         WatchScreen(watching, watch, context, onPlaying = player::pause)
     }
-    if (playerOpen) PlayerScreen(player) { playerOpen = false }
+    if (playerOpen) PlayerScreen(player, downloads) { playerOpen = false }
 }
 
-/** Xin quyền cần thiết rồi mới đưa video vào hàng chờ tải. */
+/** Xin quyền cần thiết, đưa video vào hàng chờ tải, rồi chạy tiếp phần theo sau. */
 @Composable
-private fun rememberDownloader(model: MainViewModel): (Video) -> Unit {
+private fun rememberDownloader(model: MainViewModel): (Video, () -> Unit) -> Unit {
     val context = LocalContext.current
-    var pending by remember { mutableStateOf<Video?>(null) }
+    var pending by remember { mutableStateOf<(() -> Unit)?>(null) }
     val permissions = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestMultiplePermissions()
     ) { result ->
@@ -174,18 +189,22 @@ private fun rememberDownloader(model: MainViewModel): (Video) -> Unit {
         if (result[Manifest.permission.WRITE_EXTERNAL_STORAGE] == false) {
             Toast.makeText(context, "App cần quyền lưu file để tải nhạc.", Toast.LENGTH_LONG).show()
         } else {
-            pending?.let(model::download)
+            pending?.invoke()
         }
         pending = null
     }
-    return { video ->
+    return { video, then ->
+        val run = {
+            model.download(video)
+            then()
+        }
         val missing = neededPermissions().filter {
             ContextCompat.checkSelfPermission(context, it) != PackageManager.PERMISSION_GRANTED
         }
         if (missing.isEmpty()) {
-            model.download(video)
+            run()
         } else {
-            pending = video
+            pending = run
             permissions.launch(missing.toTypedArray())
         }
     }

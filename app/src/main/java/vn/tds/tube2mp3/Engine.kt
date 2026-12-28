@@ -231,6 +231,7 @@ object Engine {
                 .addOption("--convert-thumbnails", "jpg")
                 .addOption("-o", File(dir, "audio.%(ext)s").absolutePath)
             val result = File(dir, "audio.mp3")
+            if (BuildConfig.SMOKE) return@withPermit sample(result, isCancelled)
             try {
                 YoutubeDL.execute(request, processId, { percent: Float, _: Long, line: String ->
                     onLine(percent, line)
@@ -247,6 +248,16 @@ object Engine {
             if (result.length() == 0L) throw UserError("Không tạo được file MP3. Hãy thử lại.")
             result
         }
+    }
+
+    /** Chỉ có trong bản chạy thử trên GitHub, nơi YouTube chặn tải: giả một lượt tải 20 giây. */
+    private fun sample(result: File, isCancelled: () -> Boolean): File {
+        repeat(20) {
+            if (isCancelled()) throw YoutubeDL.CanceledException()
+            Thread.sleep(1000)
+        }
+        app.assets.open("smoke.mp3").use { from -> result.outputStream().use { from.copyTo(it) } }
+        return result
     }
 
     fun cancel(processId: String) { YoutubeDL.destroyProcessById(processId) }

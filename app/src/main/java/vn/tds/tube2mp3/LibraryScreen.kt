@@ -414,8 +414,15 @@ private fun DriveCard(drive: DriveState, tracks: List<Track>) {
     }
 }
 
+private fun progress(id: String, downloads: List<Download>): String =
+    when (val status = downloads.find { it.video.id == id }?.status) {
+        is Status.Running -> status.percent?.let { "${status.step} $it%" } ?: status.step
+        is Status.Waiting -> "Đang chờ tải"
+        else -> "Đang chuẩn bị phát"
+    }
+
 @Composable
-fun MiniPlayer(player: PlayerModel, onOpen: () -> Unit) {
+fun MiniPlayer(player: PlayerModel, downloads: List<Download>, onOpen: () -> Unit) {
     val s by player.state.collectAsStateWithLifecycle()
     if (s.uri == null) return
     Surface(color = MaterialTheme.colorScheme.secondaryContainer) {
@@ -430,7 +437,8 @@ fun MiniPlayer(player: PlayerModel, onOpen: () -> Unit) {
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 Cover(s.cover, Modifier.size(44.dp), 8.dp)
-                Label(s.title, Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis)
+                val title = s.waitingFor?.let { "${progress(it, downloads)} · ${s.title}" } ?: s.title
+                Label(title, Modifier.weight(1f), maxLines = 1, overflow = TextOverflow.Ellipsis)
                 IconButton(player::toggle) {
                     Icon(
                         painterResource(if (s.isPlaying) R.drawable.ic_pause else R.drawable.ic_play),
@@ -445,7 +453,7 @@ fun MiniPlayer(player: PlayerModel, onOpen: () -> Unit) {
 }
 
 @Composable
-fun PlayerScreen(player: PlayerModel, onClose: () -> Unit) {
+fun PlayerScreen(player: PlayerModel, downloads: List<Download>, onClose: () -> Unit) {
     val s by player.state.collectAsStateWithLifecycle()
     BackHandler(onBack = onClose)
     var dragging by remember { mutableStateOf<Float?>(null) }
@@ -467,6 +475,21 @@ fun PlayerScreen(player: PlayerModel, onClose: () -> Unit) {
                 s.title, style = MaterialTheme.typography.titleLarge, textAlign = TextAlign.Center,
                 maxLines = 3, overflow = TextOverflow.Ellipsis
             )
+            val waiting = s.waitingFor
+            if (waiting != null) {
+                Label("${progress(waiting, downloads)}…")
+                LinearProgressIndicator(Modifier.fillMaxWidth())
+                Label(
+                    "Nhạc sẽ tự phát khi tải xong. Bạn có thể tắt màn hình ngay bây giờ.",
+                    textAlign = TextAlign.Center, color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                OutlinedButton({
+                    player.close()
+                    Downloads.cancel(waiting)
+                    onClose()
+                }) { Label("Hủy") }
+                return@Column
+            }
             Label(s.artist, color = MaterialTheme.colorScheme.onSurfaceVariant)
             Column(Modifier.fillMaxWidth()) {
                 Slider(
