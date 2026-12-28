@@ -91,17 +91,18 @@ if tap("Phát"):
     tap("Tên playlist"); adb("shell", "input", "text", "Running"); shot("12-playlist")
     adb("shell", "input", "keyevent", "4"); time.sleep(2); say("dialog: " + " | ".join(texts())); tap("Tạo"); shot("12a-tao-xong")
     say("created: " + " | ".join(texts()))
-    tap("Thêm"); tap("Thêm vào playlist"); tap("Running"); time.sleep(1)
-    tap("Thêm", index=1); tap("Thêm vào playlist"); tap("Running", index=1); time.sleep(1)
-    tap("Running"); tap("Sắp xếp"); shot("12b-sap-xep"); say("playlist: " + " | ".join(texts()))
+    for row in (0, 1):
+        tap("Thêm", index=row); tap("Thêm vào playlist"); tap("Running"); time.sleep(1)
+    tap("Running"); time.sleep(1); tap("Sắp xếp"); shot("12b-sap-xep"); say("playlist: " + " | ".join(texts()))
     tap("Đưa xuống"); time.sleep(1); shot("12c-doi-cho"); say("swapped: " + " | ".join(texts()))
     tap("Tất cả (3)")
-    if tap("Tạm dừng", index=0) or True:
-        nodes_now = [n for n in nodes() if n.get("text") == "Bài thử" or n.get("text") == "bai-thu"]
-        if nodes_now:
-            press(nodes_now[-1]); time.sleep(2); shot("12d-trinh-phat")
-            tap("Tốc độ 1x"); tap("1,5x"); tap("Hẹn giờ tắt"); tap("15 phút"); time.sleep(2)
-            shot("12e-toc-do"); say("player: " + " | ".join(texts())); tap("Thu nhỏ")
+    # Thanh nhạc nhỏ là dòng tên bài nằm thấp nhất.
+    names = [n for n in nodes() if n.get("text", "").startswith("bai-")]
+    if names:
+        press(max(names, key=lambda n: int(re.findall(r"\d+", n.get("bounds"))[1])))
+        time.sleep(1); shot("12d-trinh-phat")
+        tap("Tốc độ 1x"); tap("1,5x"); tap("Hẹn giờ tắt"); tap("15 phút"); time.sleep(2)
+        shot("12e-toc-do"); say("player: " + " | ".join(texts())); tap("Thu nhỏ")
     tap("Tắt nhạc")
 tap("Tìm kiếm")
 if tap("Tìm trên YouTube hoặc dán link"):
