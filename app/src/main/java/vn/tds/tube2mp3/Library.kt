@@ -40,12 +40,17 @@ object Library {
         return if (scoped) saveScoped(context, source, name) else saveLegacy(context, source, name)
     }
 
-    private fun saveScoped(context: Context, source: File, name: String): Uri {
+    private fun saveScoped(
+        context: Context,
+        source: File,
+        name: String,
+        folder: String = "${Environment.DIRECTORY_MUSIC}/$FOLDER"
+    ): Uri {
         val resolver = context.contentResolver
         val values = ContentValues().apply {
             put(MediaStore.MediaColumns.DISPLAY_NAME, "$name.mp3")
             put(MediaStore.MediaColumns.MIME_TYPE, "audio/mpeg")
-            put(MediaStore.MediaColumns.RELATIVE_PATH, "${Environment.DIRECTORY_MUSIC}/$FOLDER")
+            put(MediaStore.MediaColumns.RELATIVE_PATH, folder)
             put(MediaStore.MediaColumns.IS_PENDING, 1)
         }
         val collection = MediaStore.Audio.Media.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
@@ -62,8 +67,12 @@ object Library {
         }
     }
 
-    private suspend fun saveLegacy(context: Context, source: File, name: String): Uri? {
-        val dir = legacyDir()
+    private suspend fun saveLegacy(
+        context: Context,
+        source: File,
+        name: String,
+        dir: File = legacyDir()
+    ): Uri? {
         if (!dir.exists() && !dir.mkdirs()) throw UserError("App chưa có quyền lưu file vào máy.")
         var target = File(dir, "$name.mp3")
         var n = 1
@@ -78,6 +87,19 @@ object Library {
             MediaScannerConnection.scanFile(
                 context, arrayOf(target.absolutePath), arrayOf("audio/mpeg")
             ) { _, uri -> if (done.isActive) done.resume(uri) }
+        }
+    }
+
+    /** Thêm một bản vào thư mục nhạc chuông để chọn được trong Cài đặt của máy. */
+    suspend fun saveRingtone(context: Context, source: File, title: String) {
+        val name = Text.safeFileName(title)
+        if (scoped) {
+            saveScoped(context, source, name, Environment.DIRECTORY_RINGTONES)
+        } else {
+            saveLegacy(
+                context, source, name,
+                Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_RINGTONES)
+            )
         }
     }
 

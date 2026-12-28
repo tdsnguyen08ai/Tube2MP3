@@ -5,6 +5,7 @@ import android.content.ClipboardManager
 import android.content.Context
 import android.content.pm.PackageManager
 import android.os.Build
+import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
@@ -17,32 +18,34 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Badge
+import androidx.compose.material3.BadgedBox
 import androidx.compose.material3.Button
-import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Tab
-import androidx.compose.material3.TabRow
 import androidx.compose.material3.Text as Label
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -79,122 +82,187 @@ private val Dark = darkColorScheme(
 fun AppTheme(content: @Composable () -> Unit) =
     MaterialTheme(colorScheme = if (isSystemInDarkTheme()) Dark else Light, content = content)
 
-@Composable
-fun MainScreen(model: MainViewModel, player: PlayerModel) {
-    val ui by model.ui.collectAsStateWithLifecycle()
-    val job by model.job.collectAsStateWithLifecycle()
-    var tab by rememberSaveable { mutableIntStateOf(0) }
-    var playerOpen by rememberSaveable { mutableStateOf(false) }
+private class Destination(val label: String, val icon: Int)
 
-    Scaffold(bottomBar = { MiniPlayer(player) { playerOpen = true } }) { inset ->
+private val destinations = listOf(
+    Destination("Tìm kiếm", R.drawable.ic_search),
+    Destination("Tải xuống", R.drawable.ic_download),
+    Destination("Nghe nhạc", R.drawable.ic_note)
+)
+
+@Composable
+fun MainScreen(model: MainViewModel, player: PlayerModel, search: SearchModel, watch: WatchModel) {
+    val ui by model.ui.collectAsStateWithLifecycle()
+    val saved by Store.state.collectAsStateWithLifecycle()
+    val downloads by Downloads.items.collectAsStateWithLifecycle()
+    val watching by watch.state.collectAsStateWithLifecycle()
+    var playerOpen by rememberSaveable { mutableStateOf(false) }
+    val download = rememberDownloader(model)
+    val context = VideoContext(
+        saved = saved,
+        tracks = ui.tracks,
+        downloads = downloads,
+        open = watch::open,
+        download = download,
+        cancel = { Downloads.cancel(it.id) },
+        listen = { track ->
+            watch.close()
+            player.start(ui.tracks, track)
+        }
+    )
+
+    Scaffold(
+        bottomBar = {
+            Column {
+                MiniPlayer(player) { playerOpen = true }
+                NavigationBar {
+                    destinations.forEachIndexed { index, item ->
+                        NavigationBarItem(
+                            selected = ui.tab == index,
+                            onClick = { model.tab(index) },
+                            icon = {
+                                val active = downloads.count { it.active }
+                                BadgedBox({ if (index == 1 && active > 0) Badge { Label("$active") } }) {
+                                    Icon(painterResource(item.icon), null)
+                                }
+                            },
+                            label = { Label(item.label) }
+                        )
+                    }
+                }
+            }
+        }
+    ) { inset ->
         Column(Modifier.fillMaxSize().padding(inset)) {
             Label(
                 "Tube2MP3",
-                Modifier.padding(start = 20.dp, top = 16.dp, bottom = 8.dp),
+                Modifier.padding(start = 16.dp, top = 12.dp, bottom = 4.dp),
                 style = MaterialTheme.typography.headlineSmall,
                 fontWeight = FontWeight.Bold
             )
-            TabRow(selectedTabIndex = tab) {
-                Tab(tab == 0, { tab = 0 }, text = { Label("Chuyển đổi") })
-                Tab(tab == 1, { tab = 1 }, text = {
-                    Label(if (ui.tracks.isEmpty()) "Nghe nhạc" else "Nghe nhạc (${ui.tracks.size})")
-                })
+            // Giữ vị trí cuộn của từng tab khi chuyển qua lại.
+            val holder = rememberSaveableStateHolder()
+            holder.SaveableStateProvider(ui.tab) {
+                when (ui.tab) {
+                    0 -> SearchTab(search, context, ui.updating)
+                    1 -> DownloadTab(ui, model, context)
+                    else -> LibraryTab(ui, saved, model, player)
+                }
             }
-            if (tab == 0) ConvertTab(ui, job, model) { tab = 1 } else LibraryTab(ui.tracks, model, player)
         }
+    }
+    if (watching.video != null) {
+        LaunchedEffect(Unit) { player.pause() }
+        WatchScreen(watching, watch, context, onPlaying = player::pause)
     }
     if (playerOpen) PlayerScreen(player) { playerOpen = false }
 }
 
+/** Xin quyền cần thiết rồi mới đưa video vào hàng chờ tải. */
 @Composable
-private fun ConvertTab(ui: UiState, job: Job, model: MainViewModel, openTracks: () -> Unit) {
+private fun rememberDownloader(model: MainViewModel): (Video) -> Unit {
     val context = LocalContext.current
+    var pending by remember { mutableStateOf<Video?>(null) }
     val permissions = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestMultiplePermissions()
     ) { result ->
         // Từ chối thông báo vẫn tải được; từ chối quyền lưu file (Android 9 trở xuống) thì không.
         if (result[Manifest.permission.WRITE_EXTERNAL_STORAGE] == false) {
-            model.showError("App cần quyền lưu file để tải nhạc. Hãy cấp quyền rồi thử lại.")
+            Toast.makeText(context, "App cần quyền lưu file để tải nhạc.", Toast.LENGTH_LONG).show()
         } else {
-            model.download()
+            pending?.let(model::download)
         }
+        pending = null
     }
-    fun startDownload() {
+    return { video ->
         val missing = neededPermissions().filter {
             ContextCompat.checkSelfPermission(context, it) != PackageManager.PERMISSION_GRANTED
         }
-        if (missing.isEmpty()) model.download() else permissions.launch(missing.toTypedArray())
+        if (missing.isEmpty()) {
+            model.download(video)
+        } else {
+            pending = video
+            permissions.launch(missing.toTypedArray())
+        }
     }
+}
 
+@Composable
+private fun DownloadTab(ui: UiState, model: MainViewModel, videos: VideoContext) {
+    val context = LocalContext.current
     Column(
-        Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(20.dp),
+        Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
-        val running = job as? Job.Running
-        if (running != null) {
-            VideoCard(running.video)
-            Progress(running, model::cancel)
-        } else {
-            OutlinedTextField(
-                value = ui.link,
-                onValueChange = model::setLink,
-                modifier = Modifier.fillMaxWidth(),
-                label = { Label("Link YouTube") },
-                singleLine = true,
-                trailingIcon = {
-                    if (ui.link.isNotEmpty()) IconButton(model::startOver) {
-                        Icon(painterResource(R.drawable.ic_clear), "Xóa link")
-                    }
+        OutlinedTextField(
+            value = ui.link,
+            onValueChange = model::setLink,
+            modifier = Modifier.fillMaxWidth(),
+            label = { Label("Link YouTube") },
+            singleLine = true,
+            trailingIcon = {
+                if (ui.link.isNotEmpty()) IconButton(model::startOver) {
+                    Icon(painterResource(R.drawable.ic_clear), "Xóa link")
                 }
+            }
+        )
+        if (ui.link.isEmpty()) {
+            Button(
+                { model.submit(clipboardText(context)) },
+                Modifier.fillMaxWidth().heightIn(min = 52.dp)
+            ) { Label("Dán link") }
+            Label(
+                "Hoặc trong app YouTube, bấm Chia sẻ rồi chọn Tube2MP3.",
+                color = MaterialTheme.colorScheme.onSurfaceVariant
             )
-            if (ui.link.isEmpty()) {
-                Button(
-                    { model.submit(clipboardText(context)) },
-                    Modifier.fillMaxWidth().heightIn(min = 52.dp)
-                ) { Label("Dán link") }
-                Label(
-                    "Hoặc trong app YouTube, bấm Chia sẻ rồi chọn Tube2MP3.",
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                )
-            }
-            if (ui.loading) {
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(12.dp)
-                ) {
-                    CircularProgressIndicator(Modifier.size(24.dp), strokeWidth = 3.dp)
-                    Label(if (ui.updating) "Đang chuẩn bị bộ tải…" else "Đang đọc thông tin video…")
-                }
-            }
-            ui.error?.let { message ->
-                Label(message, color = MaterialTheme.colorScheme.error)
-                if (Text.videoId(ui.link) != null && ui.video == null && !ui.loading) {
-                    OutlinedButton(model::retry) { Label("Thử lại") }
-                }
-            }
-            ui.video?.let { video ->
-                VideoCard(video)
-                when (job) {
-                    is Job.Done -> {
-                        Label("Đã lưu vào Music/Tube2MP3.", fontWeight = FontWeight.SemiBold)
-                        Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-                            Button(openTracks) { Label("Nghe file") }
-                            OutlinedButton(model::startOver) { Label("Tải video khác") }
-                        }
-                    }
-                    else -> {
-                        if (job is Job.Failed) Label(job.message, color = MaterialTheme.colorScheme.error)
-                        Quality(ui.kbps, model::setKbps)
-                        Button(
-                            { startDownload() },
-                            Modifier.fillMaxWidth().heightIn(min = 52.dp)
-                        ) { Label("Tải MP3") }
-                    }
-                }
+        }
+        if (ui.loading) {
+            Loading(if (ui.updating) "Đang chuẩn bị bộ tải…" else "Đang đọc thông tin video…")
+        }
+        ui.error?.let { message ->
+            Label(message, color = MaterialTheme.colorScheme.error)
+            if (Text.videoId(ui.link) != null && ui.video == null && !ui.loading) {
+                OutlinedButton(model::retry) { Label("Thử lại") }
             }
         }
-        HorizontalDivider(Modifier.padding(top = 8.dp))
-        EngineRow(ui, busy = running != null || ui.loading, onUpdate = model::updateEngine)
+        ui.video?.let { video ->
+            VideoCard(video)
+            DownloadControl(video, videos)
+        }
+        Quality(ui.kbps, model::setKbps)
+        if (videos.downloads.isNotEmpty()) {
+            HorizontalDivider()
+            Queue(videos)
+        }
+        HorizontalDivider()
+        EngineRow(ui, busy = videos.downloads.any { it.active } || ui.loading, onUpdate = model::updateEngine)
+    }
+}
+
+@Composable
+private fun Queue(videos: VideoContext) {
+    Row(verticalAlignment = Alignment.CenterVertically) {
+        val active = videos.downloads.count { it.active }
+        Label(
+            if (active > 0) "Đang tải ($active)" else "Vừa tải",
+            Modifier.weight(1f), style = MaterialTheme.typography.titleMedium
+        )
+        if (videos.downloads.any { !it.active }) {
+            TextButton({ Downloads.clearFinished() }) { Label("Dọn danh sách") }
+        }
+    }
+    videos.downloads.forEach { item ->
+        Column {
+            Label(item.video.title, maxLines = 2, overflow = TextOverflow.Ellipsis)
+            val status = item.status
+            if (status is Status.Running) {
+                val percent = status.percent
+                val bar = Modifier.fillMaxWidth().padding(top = 8.dp)
+                if (percent == null) LinearProgressIndicator(bar)
+                else LinearProgressIndicator({ percent / 100f }, bar)
+            }
+            DownloadControl(item.video, videos)
+        }
     }
 }
 
@@ -226,26 +294,12 @@ private fun VideoCard(video: Video) {
 @Composable
 private fun Quality(selected: Int, onSelect: (Int) -> Unit) {
     Column {
-        Label("Chất lượng", style = MaterialTheme.typography.labelLarge)
+        Label("Chất lượng MP3", style = MaterialTheme.typography.labelLarge)
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             listOf(128, 192, 320).forEach { kbps ->
                 FilterChip(selected == kbps, { onSelect(kbps) }, label = { Label("$kbps kbps") })
             }
         }
-    }
-}
-
-@Composable
-private fun Progress(job: Job.Running, onCancel: () -> Unit) {
-    val percent = job.percent
-    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Label(if (percent == null) "${job.step}…" else "${job.step} $percent%")
-        if (percent == null) {
-            LinearProgressIndicator(Modifier.fillMaxWidth())
-        } else {
-            LinearProgressIndicator({ percent / 100f }, Modifier.fillMaxWidth())
-        }
-        OutlinedButton(onCancel, Modifier.fillMaxWidth().heightIn(min = 48.dp)) { Label("Hủy") }
     }
 }
 

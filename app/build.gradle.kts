@@ -17,7 +17,7 @@ android {
         targetSdk = 35
         // Mỗi lần build trên GitHub có số phiên bản cao hơn, nên cài đè được.
         versionCode = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInt()
-        versionName = "1.1.$versionCode"
+        versionName = "1.2.$versionCode"
     }
 
     signingConfigs {
@@ -89,4 +89,5 @@ dependencies {
     implementation("androidx.work:work-runtime-ktx:2.9.1")
 
     testImplementation("junit:junit:4.13.2")
+    testImplementation("org.json:json:20240303")
 }

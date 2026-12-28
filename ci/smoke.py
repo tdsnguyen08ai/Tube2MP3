@@ -1,0 +1,96 @@
+"""Mở app trên máy ảo, bấm qua các màn hình, chụp lại và ghi log lỗi."""
+import re, subprocess, time
+
+PKG = "vn.tds.tube2mp3"
+report = open("smoke/report.txt", "w")
+
+def say(text):
+    print(text, flush=True)
+    report.write(text + "\n")
+    report.flush()
+
+def adb(*args, binary=False):
+    out = subprocess.run(["adb", *args], capture_output=True, timeout=180)
+    return out.stdout if binary else (out.stdout + out.stderr).decode(errors="replace")
+
+def shot(name):
+    open(f"smoke/{name}.png", "wb").write(adb("exec-out", "screencap", "-p", binary=True))
+
+def screen():
+    adb("shell", "uiautomator", "dump", "/sdcard/ui.xml")
+    return adb("shell", "cat", "/sdcard/ui.xml")
+
+def texts():
+    return [t for t in re.findall(r' text="([^"]+)"', screen())]
+
+def tap(label, exact=True, index=0):
+    found = []
+    for node in re.findall(r"<node [^>]+>", screen()):
+        for attr in ("text", "content-desc"):
+            value = re.search(rf' {attr}="([^"]*)"', node).group(1)
+            if value == label if exact else label in value:
+                found.append(list(map(int, re.findall(r"\d+", re.search(r'bounds="([^"]+)"', node).group(1)))))
+                break
+    if len(found) <= index:
+        say(f"KHONG THAY: {label}")
+        return False
+    a, b, c, d = found[index]
+    adb("shell", "input", "tap", str((a + c) // 2), str((b + d) // 2))
+    time.sleep(2)
+    return True
+
+def wait(seconds, *needles):
+    end = time.time() + seconds
+    while time.time() < end:
+        now = " | ".join(texts())
+        if any(n in now for n in needles):
+            return True
+        time.sleep(3)
+    return False
+
+say(adb("shell", "getprop", "ro.product.cpu.abilist"))
+say(adb("install", "-r", "test.apk"))
+adb("shell", "pm", "grant", PKG, "android.permission.POST_NOTIFICATIONS")
+adb("logcat", "-c")
+adb("shell", "am", "start", "-W", "-n", f"{PKG}/.MainActivity")
+time.sleep(25)
+shot("1-tim-kiem")
+say("start: " + " | ".join(texts()))
+if tap("Tìm trên YouTube hoặc dán link"):
+    adb("shell", "input", "text", "blender%sopen%smovie")
+    adb("shell", "input", "keyevent", "66")
+    say("search ok: %s" % wait(120, "lượt xem", "Thử lại"))
+    shot("2-ket-qua")
+    say("results: " + " | ".join(texts()))
+    tap("5-20 phút"); time.sleep(5); shot("2b-loc"); tap("Tất cả")
+    if tap("lượt xem", exact=False):
+        time.sleep(30)
+        shot("3-xem")
+        say("watch: " + " | ".join(texts()))
+        tap("Lưu xem sau")
+        tap("Tải MP3")
+        time.sleep(5)
+        if tap("Toàn màn hình", exact=True):
+            time.sleep(4); shot("4-ngang")
+            adb("shell", "input", "keyevent", "4"); time.sleep(4)
+        shot("5-xem-doc")
+        adb("shell", "input", "keyevent", "4"); time.sleep(2)
+tap("Tải xuống"); time.sleep(2); shot("6-tai-xuong")
+say("download ok: %s" % wait(240, "Đã tải", "Thử tải lại"))
+shot("7-tai-xong"); say("downloads: " + " | ".join(texts()))
+tap("Nghe nhạc"); time.sleep(2); shot("8-nghe-nhac"); say("library: " + " | ".join(texts()))
+if tap("Phát"):
+    time.sleep(6); shot("9-dang-phat")
+    if tap("Thêm"):
+        shot("9b-menu"); tap("Cắt đoạn làm nhạc chuông"); time.sleep(2); shot("10-cat")
+        tap("Cắt và lưu"); say("cut ok: %s" % wait(90, "Đã lưu", "Không cắt")); shot("11-cat-xong")
+        say("cut: " + " | ".join(texts())); tap("Đóng")
+    tap("Tạo playlist"); time.sleep(1); shot("12-playlist"); tap("Hủy")
+adb("shell", "am", "start", "-a", "android.intent.action.SEND", "-t", "text/plain",
+    "--es", "android.intent.extra.TEXT", "https://youtu.be/aqz-KE-bpKQ", "-n", f"{PKG}/.MainActivity")
+time.sleep(25); shot("13-chia-se"); say("share: " + " | ".join(texts()))
+adb("shell", "cmd", "uimode", "night", "yes"); time.sleep(4); shot("14-toi")
+log = adb("logcat", "-d")
+open("smoke/logcat.txt", "w").write("\n".join(
+    l for l in log.splitlines() if re.search(r"AndroidRuntime|FATAL|tube2mp3|chromium|libpython|linker", l))[-200000:])
+say("CRASH" if "FATAL EXCEPTION" in log and PKG in log.split("FATAL EXCEPTION", 1)[1][:400] else "no crash")

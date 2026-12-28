@@ -2,6 +2,7 @@ package vn.tds.tube2mp3
 
 import android.app.Application
 import android.content.ComponentName
+import android.os.SystemClock
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
@@ -28,6 +29,7 @@ data class Playing(
     val duration: Long = 0,
     val shuffle: Boolean = false,
     val repeat: Int = Player.REPEAT_MODE_OFF,
+    val speed: Float = 1f,
     val error: String? = null
 )
 
@@ -37,6 +39,7 @@ class PlayerModel(app: Application) : AndroidViewModel(app) {
     val state = _state.asStateFlow()
 
     private var controller: MediaController? = null
+    private var previewing = false
     private val future = MediaController.Builder(
         app, SessionToken(app, ComponentName(app, PlaybackService::class.java))
     ).buildAsync()
@@ -75,6 +78,7 @@ class PlayerModel(app: Application) : AndroidViewModel(app) {
                 duration = c.duration.let { d -> if (d == C.TIME_UNSET) 0 else d },
                 shuffle = c.shuffleModeEnabled,
                 repeat = c.repeatMode,
+                speed = c.playbackParameters.speed,
                 error = if (c.isPlaying) null else it.error
             )
         }
@@ -83,18 +87,41 @@ class PlayerModel(app: Application) : AndroidViewModel(app) {
     /** Bấm bài đang phát thì tạm dừng/phát tiếp; bài khác thì phát cả danh sách từ bài đó. */
     fun play(tracks: List<Track>, track: Track) {
         val c = controller ?: return
-        if (c.currentMediaItem?.mediaId == track.uri.toString() && c.playerError == null) return toggle()
-        val items = tracks.map {
-            MediaItem.Builder()
-                .setMediaId(it.uri.toString())
-                .setMediaMetadata(
-                    MediaMetadata.Builder().setTitle(it.name).setArtist(it.artist).build()
-                )
-                .build()
-        }
-        c.setMediaItems(items, tracks.indexOf(track).coerceAtLeast(0), 0)
+        val same = c.currentMediaItem?.mediaId == track.uri.toString()
+        if (same && !previewing && c.playerError == null) toggle() else start(tracks, track)
+    }
+
+    fun start(tracks: List<Track>, track: Track) {
+        val c = controller ?: return
+        previewing = false
+        c.setMediaItems(tracks.map { item(it).build() }, tracks.indexOf(track).coerceAtLeast(0), 0)
         c.prepare()
         c.play()
+    }
+
+    /** Nghe thử một đoạn trước khi cắt. */
+    fun preview(track: Track, startMs: Long, endMs: Long) {
+        val c = controller ?: return
+        previewing = true
+        val clip = MediaItem.ClippingConfiguration.Builder()
+            .setStartPositionMs(startMs).setEndPositionMs(endMs).build()
+        c.setMediaItem(item(track).setClippingConfiguration(clip).build())
+        c.prepare()
+        c.play()
+    }
+
+    fun endPreview() { if (previewing) close() }
+
+    private fun item(track: Track) = MediaItem.Builder()
+        .setMediaId(track.uri.toString())
+        .setMediaMetadata(MediaMetadata.Builder().setTitle(track.name).setArtist(track.artist).build())
+
+    fun pause() { controller?.pause() }
+
+    fun setSpeed(value: Float) { controller?.setPlaybackSpeed(value) }
+
+    fun sleepIn(minutes: Int) {
+        PlaybackService.sleep.value = Sleep.At(SystemClock.elapsedRealtime() + minutes * 60_000L)
     }
 
     fun toggle() {
@@ -124,7 +151,11 @@ class PlayerModel(app: Application) : AndroidViewModel(app) {
         }
     }
 
-    fun close() { controller?.run { stop(); clearMediaItems() } }
+    fun close() {
+        previewing = false
+        PlaybackService.sleep.value = Sleep.Off
+        controller?.run { stop(); clearMediaItems() }
+    }
 
     /** Gỡ bài sắp bị xóa khỏi danh sách phát. */
     fun forget(track: Track) {

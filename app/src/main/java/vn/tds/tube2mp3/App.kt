@@ -10,6 +10,7 @@ class App : Application() {
         super.onCreate()
         Engine.attach(this)
         Drive.attach(this)
+        Store.attach(this)
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             val manager = getSystemService(NotificationManager::class.java)
             manager.createNotificationChannel(

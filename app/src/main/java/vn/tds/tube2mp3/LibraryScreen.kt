@@ -6,6 +6,7 @@ import android.content.Context
 import android.content.Intent
 import android.graphics.BitmapFactory
 import android.net.Uri
+import android.os.SystemClock
 import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -14,6 +15,7 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -21,21 +23,22 @@ import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.systemBarsPadding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
-import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.AssistChip
 import androidx.compose.material3.Button
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.FilledIconButton
+import androidx.compose.material3.FilterChip
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -71,13 +74,23 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.media3.common.Player
 import kotlinx.coroutines.launch
 
+private const val ALL = "all"
+private const val FAVORITES = "favorites"
+
 @Composable
-fun LibraryTab(tracks: List<Track>, model: MainViewModel, player: PlayerModel) {
+fun LibraryTab(ui: UiState, saved: Saved, model: MainViewModel, player: PlayerModel) {
+    val tracks = ui.tracks
     val context = LocalContext.current
     val playing by player.state.collectAsStateWithLifecycle()
     val drive by Drive.state.collectAsStateWithLifecycle()
     var query by rememberSaveable { mutableStateOf("") }
+    var chosen by rememberSaveable { mutableStateOf(ALL) }
+    var sorting by rememberSaveable { mutableStateOf(false) }
     var deleting by remember { mutableStateOf<Track?>(null) }
+    var cutting by remember { mutableStateOf<Track?>(null) }
+    var adding by remember { mutableStateOf<Track?>(null) }
+    var creating by remember { mutableStateOf(false) }
+    var removing by remember { mutableStateOf<Playlist?>(null) }
 
     if (tracks.isEmpty()) {
         Box(Modifier.fillMaxSize().padding(32.dp), contentAlignment = Alignment.Center) {
@@ -88,14 +101,41 @@ fun LibraryTab(tracks: List<Track>, model: MainViewModel, player: PlayerModel) {
         }
         return
     }
-    val shown = remember(tracks, query) {
-        val q = query.trim()
-        if (q.isEmpty()) tracks
-        else tracks.filter { it.name.contains(q, true) || it.artist.contains(q, true) }
+    val playlist = saved.playlists.find { it.id == chosen }
+    val source = remember(tracks, saved, chosen) {
+        val byKey = tracks.associateBy { it.key }
+        when {
+            playlist != null -> playlist.keys.mapNotNull(byKey::get)
+            chosen == FAVORITES -> saved.favorites.mapNotNull(byKey::get)
+            else -> tracks
+        }
     }
+    val shown = remember(source, query) {
+        val q = query.trim()
+        if (q.isEmpty()) source
+        else source.filter { it.name.contains(q, true) || it.artist.contains(q, true) }
+    }
+    val arranging = sorting && playlist != null && query.isBlank()
+    fun pick(id: String) { chosen = id; sorting = false }
 
     LazyColumn(Modifier.fillMaxSize()) {
-        item { DriveCard(drive, tracks) }
+        item {
+            Row(
+                Modifier.horizontalScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 4.dp),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                FilterChip(
+                    playlist == null && chosen != FAVORITES, { pick(ALL) },
+                    label = { Label("Tất cả (${tracks.size})") }
+                )
+                FilterChip(chosen == FAVORITES, { pick(FAVORITES) }, label = { Label("Yêu thích") })
+                saved.playlists.forEach { p ->
+                    FilterChip(chosen == p.id, { pick(p.id) }, label = { Label(p.name) })
+                }
+                AssistChip({ creating = true }, label = { Label("Tạo playlist") })
+            }
+        }
+        if (playlist == null && chosen != FAVORITES) item { DriveCard(drive, tracks) }
         item {
             OutlinedTextField(
                 query, { query = it },
@@ -109,22 +149,58 @@ fun LibraryTab(tracks: List<Track>, model: MainViewModel, player: PlayerModel) {
                 }
             )
         }
+        if (playlist != null) item {
+            Row(Modifier.padding(horizontal = 8.dp)) {
+                if (source.size > 1) TextButton({ sorting = !sorting }) {
+                    Label(if (sorting) "Xong" else "Sắp xếp")
+                }
+                TextButton({ removing = playlist }) { Label("Xóa playlist") }
+            }
+        }
         playing.error?.let { message ->
             item { Label(message, Modifier.padding(16.dp), color = MaterialTheme.colorScheme.error) }
         }
-        if (shown.isEmpty()) item { Label("Không tìm thấy bài nào.", Modifier.padding(16.dp)) }
-        items(shown, key = { it.uri.toString() }) { track ->
-            TrackRow(
-                track = track,
-                current = playing.uri == track.uri.toString(),
-                isPlaying = playing.isPlaying,
-                drive = drive,
-                onPlay = { player.play(shown, track) },
-                onUpload = {
-                    if (drive.connected) Drive.enqueue(listOf(track)) else openInDrive(context, listOf(track))
+        if (shown.isEmpty()) item {
+            Label(
+                when {
+                    query.isNotBlank() -> "Không tìm thấy bài nào."
+                    playlist != null -> "Playlist chưa có bài. Vào Tất cả, bấm dấu ba chấm cạnh bài hát để thêm."
+                    else -> "Chưa có bài yêu thích. Bấm dấu ba chấm cạnh bài hát để thêm."
                 },
-                onDelete = { deleting = track }
+                Modifier.padding(16.dp)
             )
+        }
+        itemsIndexed(shown, key = { _, it -> it.uri.toString() }) { index, track ->
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Box(Modifier.weight(1f)) {
+                    TrackRow(
+                        track = track,
+                        current = playing.uri == track.uri.toString(),
+                        isPlaying = playing.isPlaying,
+                        favorite = track.key in saved.favorites,
+                        playlist = playlist,
+                        drive = drive,
+                        onPlay = { player.play(shown, track) },
+                        onUpload = {
+                            if (drive.connected) Drive.enqueue(listOf(track))
+                            else openInDrive(context, listOf(track))
+                        },
+                        onAdd = { adding = track },
+                        onCut = { cutting = track },
+                        onDelete = { deleting = track }
+                    )
+                }
+                if (arranging && playlist != null) {
+                    IconButton(
+                        { Store.change { it.swap(playlist.id, track.key, shown[index - 1].key) } },
+                        enabled = index > 0
+                    ) { Icon(painterResource(R.drawable.ic_up), "Đưa lên") }
+                    IconButton(
+                        { Store.change { it.swap(playlist.id, track.key, shown[index + 1].key) } },
+                        enabled = index < shown.lastIndex
+                    ) { Icon(painterResource(R.drawable.ic_down), "Đưa xuống") }
+                }
+            }
             HorizontalDivider()
         }
     }
@@ -144,6 +220,64 @@ fun LibraryTab(tracks: List<Track>, model: MainViewModel, player: PlayerModel) {
             dismissButton = { TextButton({ deleting = null }) { Label("Giữ lại") } }
         )
     }
+    removing?.let { p ->
+        AlertDialog(
+            onDismissRequest = { removing = null },
+            title = { Label("Xóa playlist \"${p.name}\"?") },
+            text = { Label("Các bài hát vẫn còn trong máy.") },
+            confirmButton = {
+                TextButton({
+                    Store.change { it.deletePlaylist(p.id) }
+                    pick(ALL)
+                    removing = null
+                }) { Label("Xóa") }
+            },
+            dismissButton = { TextButton({ removing = null }) { Label("Giữ lại") } }
+        )
+    }
+    if (creating) NameDialog({ creating = false }) { name -> Store.change { it.createPlaylist(name) } }
+    adding?.let { track -> AddDialog(track, saved.playlists) { adding = null } }
+    cutting?.let { track -> CutDialog(track, ui, model, player) { cutting = null } }
+}
+
+@Composable
+private fun NameDialog(onClose: () -> Unit, onSave: (String) -> Unit) {
+    var name by rememberSaveable { mutableStateOf("") }
+    AlertDialog(
+        onDismissRequest = onClose,
+        title = { Label("Tạo playlist") },
+        text = {
+            OutlinedTextField(name, { name = it }, label = { Label("Tên playlist") }, singleLine = true)
+        },
+        confirmButton = {
+            TextButton({ onSave(name); onClose() }, enabled = name.isNotBlank()) { Label("Tạo") }
+        },
+        dismissButton = { TextButton(onClose) { Label("Hủy") } }
+    )
+}
+
+@Composable
+private fun AddDialog(track: Track, playlists: List<Playlist>, onClose: () -> Unit) {
+    if (playlists.isEmpty()) {
+        NameDialog(onClose) { name -> Store.change { it.createPlaylist(name, listOf(track.key)) } }
+        return
+    }
+    AlertDialog(
+        onDismissRequest = onClose,
+        title = { Label("Thêm vào playlist") },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState())) {
+                playlists.forEach { p ->
+                    val inside = track.key in p.keys
+                    TextButton({
+                        Store.change { it.addTo(p.id, track.key) }
+                        onClose()
+                    }, enabled = !inside) { Label(if (inside) "${p.name} (đã có)" else p.name) }
+                }
+            }
+        },
+        confirmButton = { TextButton(onClose) { Label("Đóng") } }
+    )
 }
 
 @Composable
@@ -151,9 +285,13 @@ private fun TrackRow(
     track: Track,
     current: Boolean,
     isPlaying: Boolean,
+    favorite: Boolean,
+    playlist: Playlist?,
     drive: DriveState,
     onPlay: () -> Unit,
     onUpload: () -> Unit,
+    onAdd: () -> Unit,
+    onCut: () -> Unit,
     onDelete: () -> Unit
 ) {
     val context = LocalContext.current
@@ -172,7 +310,7 @@ private fun TrackRow(
         )
         Column(Modifier.weight(1f)) {
             Label(
-                track.name, color = accent, maxLines = 2, overflow = TextOverflow.Ellipsis,
+                if (favorite) "♥ ${track.name}" else track.name, color = accent, maxLines = 2, overflow = TextOverflow.Ellipsis,
                 fontWeight = if (current) FontWeight.SemiBold else FontWeight.Normal
             )
             val cloud = when (track.key) {
@@ -192,6 +330,16 @@ private fun TrackRow(
         Box {
             IconButton({ menu = true }) { Icon(painterResource(R.drawable.ic_more), "Thêm") }
             DropdownMenu(menu, { menu = false }) {
+                DropdownMenuItem({ Label(if (favorite) "Bỏ yêu thích" else "Yêu thích") }, {
+                    menu = false
+                    Store.change { it.toggleFavorite(track.key) }
+                })
+                DropdownMenuItem({ Label("Thêm vào playlist") }, { menu = false; onAdd() })
+                if (playlist != null) DropdownMenuItem({ Label("Bỏ khỏi playlist này") }, {
+                    menu = false
+                    Store.change { it.removeFrom(playlist.id, track.key) }
+                })
+                DropdownMenuItem({ Label("Cắt đoạn làm nhạc chuông") }, { menu = false; onCut() })
                 DropdownMenuItem({ Label("Tải lên Drive") }, { menu = false; onUpload() })
                 DropdownMenuItem({ Label("Chia sẻ") }, { menu = false; share(context, track) })
                 DropdownMenuItem({ Label("Xóa") }, { menu = false; onDelete() })
@@ -271,7 +419,7 @@ fun MiniPlayer(player: PlayerModel, onOpen: () -> Unit) {
     val s by player.state.collectAsStateWithLifecycle()
     if (s.uri == null) return
     Surface(color = MaterialTheme.colorScheme.secondaryContainer) {
-        Column(Modifier.navigationBarsPadding()) {
+        Column {
             LinearProgressIndicator(
                 { if (s.duration > 0) (s.position.toFloat() / s.duration).coerceIn(0f, 1f) else 0f },
                 Modifier.fillMaxWidth()
@@ -373,6 +521,56 @@ fun PlayerScreen(player: PlayerModel, onClose: () -> Unit) {
                 },
                 style = MaterialTheme.typography.bodySmall
             )
+            SpeedAndSleep(s, player)
+        }
+    }
+}
+
+@Composable
+private fun SpeedAndSleep(s: Playing, player: PlayerModel) {
+    val sleep by PlaybackService.sleep.collectAsStateWithLifecycle()
+    var speedMenu by remember { mutableStateOf(false) }
+    var sleepMenu by remember { mutableStateOf(false) }
+    // Cập nhật số phút còn lại mỗi khi vị trí phát thay đổi.
+    val left = remember(sleep, s.position / 1000) {
+        (sleep as? Sleep.At)?.let { ((it.time - SystemClock.elapsedRealtime()) / 60_000 + 1).coerceAtLeast(1) }
+    }
+    fun name(speed: Float) = speed.toString().removeSuffix(".0").replace('.', ',') + "x"
+
+    Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+        Box {
+            OutlinedButton({ speedMenu = true }) { Label("Tốc độ ${name(s.speed)}") }
+            DropdownMenu(speedMenu, { speedMenu = false }) {
+                listOf(0.75f, 1f, 1.25f, 1.5f, 1.75f, 2f).forEach { speed ->
+                    DropdownMenuItem({ Label(name(speed)) }, { speedMenu = false; player.setSpeed(speed) })
+                }
+            }
+        }
+        Box {
+            OutlinedButton({ sleepMenu = true }) {
+                Label(
+                    when {
+                        left != null -> "Tắt sau $left phút"
+                        sleep == Sleep.EndOfTrack -> "Tắt khi hết bài"
+                        else -> "Hẹn giờ tắt"
+                    }
+                )
+            }
+            DropdownMenu(sleepMenu, { sleepMenu = false }) {
+                listOf(15, 30, 60).forEach { minutes ->
+                    DropdownMenuItem(
+                        { Label("$minutes phút") }, { sleepMenu = false; player.sleepIn(minutes) }
+                    )
+                }
+                DropdownMenuItem({ Label("Hết bài này") }, {
+                    sleepMenu = false
+                    PlaybackService.sleep.value = Sleep.EndOfTrack
+                })
+                if (sleep != Sleep.Off) DropdownMenuItem({ Label("Bỏ hẹn giờ") }, {
+                    sleepMenu = false
+                    PlaybackService.sleep.value = Sleep.Off
+                })
+            }
         }
     }
 }

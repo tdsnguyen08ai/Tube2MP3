@@ -42,6 +42,21 @@ object Text {
         return if (h > 0) "$h:${two(m)}:${two(s)}" else "$m:${two(s)}"
     }
 
+    fun views(count: Long): String {
+        fun short(unit: Long, name: String): String {
+            val tenths = count * 10 / unit
+            return if (tenths >= 100 || tenths % 10 == 0L) "${tenths / 10} $name"
+            else "${tenths / 10},${tenths % 10} $name"
+        }
+        return when {
+            count < 0 -> ""
+            count >= 1_000_000_000 -> short(1_000_000_000, "tỷ") + " lượt xem"
+            count >= 1_000_000 -> short(1_000_000, "triệu") + " lượt xem"
+            count >= 1_000 -> short(1_000, "nghìn") + " lượt xem"
+            else -> "$count lượt xem"
+        }
+    }
+
     /** Đổi lỗi kỹ thuật của yt-dlp thành câu dễ hiểu. */
     fun friendlyError(raw: String?): String {
         val e = raw.orEmpty().lowercase()
