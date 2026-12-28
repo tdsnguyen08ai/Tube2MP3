@@ -83,6 +83,19 @@ jobs:
           yt-dlp --flat-playlist --yes-playlist --dump-json --playlist-items 1:3 "https://www.youtube.com/watch?v=aqz-KE-bpKQ&list=RDaqz-KE-bpKQ" > smoke/mix.txt 2>&1 || true
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      # Đối chứng: cùng mạng này, trình phát nhúng trong Chrome báo gì với hai địa chỉ gốc khác nhau.
+      - name: Thử trình phát nhúng trong Chrome
+        run: |
+          mkdir web
+          for id in UXqq0ZvbOnk M7lc1UVf-VE aqz-KE-bpKQ; do
+          cat > web/$id.html <<HTML
+          <div id=p></div><script>function onYouTubeIframeAPIReady(){new YT.Player('p',{width:640,height:360,videoId:'$id',playerVars:{autoplay:1,mute:1,origin:location.origin},events:{onError:function(e){document.title+=' error'+e.data},onStateChange:function(e){document.title+=' state'+e.data}}})}</script><script src=https://www.youtube.com/iframe_api></script>
+          HTML
+          done
+          (cd web && python3 -m http.server 8000 >/dev/null 2>&1 &) ; sleep 2
+          for host in localhost vn.tds.tube2mp3; do for id in UXqq0ZvbOnk M7lc1UVf-VE aqz-KE-bpKQ; do
+          echo "$host $id: $(timeout 60 google-chrome --headless=new --no-sandbox --autoplay-policy=no-user-gesture-required --host-resolver-rules='MAP vn.tds.tube2mp3 127.0.0.1' --timeout=20000 --dump-dom http://$host:8000/$id.html 2>/dev/null | grep -o '<title>.*</title>')" | tee -a smoke/embed.txt
+          done; done || true
       - uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: ${{ matrix.api }}

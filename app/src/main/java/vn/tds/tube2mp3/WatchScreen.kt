@@ -19,6 +19,7 @@ import android.widget.Toast
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.focusable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -52,9 +53,12 @@ import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.style.TextOverflow
@@ -89,8 +93,15 @@ fun WatchScreen(state: WatchState, model: WatchModel, videos: VideoContext, onPl
         onDispose { activity?.requestedOrientation = ActivityInfo.SCREEN_ORIENTATION_UNSPECIFIED }
     }
     HideSystemBars(full)
+    // Mở video khi đang gõ dở thì bàn phím phải đóng lại.
+    val keyboard = LocalSoftwareKeyboardController.current
+    val resting = remember { FocusRequester() }
+    LaunchedEffect(Unit) {
+        resting.requestFocus()
+        keyboard?.hide()
+    }
 
-    Surface(Modifier.fillMaxSize()) {
+    Surface(Modifier.fillMaxSize().focusRequester(resting).focusable()) {
         Column(
             if (full) Modifier.fillMaxSize().background(Color.Black)
             else Modifier.fillMaxSize().systemBarsPadding()
@@ -135,7 +146,7 @@ private fun PlayerProblem(code: Int, onOpen: () -> Unit, onRetry: () -> Unit) {
     ) {
         Label(
             when (code) {
-                101, 150 -> "Chủ video không cho phát trong app khác."
+                101, 150 -> "Video này không cho phát trong app khác."
                 100 -> "Video này đã bị xóa hoặc ở chế độ riêng tư."
                 -1 -> "Không tải được trình phát. Hãy kiểm tra mạng."
                 else -> "YouTube không phát được video này trong app (mã $code)."
@@ -144,7 +155,7 @@ private fun PlayerProblem(code: Int, onOpen: () -> Unit, onRetry: () -> Unit) {
         )
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
             if (code != -1) Button(onOpen) { Label("Mở bằng YouTube") }
-            if (code != 101 && code != 150 && code != 100) Button(onRetry) { Label("Thử lại") }
+            if (code != 100) Button(onRetry) { Label("Thử lại") }
         }
     }
 }

@@ -1,6 +1,7 @@
 package vn.tds.tube2mp3
 
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.focusable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -26,9 +27,11 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.input.ImeAction
@@ -39,10 +42,11 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 @Composable
 fun SearchTab(model: SearchModel, context: VideoContext, updating: Boolean) {
     val s by model.state.collectAsStateWithLifecycle()
-    val focus = LocalFocusManager.current
+    val resting = remember { FocusRequester() }
     val keyboard = LocalSoftwareKeyboardController.current
     fun go(text: String) {
-        focus.clearFocus()
+        // Chuyển tiêu điểm sang danh sách; chỉ bỏ tiêu điểm thì ô chữ có thể tự nhận lại và mở bàn phím.
+        resting.requestFocus()
         keyboard?.hide()
         val id = Text.videoId(text)
         if (id != null) context.open(Video(id, "", "", 0)) else model.search(text)
@@ -66,7 +70,9 @@ fun SearchTab(model: SearchModel, context: VideoContext, updating: Boolean) {
                 }
             }
         )
-        if (s.query == null) Start(context, ::go) else Results(s, model, context, updating)
+        Column(Modifier.fillMaxSize().focusRequester(resting).focusable()) {
+            if (s.query == null) Start(context, ::go) else Results(s, model, context, updating)
+        }
     }
 }
 

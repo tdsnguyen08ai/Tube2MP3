@@ -76,9 +76,31 @@ adb("shell", "am", "start", "-W", "-n", f"{PKG}/.MainActivity")
 time.sleep(25)
 shot("1-tim-kiem")
 say("start: " + " | ".join(texts()))
+tap("Nghe nhạc"); time.sleep(2); shot("8-nghe-nhac"); say("library: " + " | ".join(texts()))
+if tap("Phát"):
+    time.sleep(6); shot("9-dang-phat")
+    if tap("Thêm"):
+        shot("9b-menu"); tap("Cắt đoạn làm nhạc chuông"); time.sleep(2); shot("10-cat")
+        tap("Cắt và lưu"); say("cut ok: %s" % wait(90, "Đã lưu", "Không cắt")); shot("11-cat-xong")
+        say("cut: " + " | ".join(texts())); tap("Đóng")
+    tap("Tạo playlist"); time.sleep(1)
+    tap("Tên playlist"); adb("shell", "input", "text", "Chay%sbo"); shot("12-playlist"); tap("Tạo")
+    tap("Thêm"); tap("Thêm vào playlist"); tap("Chay bo"); time.sleep(1)
+    tap("Thêm", index=1); tap("Thêm vào playlist"); tap("Chay bo", index=1); time.sleep(1)
+    tap("Chay bo"); tap("Sắp xếp"); shot("12b-sap-xep"); say("playlist: " + " | ".join(texts()))
+    tap("Đưa xuống"); time.sleep(1); shot("12c-doi-cho"); say("swapped: " + " | ".join(texts()))
+    tap("Tất cả (3)")
+    if tap("Tạm dừng", index=0) or True:
+        nodes_now = [n for n in nodes() if n.get("text") == "Bài thử" or n.get("text") == "bai-thu"]
+        if nodes_now:
+            press(nodes_now[-1]); time.sleep(2); shot("12d-trinh-phat")
+            tap("Tốc độ 1x"); tap("1,5x"); tap("Hẹn giờ tắt"); tap("15 phút"); time.sleep(2)
+            shot("12e-toc-do"); say("player: " + " | ".join(texts())); tap("Thu nhỏ")
+    tap("Tắt nhạc")
+tap("Tìm kiếm")
 if tap("Tìm trên YouTube hoặc dán link"):
     adb("shell", "input", "text", "blender%sopen%smovie")
-    adb("shell", "input", "keyevent", "66")
+    tap("Tìm")
     say("search ok: %s" % wait(120, "lượt xem", "Thử lại"))
     shot("2-ket-qua")
     say("results: " + " | ".join(texts()))
@@ -92,21 +114,13 @@ if tap("Tìm trên YouTube hoặc dán link"):
         time.sleep(20)
         shot("3b-phat")
         if tap("Toàn màn hình", exact=True):
-            time.sleep(4); shot("4-ngang")
+            time.sleep(4); texts(); time.sleep(1); shot("4-ngang")
             adb("shell", "input", "keyevent", "4"); time.sleep(4)
         shot("5-xem-doc")
         adb("shell", "input", "keyevent", "4"); time.sleep(2)
 tap("Tải xuống"); time.sleep(2); shot("6-tai-xuong")
 say("download ok: %s" % wait(240, "Đã tải", "Thử tải lại"))
 shot("7-tai-xong"); say("downloads: " + " | ".join(texts()))
-tap("Nghe nhạc"); time.sleep(2); shot("8-nghe-nhac"); say("library: " + " | ".join(texts()))
-if tap("Phát"):
-    time.sleep(6); shot("9-dang-phat")
-    if tap("Thêm"):
-        shot("9b-menu"); tap("Cắt đoạn làm nhạc chuông"); time.sleep(2); shot("10-cat")
-        tap("Cắt và lưu"); say("cut ok: %s" % wait(90, "Đã lưu", "Không cắt")); shot("11-cat-xong")
-        say("cut: " + " | ".join(texts())); tap("Đóng")
-    tap("Tạo playlist"); time.sleep(1); shot("12-playlist"); tap("Hủy")
 adb("shell", "am", "start", "-a", "android.intent.action.SEND", "-t", "text/plain",
     "--es", "android.intent.extra.TEXT", "https://youtu.be/aqz-KE-bpKQ", "-n", f"{PKG}/.MainActivity")
 time.sleep(25); shot("13-chia-se"); say("share: " + " | ".join(texts()))
