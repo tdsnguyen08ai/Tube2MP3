@@ -71,6 +71,7 @@ jobs:
           gradle-version: 8.11.1
       - name: Build bản chạy thử, ký tạm và kiểm tra yt-dlp
         run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
           gradle assembleRelease -Psmoke -q
           mkdir -p smoke
           ffmpeg -v error -f lavfi -i "sine=frequency=440:duration=60" -metadata title="Bài thử" -metadata artist="Kênh thử" bai-thu.mp3
