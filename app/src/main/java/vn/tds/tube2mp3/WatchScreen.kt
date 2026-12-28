@@ -148,13 +148,13 @@ private fun PlayerProblem(code: Int, onOpen: () -> Unit, onRetry: () -> Unit) {
             when (code) {
                 101, 150 -> "Video này không cho phát trong app khác."
                 100 -> "Video này đã bị xóa hoặc ở chế độ riêng tư."
-                -1 -> "Không tải được trình phát. Hãy kiểm tra mạng."
+                -1 -> "Trình phát YouTube không phản hồi. Hãy kiểm tra mạng."
                 else -> "YouTube không phát được video này trong app (mã $code)."
             },
             color = Color.White
         )
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            if (code != -1) Button(onOpen) { Label("Mở bằng YouTube") }
+            Button(onOpen) { Label("Mở bằng YouTube") }
             if (code != 100) Button(onRetry) { Label("Thử lại") }
         }
     }
@@ -319,12 +319,14 @@ private fun page(id: String) = """
 <style>html,body,#p{margin:0;width:100%;height:100%;background:#000;overflow:hidden}</style>
 </head><body><div id="p"></div>
 <script>
-var player;
+var player, ready=false;
+setTimeout(function(){if(!ready)App.error(-1)},20000);
 function onYouTubeIframeAPIReady(){
   player=new YT.Player('p',{width:'100%',height:'100%',videoId:'$id',
     playerVars:{playsinline:1,autoplay:1,fs:0,rel:0,hl:'vi',origin:'$ORIGIN'},
     events:{
-      onError:function(e){App.error(e.data)},
+      onReady:function(){ready=true},
+      onError:function(e){ready=true;App.error(e.data)},
       onStateChange:function(e){if(e.data===1)App.playing()}
     }});
 }
