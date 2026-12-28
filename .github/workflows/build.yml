@@ -87,15 +87,14 @@ jobs:
       - name: Thử trình phát nhúng trong Chrome
         run: |
           mkdir web
-          for id in UXqq0ZvbOnk M7lc1UVf-VE aqz-KE-bpKQ; do
+          for id in UXqq0ZvbOnk WhWc3b3KhnY M7lc1UVf-VE aqz-KE-bpKQ; do
           cat > web/$id.html <<HTML
           <div id=p></div><script>function onYouTubeIframeAPIReady(){new YT.Player('p',{width:640,height:360,videoId:'$id',playerVars:{autoplay:1,mute:1,origin:location.origin},events:{onError:function(e){document.title+=' error'+e.data},onStateChange:function(e){document.title+=' state'+e.data}}})}</script><script src=https://www.youtube.com/iframe_api></script>
           HTML
           done
           (cd web && python3 -m http.server 8000 >/dev/null 2>&1 &) ; sleep 2
-          for host in localhost vn.tds.tube2mp3; do for id in UXqq0ZvbOnk M7lc1UVf-VE aqz-KE-bpKQ; do
-          echo "$host $id: $(timeout 60 google-chrome --headless=new --no-sandbox --autoplay-policy=no-user-gesture-required --host-resolver-rules='MAP vn.tds.tube2mp3 127.0.0.1' --timeout=20000 --dump-dom http://$host:8000/$id.html 2>/dev/null | grep -o '<title>.*</title>')" | tee -a smoke/embed.txt
-          done; done || true
+          pip install -q selenium
+          python3 ci/embed.py | tee smoke/embed.txt || true
       - uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: ${{ matrix.api }}

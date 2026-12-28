@@ -70,7 +70,7 @@ adb("shell", "mkdir", "-p", "/sdcard/Music/Tube2MP3")
 for name in ("bai-thu", "bai-hai"):
     adb("push", f"{name}.mp3", f"/sdcard/Music/Tube2MP3/{name}.mp3")
     adb("shell", "am", "broadcast", "-a", "android.intent.action.MEDIA_SCANNER_SCAN_FILE",
-        "-d", f"file:///sdcard/Music/Tube2MP3/{name}.mp3")
+        "-d", f"file:///storage/emulated/0/Music/Tube2MP3/{name}.mp3")
 adb("logcat", "-c")
 adb("shell", "am", "start", "-W", "-n", f"{PKG}/.MainActivity")
 time.sleep(25)
