@@ -158,7 +158,7 @@ abstract class DriveWorker(context: Context, params: WorkerParameters) : Corouti
                     stop("Chưa bật Google Drive API cho app.")
                 runAttemptCount < 4 -> {
                     // Token cũ bị từ chối thì bỏ đi để lần sau lấy token mới.
-                    if (e.status == 401) runCatching { GoogleAuthUtil.clearToken(applicationContext, token) }
+                    if (e.status == 401) token?.let { runCatching { GoogleAuthUtil.clearToken(applicationContext, it) } }
                     Result.retry()
                 }
                 else -> stop("Google Drive từ chối (mã ${e.status}). Hãy thử đăng nhập lại.")
