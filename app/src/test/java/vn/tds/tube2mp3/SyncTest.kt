@@ -13,7 +13,7 @@ import org.junit.Test
 
 /** Hai máy giả đồng bộ với nhau qua một Google Drive giả. */
 class SyncTest {
-    private var clock = 5_000_000L
+    private var clock = System.currentTimeMillis()
 
     private inner class Phone(val drive: FakeDrive) {
         var saved = Saved()
@@ -162,7 +162,7 @@ class SyncTest {
     @Test fun clockBehindStillWins() {
         a.change { it.toggleFavorite("yt:1") }
         a.sync(); b.sync()
-        clock = 10
+        clock -= 3_600_000
         b.change { it.toggleFavorite("yt:1") }
         b.sync(); a.sync()
         assertTrue(a.saved.favorites.isEmpty())
