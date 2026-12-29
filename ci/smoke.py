@@ -136,6 +136,16 @@ if tap("Tìm trên YouTube hoặc dán link"):
 tap("Tải xuống"); time.sleep(2); shot("6-tai-xuong")
 say("download ok: %s" % wait(240, "Đã tải", "Thử tải lại"))
 shot("7-tai-xong"); say("downloads: " + " | ".join(texts()))
+# Yêu thích một bài rồi xóa file: phải hiện lại ở mục "Chưa có trên máy này", như khi đồng bộ sang máy mới.
+tap("Tắt nhạc"); tap("Nghe nhạc"); time.sleep(2)
+tap("Thêm"); tap("Yêu thích", index=0); shot("15-yeu-thich")
+tap("Thêm"); tap("Xóa"); time.sleep(1); tap("Xóa"); time.sleep(2)
+tap("Yêu thích"); time.sleep(1); shot("16-chua-co"); say("missing: " + " | ".join(texts()))
+tap("Tìm kiếm"); time.sleep(1); tap("Xóa ô tìm"); shot("17-da-xem"); say("home: " + " | ".join(texts()))
+tap("Đăng nhập"); time.sleep(1); shot("18-dang-nhap")
+tap("Đăng nhập Google"); time.sleep(12); shot("19-google"); say("login: " + " | ".join(texts()))
+adb("shell", "input", "keyevent", "4"); time.sleep(3); shot("20-sau-huy"); say("cancelled: " + " | ".join(texts()))
+tap("Đóng")
 adb("shell", "am", "start", "-a", "android.intent.action.SEND", "-t", "text/plain",
     "--es", "android.intent.extra.TEXT", "https://youtu.be/aqz-KE-bpKQ", "-n", f"{PKG}/.MainActivity")
 time.sleep(25); shot("13-chia-se"); say("share: " + " | ".join(texts()))

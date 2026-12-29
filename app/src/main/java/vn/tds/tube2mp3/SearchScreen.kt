@@ -133,7 +133,7 @@ fun Loading(text: String) {
 private fun Start(context: VideoContext, onSearch: (String) -> Unit) {
     val saved = context.saved
     LazyColumn(Modifier.fillMaxSize()) {
-        if (saved.history.isEmpty() && saved.later.isEmpty()) item {
+        if (saved.history.isEmpty() && saved.later.isEmpty() && saved.watched.isEmpty()) item {
             Label(
                 "Nhập tên bài hát, ca sĩ hoặc chủ đề để bắt đầu.",
                 Modifier.padding(16.dp), color = MaterialTheme.colorScheme.onSurfaceVariant
@@ -145,7 +145,7 @@ private fun Start(context: VideoContext, onSearch: (String) -> Unit) {
                     TextButton({ Store.change { it.copy(history = emptyList()) } }) { Label("Xóa tất cả") }
                 }
             }
-            items(saved.history.take(if (saved.later.isEmpty()) 30 else 8), key = { "h$it" }) { text ->
+            items(saved.history.take(if (saved.later.isEmpty() && saved.watched.isEmpty()) Saved.MAX_HISTORY else 8), key = { "h$it" }) { text ->
                 Row(
                     Modifier.fillMaxWidth().clickable { onSearch(text) }.padding(start = 16.dp, end = 4.dp),
                     verticalAlignment = Alignment.CenterVertically
@@ -167,6 +167,14 @@ private fun Start(context: VideoContext, onSearch: (String) -> Unit) {
         if (saved.later.isNotEmpty()) {
             item { Heading("Xem sau (${saved.later.size})") {} }
             items(saved.later, key = { "l${it.id}" }) { VideoRow(it, context) }
+        }
+        if (saved.watched.isNotEmpty()) {
+            item {
+                Heading("Đã xem gần đây") {
+                    TextButton({ Store.change { it.copy(watched = emptyList()) } }) { Label("Xóa tất cả") }
+                }
+            }
+            items(saved.watched, key = { "w${it.id}" }) { VideoRow(it, context) }
         }
     }
 }

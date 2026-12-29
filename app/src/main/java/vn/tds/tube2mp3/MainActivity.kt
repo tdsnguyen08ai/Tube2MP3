@@ -29,6 +29,7 @@ class MainActivity : ComponentActivity() {
     override fun onResume() {
         super.onResume()
         model.refresh()
+        Sync.ifStale()
     }
 
     private fun receive(intent: Intent?) {

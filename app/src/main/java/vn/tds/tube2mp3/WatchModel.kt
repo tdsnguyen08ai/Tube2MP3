@@ -44,6 +44,7 @@ class WatchModel : ViewModel() {
 
     private fun show(stack: List<Video>) {
         val video = stack.lastOrNull() ?: return
+        if (video.title.isNotBlank()) Store.change { it.watched(video) }
         job?.cancel()
         if (video.id != _state.value.video?.id) positionMs = 0
         _state.value = WatchState(stack, infoLoading = true, relatedLoading = true)
@@ -51,6 +52,7 @@ class WatchModel : ViewModel() {
             launch {
                 attempt { Engine.info(video.id) }
                     .onSuccess { full ->
+                        if (video.title.isBlank()) Store.change { it.watched(full) }
                         _state.update { it.copy(stack = it.stack.dropLast(1) + full, infoLoading = false) }
                     }
                     .onFailure { e -> _state.update { it.copy(infoLoading = false, infoError = e.friendly()) } }

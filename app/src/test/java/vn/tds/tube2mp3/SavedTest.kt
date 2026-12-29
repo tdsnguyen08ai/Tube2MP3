@@ -28,12 +28,17 @@ class SavedTest {
         assertTrue(list[1].live)
     }
 
-    @Test fun survivesSaveAndLoad() {
-        val saved = Saved(downloads = mapOf(video.id to "x|1"))
-            .searched("sơn tùng").toggleLater(video).toggleFavorite("x|1")
-            .createPlaylist("Chạy bộ", listOf("x|1", "y|2"))
-        assertEquals(saved, Saved.fromJson(saved.toJson()))
-        assertEquals(Saved(), Saved.fromJson("{}"))
+    @Test fun readsDataFromOlderVersion() {
+        val old = """{"history":["b","a"],"later":[{"id":"aqz-KE-bpKQ","title":"L","channel":"K","duration":5}],
+            "favorites":["Bài một|100","Bài hai|200"],
+            "playlists":[{"id":"p1","name":"P","keys":["Bài hai|200","Bài một|100"]}],
+            "downloads":{"aaaaaaaaaaa":"Bài một|100"}}"""
+        val s = Saved.fromOldJson(old)
+        assertEquals(listOf("yt:aaaaaaaaaaa", "name:Bài hai"), s.favorites)
+        assertEquals(listOf("name:Bài hai", "yt:aaaaaaaaaaa"), s.playlists[0].keys)
+        assertEquals("Bài một", s.songOf("yt:aaaaaaaaaaa")!!.title)
+        val back = SyncDoc.build(SyncDoc.fromJson(SyncDoc.toJson(SyncDoc.first(s))), s.downloads)
+        assertEquals(s, back)
     }
 
     @Test fun historyKeepsNewestOnce() {

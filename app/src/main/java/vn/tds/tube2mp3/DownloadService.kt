@@ -121,7 +121,7 @@ class DownloadService : Service() {
     /** Nhớ video này đã tải thành bài nào, và đưa lên Drive nếu đã bật tự tải lên. */
     private fun remember(video: Video, mediaId: Long) {
         val track = Library.list(this).find { ContentUris.parseId(it.uri) == mediaId } ?: return
-        Store.change { it.copy(downloads = it.downloads + (video.id to track.key)) }
+        Store.change { it.downloaded(video.copy(seconds = track.seconds), track.key) }
         val drive = Drive.state.value
         if (drive.connected && drive.auto) Drive.enqueue(listOf(track))
     }

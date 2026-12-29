@@ -20,7 +20,7 @@ android {
         targetSdk = 35
         // Mỗi lần build trên GitHub có số phiên bản cao hơn, nên cài đè được.
         versionCode = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInt()
-        versionName = "1.3.$versionCode"
+        versionName = "1.4.$versionCode"
         buildConfigField("boolean", "SMOKE", smoke.toString())
     }
 

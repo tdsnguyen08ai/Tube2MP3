@@ -1,6 +1,5 @@
 package vn.tds.tube2mp3
 
-import android.app.Activity
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
@@ -9,9 +8,6 @@ import android.net.Uri
 import android.os.SystemClock
 import android.widget.Toast
 import androidx.activity.compose.BackHandler
-import androidx.activity.compose.rememberLauncherForActivityResult
-import androidx.activity.result.IntentSenderRequest
-import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -28,6 +24,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.systemBarsPadding
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -55,7 +52,6 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -72,13 +68,12 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.media3.common.Player
-import kotlinx.coroutines.launch
 
 private const val ALL = "all"
 private const val FAVORITES = "favorites"
 
 @Composable
-fun LibraryTab(ui: UiState, saved: Saved, model: MainViewModel, player: PlayerModel) {
+fun LibraryTab(ui: UiState, saved: Saved, model: MainViewModel, player: PlayerModel, videos: VideoContext) {
     val tracks = ui.tracks
     val context = LocalContext.current
     val playing by player.state.collectAsStateWithLifecycle()
@@ -92,7 +87,7 @@ fun LibraryTab(ui: UiState, saved: Saved, model: MainViewModel, player: PlayerMo
     var creating by remember { mutableStateOf(false) }
     var removing by remember { mutableStateOf<Playlist?>(null) }
 
-    if (tracks.isEmpty()) {
+    if (tracks.isEmpty() && saved.favorites.isEmpty() && saved.playlists.isEmpty()) {
         Box(Modifier.fillMaxSize().padding(32.dp), contentAlignment = Alignment.Center) {
             Label(
                 "Chưa có bài nào. Nhạc tải xong sẽ nằm ở đây.",
@@ -102,13 +97,13 @@ fun LibraryTab(ui: UiState, saved: Saved, model: MainViewModel, player: PlayerMo
         return
     }
     val playlist = saved.playlists.find { it.id == chosen }
-    val source = remember(tracks, saved, chosen) {
-        val byKey = tracks.associateBy { it.key }
-        when {
-            playlist != null -> playlist.keys.mapNotNull(byKey::get)
-            chosen == FAVORITES -> saved.favorites.mapNotNull(byKey::get)
-            else -> tracks
-        }
+    val byRef = remember(tracks, saved) { tracks.associateBy(saved::refOf) }
+    // Tên gọi chung của các bài trong danh sách đang xem; null khi xem tất cả.
+    val refs = playlist?.keys ?: saved.favorites.takeIf { chosen == FAVORITES }
+    val source = remember(tracks, byRef, refs) { refs?.mapNotNull(byRef::get) ?: tracks }
+    // Bài thêm từ máy khác, chưa tải về máy này.
+    val missing = remember(saved, byRef, refs) {
+        refs.orEmpty().filter { it !in byRef }.mapNotNull { ref -> saved.songOf(ref)?.let { ref to it } }
     }
     val shown = remember(source, query) {
         val q = query.trim()
@@ -135,7 +130,7 @@ fun LibraryTab(ui: UiState, saved: Saved, model: MainViewModel, player: PlayerMo
                 AssistChip({ creating = true }, label = { Label("Tạo playlist") })
             }
         }
-        if (playlist == null && chosen != FAVORITES) item { DriveCard(drive, tracks) }
+        if (refs == null && tracks.isNotEmpty()) item { DriveCard(drive, tracks) }
         item {
             OutlinedTextField(
                 query, { query = it },
@@ -160,11 +155,12 @@ fun LibraryTab(ui: UiState, saved: Saved, model: MainViewModel, player: PlayerMo
         playing.error?.let { message ->
             item { Label(message, Modifier.padding(16.dp), color = MaterialTheme.colorScheme.error) }
         }
-        if (shown.isEmpty()) item {
+        if (shown.isEmpty() && (missing.isEmpty() || query.isNotBlank())) item {
             Label(
                 when {
                     query.isNotBlank() -> "Không tìm thấy bài nào."
                     playlist != null -> "Playlist chưa có bài. Vào Tất cả, bấm dấu ba chấm cạnh bài hát để thêm."
+                    refs == null -> "Chưa có bài nào trên máy này."
                     else -> "Chưa có bài yêu thích. Bấm dấu ba chấm cạnh bài hát để thêm."
                 },
                 Modifier.padding(16.dp)
@@ -177,7 +173,8 @@ fun LibraryTab(ui: UiState, saved: Saved, model: MainViewModel, player: PlayerMo
                         track = track,
                         current = playing.uri == track.uri.toString(),
                         isPlaying = playing.isPlaying,
-                        favorite = track.key in saved.favorites,
+                        ref = saved.refOf(track),
+                        favorite = saved.refOf(track) in saved.favorites,
                         playlist = playlist,
                         drive = drive,
                         onPlay = { player.play(shown, track) },
@@ -192,16 +189,26 @@ fun LibraryTab(ui: UiState, saved: Saved, model: MainViewModel, player: PlayerMo
                 }
                 if (arranging && playlist != null) {
                     IconButton(
-                        { Store.change { it.swap(playlist.id, track.key, shown[index - 1].key) } },
+                        { Store.change { it.swap(playlist.id, it.refOf(track), it.refOf(shown[index - 1])) } },
                         enabled = index > 0
                     ) { Icon(painterResource(R.drawable.ic_up), "Đưa lên") }
                     IconButton(
-                        { Store.change { it.swap(playlist.id, track.key, shown[index + 1].key) } },
+                        { Store.change { it.swap(playlist.id, it.refOf(track), it.refOf(shown[index + 1])) } },
                         enabled = index < shown.lastIndex
                     ) { Icon(painterResource(R.drawable.ic_down), "Đưa xuống") }
                 }
             }
             HorizontalDivider()
+        }
+        if (missing.isNotEmpty() && query.isBlank()) {
+            item { Heading("Chưa có trên máy này (${missing.size})") {} }
+            items(missing, key = { it.first }) { (ref, song) ->
+                VideoRow(song, videos)
+                TextButton({
+                    Store.change { if (playlist != null) it.removeFrom(playlist.id, ref) else it.toggleFavorite(ref) }
+                }, Modifier.padding(horizontal = 8.dp)) { Label("Bỏ khỏi danh sách này") }
+                HorizontalDivider()
+            }
         }
     }
 
@@ -259,7 +266,7 @@ private fun NameDialog(onClose: () -> Unit, onSave: (String) -> Unit) {
 @Composable
 private fun AddDialog(track: Track, playlists: List<Playlist>, onClose: () -> Unit) {
     if (playlists.isEmpty()) {
-        NameDialog(onClose) { name -> Store.change { it.createPlaylist(name, listOf(track.key)) } }
+        NameDialog(onClose) { name -> Store.change { it.createPlaylist(name, listOf(it.refOf(track))) } }
         return
     }
     AlertDialog(
@@ -267,10 +274,11 @@ private fun AddDialog(track: Track, playlists: List<Playlist>, onClose: () -> Un
         title = { Label("Thêm vào playlist") },
         text = {
             Column(Modifier.verticalScroll(rememberScrollState())) {
+                val ref = Store.state.value.refOf(track)
                 playlists.forEach { p ->
-                    val inside = track.key in p.keys
+                    val inside = ref in p.keys
                     TextButton({
-                        Store.change { it.addTo(p.id, track.key) }
+                        Store.change { it.addTo(p.id, ref) }
                         onClose()
                     }, enabled = !inside) { Label(if (inside) "${p.name} (đã có)" else p.name) }
                 }
@@ -285,6 +293,7 @@ private fun TrackRow(
     track: Track,
     current: Boolean,
     isPlaying: Boolean,
+    ref: String,
     favorite: Boolean,
     playlist: Playlist?,
     drive: DriveState,
@@ -332,12 +341,12 @@ private fun TrackRow(
             DropdownMenu(menu, { menu = false }) {
                 DropdownMenuItem({ Label(if (favorite) "Bỏ yêu thích" else "Yêu thích") }, {
                     menu = false
-                    Store.change { it.toggleFavorite(track.key) }
+                    Store.change { it.toggleFavorite(ref) }
                 })
                 DropdownMenuItem({ Label("Thêm vào playlist") }, { menu = false; onAdd() })
                 if (playlist != null) DropdownMenuItem({ Label("Bỏ khỏi playlist này") }, {
                     menu = false
-                    Store.change { it.removeFrom(playlist.id, track.key) }
+                    Store.change { it.removeFrom(playlist.id, ref) }
                 })
                 DropdownMenuItem({ Label("Cắt đoạn làm nhạc chuông") }, { menu = false; onCut() })
                 DropdownMenuItem({ Label("Tải lên Drive") }, { menu = false; onUpload() })
@@ -351,29 +360,7 @@ private fun TrackRow(
 @Composable
 private fun DriveCard(drive: DriveState, tracks: List<Track>) {
     val context = LocalContext.current
-    val scope = rememberCoroutineScope()
-    val consent = rememberLauncherForActivityResult(
-        ActivityResultContracts.StartIntentSenderForResult()
-    ) { result ->
-        if (result.resultCode == Activity.RESULT_OK) {
-            runCatching { Drive.parse(context, result.data) }
-                .onSuccess { Drive.connected() }.onFailure { Drive.failed(it) }
-        } else {
-            runCatching { Drive.parse(context, result.data) }.onFailure { Drive.failed(it) }
-        }
-    }
-    fun connect() {
-        scope.launch {
-            runCatching { Drive.authorize(context) }.onSuccess { auth ->
-                val pending = auth.pendingIntent
-                if (auth.hasResolution() && pending != null) {
-                    consent.launch(IntentSenderRequest.Builder(pending.intentSender).build())
-                } else {
-                    Drive.connected()
-                }
-            }.onFailure { Drive.failed(it) }
-        }
-    }
+    val login = rememberGoogleLogin(upload = true)
     val waiting = tracks.filter { it.key !in drive.uploaded }
 
     Surface(
@@ -402,13 +389,12 @@ private fun DriveCard(drive: DriveState, tracks: List<Track>) {
                     if (waiting.isNotEmpty() && drive.queue.isEmpty()) {
                         Button({ Drive.enqueue(waiting) }) { Label("Tải lên tất cả") }
                     }
-                    TextButton({ Drive.disconnect() }) { Label("Ngắt kết nối") }
                 }
             } else {
                 Button({ openInDrive(context, tracks) }, Modifier.fillMaxWidth()) {
                     Label("Gửi tất cả sang app Drive")
                 }
-                OutlinedButton({ connect() }, Modifier.fillMaxWidth()) { Label("Kết nối để tự tải lên") }
+                OutlinedButton(login, Modifier.fillMaxWidth()) { Label("Kết nối để tự tải lên") }
             }
         }
     }

@@ -11,6 +11,7 @@ class App : Application() {
         Engine.attach(this)
         Drive.attach(this)
         Store.attach(this)
+        Store.onChange = Sync::soon
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             val manager = getSystemService(NotificationManager::class.java)
             manager.createNotificationChannel(

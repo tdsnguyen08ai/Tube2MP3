@@ -102,6 +102,8 @@ fun MainScreen(model: MainViewModel, player: PlayerModel, search: SearchModel, w
     val watching by watch.state.collectAsStateWithLifecycle()
     var playerOpen by rememberSaveable { mutableStateOf(false) }
     val download = rememberDownloader(model)
+    val drive by Drive.state.collectAsStateWithLifecycle()
+    var accountOpen by rememberSaveable { mutableStateOf(false) }
     val context = VideoContext(
         saved = saved,
         tracks = ui.tracks,
@@ -153,19 +155,32 @@ fun MainScreen(model: MainViewModel, player: PlayerModel, search: SearchModel, w
         }
     ) { inset ->
         Column(Modifier.fillMaxSize().padding(inset)) {
-            Label(
-                "Tube2MP3",
-                Modifier.padding(start = 16.dp, top = 12.dp, bottom = 4.dp),
-                style = MaterialTheme.typography.headlineSmall,
-                fontWeight = FontWeight.Bold
-            )
+            Row(
+                Modifier.padding(start = 16.dp, top = 4.dp, end = 8.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Label(
+                    "Tube2MP3", Modifier.weight(1f),
+                    style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.Bold
+                )
+                TextButton({ accountOpen = true }) {
+                    Label(
+                        when {
+                            !drive.connected -> "Đăng nhập"
+                            drive.message != null -> "Tài khoản: có lỗi"
+                            drive.syncing -> "Đang đồng bộ"
+                            else -> "Tài khoản"
+                        }
+                    )
+                }
+            }
             // Giữ vị trí cuộn của từng tab khi chuyển qua lại.
             val holder = rememberSaveableStateHolder()
             holder.SaveableStateProvider(ui.tab) {
                 when (ui.tab) {
                     0 -> SearchTab(search, context, ui.updating)
                     1 -> DownloadTab(ui, model, context)
-                    else -> LibraryTab(ui, saved, model, player)
+                    else -> LibraryTab(ui, saved, model, player, context)
                 }
             }
         }
@@ -174,6 +189,7 @@ fun MainScreen(model: MainViewModel, player: PlayerModel, search: SearchModel, w
         LaunchedEffect(Unit) { player.pause() }
         WatchScreen(watching, watch, context, onPlaying = player::pause)
     }
+    if (accountOpen) AccountDialog(drive) { accountOpen = false }
     if (playerOpen) PlayerScreen(player, downloads) { playerOpen = false }
 }
 
