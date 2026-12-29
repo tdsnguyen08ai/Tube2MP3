@@ -1,14 +1,15 @@
 package vn.tds.tube2mp3
 
-import com.sun.net.httpserver.HttpServer
+import okhttp3.mockwebserver.Dispatcher
+import okhttp3.mockwebserver.MockResponse
+import okhttp3.mockwebserver.MockWebServer
+import okhttp3.mockwebserver.RecordedRequest
 import org.json.JSONArray
 import org.json.JSONObject
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
-import java.net.InetSocketAddress
-import java.net.URLDecoder
 
 /** Hai máy giả đồng bộ với nhau qua một Google Drive giả. */
 class SyncTest {
@@ -35,47 +36,50 @@ class SyncTest {
         val names = linkedMapOf<String, String>()
         val contents = mutableMapOf<String, String>()
         var writes = 0
-        private val server = HttpServer.create(InetSocketAddress("127.0.0.1", 0), 0)
-        val host get() = "http://127.0.0.1:${server.address.port}"
+        private val server = MockWebServer()
+        val host get() = server.url("/").toString().removeSuffix("/")
 
         init {
-            server.createContext("/") { x ->
-                val body = x.requestBody.bufferedReader().readText()
-                val path = x.requestURI.path
-                val query = URLDecoder.decode(x.requestURI.rawQuery.orEmpty(), "UTF-8")
-                val id = path.substringAfterLast('/')
-                val reply = when {
-                    x.requestHeaders.getFirst("Authorization") != "Bearer token" -> null
-                    path == "/drive/v3/about" -> """{"user":{"emailAddress":"a@b.c"}}"""
-                    path == "/drive/v3/files" && x.requestMethod == "GET" -> {
-                        val name = Regex("name='([^']+)'").find(query)!!.groupValues[1]
-                        val found = names.filterValues { it == name }.keys.map { JSONObject().put("id", it) }
-                        JSONObject().put("files", JSONArray(found)).toString()
-                    }
-                    path == "/drive/v3/files" -> {
-                        val new = "id${names.size}"
-                        names[new] = JSONObject(body).getString("name")
-                        contents[new] = ""
-                        """{"id":"$new"}"""
-                    }
-                    path.startsWith("/upload/drive/v3/files/") -> {
-                        assertEquals("PATCH", x.requestHeaders.getFirst("X-HTTP-Method-Override"))
-                        writes++
-                        contents[id] = body
-                        """{"id":"$id"}"""
-                    }
-                    "alt=media" in query -> contents[id]
-                    else -> null
+            server.dispatcher = object : Dispatcher() {
+                override fun dispatch(request: RecordedRequest): MockResponse {
+                    val reply = answer(request)
+                    return MockResponse().setResponseCode(if (reply == null) 401 else 200).setBody(reply ?: "no")
                 }
-                val bytes = (reply ?: "no").toByteArray()
-                x.sendResponseHeaders(if (reply == null) 401 else 200, if (bytes.isEmpty()) -1 else bytes.size.toLong())
-                if (bytes.isNotEmpty()) x.responseBody.use { it.write(bytes) }
-                x.close()
             }
             server.start()
         }
 
-        fun stop() = server.stop(0)
+        private fun answer(x: RecordedRequest): String? {
+            val url = x.requestUrl!!
+            val path = url.encodedPath
+            val id = path.substringAfterLast('/')
+            val body = x.body.readUtf8()
+            return when {
+                x.getHeader("Authorization") != "Bearer token" -> null
+                path == "/drive/v3/about" -> """{"user":{"emailAddress":"a@b.c"}}"""
+                path == "/drive/v3/files" && x.method == "GET" -> {
+                    val name = Regex("name='([^']+)'").find(url.queryParameter("q")!!)!!.groupValues[1]
+                    val found = names.filterValues { it == name }.keys.map { JSONObject().put("id", it) }
+                    JSONObject().put("files", JSONArray(found)).toString()
+                }
+                path == "/drive/v3/files" -> {
+                    val new = "id${names.size}"
+                    names[new] = JSONObject(body).getString("name")
+                    contents[new] = ""
+                    """{"id":"$new"}"""
+                }
+                path.startsWith("/upload/drive/v3/files/") -> {
+                    if (x.getHeader("X-HTTP-Method-Override") != "PATCH") return null
+                    writes++
+                    contents[id] = body
+                    """{"id":"$id"}"""
+                }
+                url.queryParameter("alt") == "media" -> contents[id]
+                else -> null
+            }
+        }
+
+        fun stop() = server.shutdown()
     }
 
     private val drive = FakeDrive()
