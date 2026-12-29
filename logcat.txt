@@ -1,0 +1,634 @@
+12-29 12:40:57.410   481  2332 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=vn.tds.tube2mp3/.MainActivity} from uid 2000
+12-29 12:40:57.603   481   496 D CoreBackPreview: Window{8d9ee04 u0 Splash Screen vn.tds.tube2mp3}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@10d6de9, mPriority=0}
+12-29 12:40:57.667   481   523 I ActivityManager: Start proc 4562:vn.tds.tube2mp3/u0a174 for next-top-activity {vn.tds.tube2mp3/vn.tds.tube2mp3.MainActivity}
+12-29 12:40:57.671  4562  4562 I vn.tds.tube2mp3: Using CollectorTypeCC GC.
+12-29 12:40:57.672  4562  4562 W vn.tds.tube2mp3: Unexpected CPU variant for x86: x86_64.
+12-29 12:40:57.672  4562  4562 W vn.tds.tube2mp3: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-29 12:40:58.125  4562  4562 W ziparchive: Unable to open '/data/app/~~9Iwrmiu5f_ZnRTPI3hOExg==/vn.tds.tube2mp3-by6olctYtbwF-6x32YkyJw==/base.dm': No such file or directory
+12-29 12:40:58.125  4562  4562 W ziparchive: Unable to open '/data/app/~~9Iwrmiu5f_ZnRTPI3hOExg==/vn.tds.tube2mp3-by6olctYtbwF-6x32YkyJw==/base.dm': No such file or directory
+12-29 12:40:59.010  4562  4562 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~9Iwrmiu5f_ZnRTPI3hOExg==/vn.tds.tube2mp3-by6olctYtbwF-6x32YkyJw==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~9Iwrmiu5f_ZnRTPI3hOExg==/vn.tds.tube2mp3-by6olctYtbwF-6x32YkyJw==/lib/x86_64:/data/app/~~9Iwrmiu5f_ZnRTPI3hOExg==/vn.tds.tube2mp3-by6olctYtbwF-6x32YkyJw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/vn.tds.tube2mp3
+12-29 12:40:59.019  4562  4562 V GraphicsEnvironment: ANGLE Developer option for 'vn.tds.tube2mp3' set to: 'default'
+12-29 12:40:59.025  4562  4562 V GraphicsEnvironment: ANGLE GameManagerService for vn.tds.tube2mp3: false
+12-29 12:40:59.281   481  1810 D CoreBackPreview: Window{1fc702b u0 vn.tds.tube2mp3/vn.tds.tube2mp3.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@78a4953, mPriority=0}
+12-29 12:40:59.935  4562  4562 W vn.tds.tube2mp3: Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate(boolean, kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-29 12:40:59.935  4562  4562 W vn.tds.tube2mp3: Common causes for lock verification issues are non-optimized dex code
+12-29 12:40:59.935  4562  4562 W vn.tds.tube2mp3: and incorrect proguard optimizations.
+12-29 12:40:59.939  4562  4562 W vn.tds.tube2mp3: Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate$default(androidx.compose.runtime.snapshots.SnapshotStateList, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object) failed lock verification and will run slower.
+12-29 12:40:59.939  4562  4562 W vn.tds.tube2mp3: Method java.lang.Object androidx.compose.runtime.snapshots.SnapshotStateList.mutate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-29 12:40:59.939  4562  4562 W vn.tds.tube2mp3: Method void androidx.compose.runtime.snapshots.SnapshotStateList.update(boolean, kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-29 12:40:59.939  4562  4562 W vn.tds.tube2mp3: Method void androidx.compose.runtime.snapshots.SnapshotStateList.update$default(androidx.compose.runtime.snapshots.SnapshotStateList, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object) failed lock verification and will run slower.
+12-29 12:40:59.997   971   971 D MediaPlayerList: Name of package changed: vn.tds.tube2mp3
+12-29 12:41:00.161  1000  1000 D CarrierSvcBindHelper: onPackageModified: vn.tds.tube2mp3
+12-29 12:41:00.263  1000  1000 D ImsResolver: maybeAddedImsService, packageName: vn.tds.tube2mp3
+12-29 12:41:01.055   481   511 W ziparchive: Unable to open '/data/app/~~9Iwrmiu5f_ZnRTPI3hOExg==/vn.tds.tube2mp3-by6olctYtbwF-6x32YkyJw==/base.dm': No such file or directory
+12-29 12:41:01.185   481  2319 D CoreBackPreview: Window{8d9ee04 u0 Splash Screen vn.tds.tube2mp3 EXITING}: Setting back callback null
+12-29 12:41:01.193   481  2331 W InputManager-JNI: Input channel object '8d9ee04 Splash Screen vn.tds.tube2mp3 (client)' was disposed without first being removed with the input manager!
+12-29 12:41:01.299   481   511 I ActivityTaskManager: Displayed vn.tds.tube2mp3/.MainActivity: +3s581ms
+12-29 12:41:02.282   481  1766 I MediaSessionStack: addSession to bottom of stack | record: vn.tds.tube2mp3/androidx.media3.session.id. (userId=0)
+12-29 12:41:02.397   971   971 D MediaPlayerList: onActiveSessionsChanged: controller: vn.tds.tube2mp3
+12-29 12:41:02.411   971   971 I MediaPlayerList: Adding wrapped media player: vn.tds.tube2mp3 at key: 2
+12-29 12:41:02.428  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=null}, false)
+12-29 12:41:04.360  4562  5004 D ProfileInstaller: Installing profile for vn.tds.tube2mp3
+12-29 12:41:12.402  4413  4527 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(6, org.chromium.net.cronet) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-29 12:41:16.599  5363  5363 I HibernationPolicy: android.cameraextensions=Thu Jan 01 00:00:00 UTC 1970, com.google.android.apps.wallpaper.nexus=Thu Jan 01 00:00:00 UTC 1970, com.android.localtransport=Tue Dec 29 12:40:20 UTC 2026, com.google.android.apps.nexuslauncher=Tue Dec 29 12:41:11 UTC 2026, com.google.android.nearby.halfsheet=Thu Jan 01 00:00:00 UTC 1970, com.android.carrierdefaultapp=Thu Jan 01 00:00:00 UTC 1970, com.android.theme.font.notoserifsource=Thu Jan 01 00:00:00 UTC 1970, com.android.proxyhandler=Thu Jan 01 00:00:00 UTC 1970, com.google.android.safetycenter.resources=Thu Jan 01 00:00:00 UTC 1970, com.android.internal.display.cutout.emulation.waterfall=Thu Jan 01 00:00:00 UTC 1970, com.android.intentresolver=Thu Jan 01 00:00:00 UTC 1970, com.google.android.connectivity.resources=Thu Jan 01 00:00:00 UTC 1970, com.android.providers.contacts.auto_generated_rro_product__=Thu Jan 01 00:00:00 UTC 1970, com.google.android.feedback=Thu Jan 01 00:00:00 UTC 1970, com.google.android.printservice.recommendation=Thu Jan 01 00:00:00 UTC 1970, com.android.managedprovisioning=Tue Dec 29 12:40:27 UTC 2026, com.android.soundpicker=Thu Jan 01 00:00:00 UTC 1970, com.google.android.documentsui=Tue Dec 29 12:40:52 UTC 2026, com.android.systemui.emulation.pixel_3a_xl=Thu Jan 01 00:00:00 UTC 1970, com.android.systemui.emulation.pixel_6_pro=Thu Jan 01 00:00:00 UTC 1970, com.android.systemui.emulation.pixel_7_pro=Thu Jan 01 00:00:00 UTC 1970, com.google.mainline.telemetry=Thu Jan 01 00:00:00 UTC 1970, com.google.android.systemui.gxoverlay=Thu Jan 01 00:00:00 UTC 1970, com.android.carrierconfig.auto_generated_rro_product__=Thu Jan 01 00:00:00 UTC 1970, com.android.emulator.multidisplay=Tue Dec 29 12:40:51 UTC 2026, com.android.providers.partnerbookmarks=Thu Jan 01 00:00:00 UTC 1970, com.android.wallpaper.livepicker=Thu Jan 01 00:00:00 UTC 1970, com.android.providers.telephony.auto_generated_rro_product__=Thu Jan 01 00:00:00 UTC 1970, com.android.phone.auto_generated_rro_vendor__=Thu Jan 01 00:00:00 UTC 1970, com.google.mainline.adservices=Thu Jan 01 00:00:00 UTC 1970, com.android.imsserviceentitlement=Thu Jan 01 00:00:00 UTC 1970, com.google.android.sdksetup=Tue Dec 29 12:40:19 UTC 2026, com.android.internal.emulation.pixel_2_xl=Thu Jan 01 00:00:00 UTC 1970, com.android.internal.emulation.pixel_3_xl=Thu Jan 01 00:00:00 UTC 1970, com.android.internal.emulation.pixel_4_xl=Thu Jan 01 00:00:00 UTC 1970, com.android.storagemanager=Thu Jan 01 00:00:00 UTC 1970, com.android.bookmarkprovider=Thu Jan 01 00:00:00 UTC 1970, com.google.android.overlay.pixelconfigcommon=Thu Jan 01 00:00:00 UTC 1970, com.android.settings=Tue Dec 29 12:40:49 UTC 2026, vn.tds.tube2mp3=Tue Dec 29 12:40:57 UTC 2026, com.android.systemui.emulation.pixel_3a=Thu Jan 01 00:00:00 UTC 1970, com.android.systemui.emulation.pixel_4a=Thu Jan 01 00:00:00 UTC 1970, com.android.systemui.emulation.pixel_6a=Thu Jan 01 00:00:00 UTC 1970, com.google.android.settings.intelligence=Tue Dec 29 12:41:15 UTC 2026, com.google.android.uwb.resources=Thu Jan 01 00:00:00 UTC 1970, com.android.cts.ctsshim=Thu Jan 01 00:00:00 UTC 1970, com.google.android.wifi.resources=Thu Jan 01 00:00:00 UTC 1970, com.android.remoteprovisioner=Tue Dec 29 12:41:15 UTC 2026, com.google.android.wifi.dialog=Thu Jan 01 00:00:00 UTC 1970, com.android.vpndialogs=Thu Jan 01 00:00:00 UTC 1970, com.google.android.apps.wallpaper=Tue Dec 29 12:40:23 UTC 2026, com.google.android.odad=Thu Jan 01 00:00:00 UTC 1970, com.android.phone=Tue Dec 29 12:40:08 UTC 2026, com.android.shell=Thu Jan 01 00:00:00 UTC 1970, com.android.wallpaperbackup=Thu Jan 01 00:00:00 UTC 1970, com.android.providers.blockednumber=Thu Jan 01 00:00:00 UTC 1970, com.android.settings.auto_generated_rro_product__=Thu Jan 01 00:00:00 UTC 1970, com.android.providers.userdictionary=Thu Jan 01 00:00:00 UTC 1970, com.android.emergency=Tue Dec 29 12:41:11 UTC 2026, com.android.internal.systemui.navbar.gestural=Thu Jan 01 00:00:00 UTC 1970, com.android.location.fused=Tue Dec 29 12:40:08 UTC 2026, com.android.systemui=Tue Dec 29 12:40:09
+12-29 12:41:16.704  5031  5031 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:16.992  5764  5764 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:17.078  5788  5788 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:17.174  5810  5810 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:17.781  5844  5844 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:17.895  5866  5866 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:18.050  5892  5892 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:18.167  5910  5910 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:18.272  5927  5927 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:18.350  5946  5946 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:18.439  5963  5963 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:18.555  5985  5985 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:18.722  6003  6003 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:18.837  6023  6023 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:18.946  6040  6040 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:19.061  6058  6058 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:19.149  6075  6075 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:19.269  6092  6092 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:19.379  6109  6109 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:27.023  6232  6232 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:41:27.056  6232  6232 I AndroidRuntime: Using default boot image
+12-29 12:41:27.056  6232  6232 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:41:27.370  6232  6232 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:41:27.518  4562  4570 I vn.tds.tube2mp3: Background concurrent copying GC freed 535676(21MB) AllocSpace objects, 42(1952KB) LOS objects, 49% free, 7765KB/15MB, paused 41us,7us total 147.342ms
+12-29 12:41:28.829  6232  6232 D AndroidRuntime: Shutting down VM
+12-29 12:41:29.594  6279  6279 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:29.686  6303  6303 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:29.774  6325  6325 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:29.806  6323  6323 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:41:29.820  6323  6323 I AndroidRuntime: Using default boot image
+12-29 12:41:29.821  6323  6323 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:41:29.865  6343  6343 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:29.987  6323  6323 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:41:30.003  6360  6360 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:30.132  6396  6396 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:30.199  6413  6413 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:30.338  6430  6430 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:31.071  6323  6323 D AndroidRuntime: Shutting down VM
+12-29 12:41:34.800  6573  6573 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:35.126  6600  6600 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:36.555  6634  6634 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:41:36.572  6634  6634 I AndroidRuntime: Using default boot image
+12-29 12:41:36.572  6634  6634 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:41:36.857  6634  6634 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:41:37.938  6634  6634 D AndroidRuntime: Shutting down VM
+12-29 12:41:38.140  6657  6657 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:38.302  6675  6675 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:38.373  6694  6694 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:38.477  6711  6711 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:38.654  6737  6737 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:38.713  6755  6755 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:38.851  6775  6775 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:41:38.855  6775  6775 I AndroidRuntime: Using default boot image
+12-29 12:41:38.855  6775  6775 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:41:38.962  6775  6775 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:41:40.012  6775  6775 D AndroidRuntime: Shutting down VM
+12-29 12:41:40.962  6806  6806 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:41:40.971  6806  6806 I AndroidRuntime: Using default boot image
+12-29 12:41:40.971  6806  6806 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:41:41.166  6806  6806 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:41:42.233  6806  6806 D AndroidRuntime: Shutting down VM
+12-29 12:41:45.257  6872  6872 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:41:45.267  6872  6872 I AndroidRuntime: Using default boot image
+12-29 12:41:45.267  6872  6872 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:41:45.365  6872  6872 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:41:46.398  6872  6872 D AndroidRuntime: Shutting down VM
+12-29 12:41:47.274  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, false)
+12-29 12:41:47.345  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=404]}, true)
+12-29 12:41:47.349  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false, android.support.text.emoji.emojiCompat_replaceAll=false}]}, false)
+12-29 12:41:47.526  1493  1493 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000003 privateImeOptions=null actionName=SEARCH actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false, android.support.text.emoji.emojiCompat_replaceAll=false}], IncognitoMode = false, DeviceLocked = false
+12-29 12:41:47.560   481   560 D CoreBackPreview: Window{1fc702b u0 vn.tds.tube2mp3/vn.tds.tube2mp3.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6604449, mPriority=0}
+12-29 12:41:51.621  6926  6926 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:41:51.626  6926  6926 I AndroidRuntime: Using default boot image
+12-29 12:41:51.626  6926  6926 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:41:51.915  6926  6926 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:41:53.164  6926  6926 D AndroidRuntime: Shutting down VM
+12-29 12:41:54.259  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=null}, true)
+12-29 12:41:54.261  6976  6976 W libpython.so: type=1400 audit(0.0:53): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:41:54.261  6976  6976 W libpython.so: type=1400 audit(0.0:54): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:41:54.261  6976  6976 W libpython.so: type=1400 audit(0.0:55): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:41:54.261  6976  6976 W libpython.so: type=1400 audit(0.0:56): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:41:54.389  6976  6976 W libpython.so: type=1400 audit(0.0:57): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libandroid-support.so" dev="dm-34" ino=139308 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:41:54.389  6976  6976 W libpython.so: type=1400 audit(0.0:58): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libpython3.12.so.1.0" dev="dm-34" ino=140056 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:41:54.601   481  1552 D CoreBackPreview: Window{1fc702b u0 vn.tds.tube2mp3/vn.tds.tube2mp3.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@3165cf2, mPriority=0}
+12-29 12:41:54.646  6954  6954 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:54.777  6976  6976 W libpython.so: type=1400 audit(0.0:59): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libz.so.1.3.1" dev="dm-34" ino=139313 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:41:54.781  6976  6976 W libpython.so: type=1400 audit(0.0:60): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/python3.12/lib-dynload/zlib.cpython-312.so" dev="dm-34" ino=139771 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:41:54.804  6983  6983 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:41:54.861  6976  6976 W libpython.so: type=1400 audit(0.0:61): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/python3.12/lib-dynload/termios.cpython-312.so" dev="dm-34" ino=139746 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:41:55.413  6976  6976 W libpython.so: type=1400 audit(0.0:75): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/python3.12/lib-dynload/_ssl.cpython-312.so" dev="dm-34" ino=139722 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:41:55.413  6976  6976 W libpython.so: type=1400 audit(0.0:76): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libssl.so.3" dev="dm-34" ino=139341 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:41:55.457  6976  6976 W libpython.so: type=1400 audit(0.0:77): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libbz2.so.1.0.8" dev="dm-34" ino=139338 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:41:55.457  6976  6976 W libpython.so: type=1400 audit(0.0:78): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/python3.12/lib-dynload/_bz2.cpython-312.so" dev="dm-34" ino=139779 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:41:55.469  6976  6976 W libpython.so: type=1400 audit(0.0:79): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/liblzma.so.5.8.1" dev="dm-34" ino=139302 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:41:56.421  6976  6976 W libpython.so: type=1400 audit(0.0:104): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/python3.12/lib-dynload/unicodedata.cpython-312.so" dev="dm-34" ino=139758 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:41:56.512  7052  7052 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:41:56.543  7052  7052 I AndroidRuntime: Using default boot image
+12-29 12:41:56.543  7052  7052 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:41:56.844  1804  2237 E cr_CronetUrlRequestContext: 	at org.chromium.net.impl.r.run(PG:5)
+12-29 12:41:56.936  7052  7052 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:41:57.161  6976  6976 W libpython.so: type=1400 audit(0.0:105): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/python3.12/lib-dynload/_contextvars.cpython-312.so" dev="dm-34" ino=139726 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:41:57.329  6976  6976 W libpython.so: type=1400 audit(0.0:106): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/python3.12/lib-dynload/_heapq.cpython-312.so" dev="dm-34" ino=139768 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:41:57.497  6976  6976 W libpython.so: type=1400 audit(0.0:107): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/python3.12/lib-dynload/_asyncio.cpython-312.so" dev="dm-34" ino=139730 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:41:58.001  6976  6976 W libpython.so: type=1400 audit(0.0:108): avc: denied { ioctl } for path="pipe:[71976]" dev="pipefs" ino=71976 ioctlcmd=0x5413 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tclass=fifo_file permissive=0 app=vn.tds.tube2mp3
+12-29 12:41:58.048  7052  7052 D AndroidRuntime: Shutting down VM
+12-29 12:41:58.353  7082  7082 W file    : type=1400 audit(0.0:109): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libz.so.1.3.1" dev="dm-34" ino=139313 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:41:58.353  7082  7082 W file    : type=1400 audit(0.0:110): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libcrypto.so.3" dev="dm-34" ino=140062 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:41:58.361  7083  7083 W uname   : type=1400 audit(0.0:111): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libcrypto.so.3" dev="dm-34" ino=140062 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file
+12-29 12:41:58.361  7083  7083 W uname   : type=1400 audit(0.0:112): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libz.so.1.3.1" dev="dm-34" ino=139313 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file
+12-29 12:42:01.951  7110  7110 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:42:01.955  7110  7110 I AndroidRuntime: Using default boot image
+12-29 12:42:01.955  7110  7110 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:42:02.106  7110  7110 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:42:03.230  7110  7110 D AndroidRuntime: Shutting down VM
+12-29 12:42:04.812  4562  4570 I vn.tds.tube2mp3: Background young concurrent copying GC freed 164905(5667KB) AllocSpace objects, 12(792KB) LOS objects, 40% free, 9293KB/15MB, paused 9.976ms,8us total 83.348ms
+12-29 12:42:06.451  7253  7253 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:42:06.567  7271  7271 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:42:06.620  7288  7288 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:42:06.682  7306  7306 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:42:07.424  7327  7327 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:42:07.450  7327  7327 I AndroidRuntime: Using default boot image
+12-29 12:42:07.450  7327  7327 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:42:07.799  7327  7327 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:42:08.966  7327  7327 D AndroidRuntime: Shutting down VM
+12-29 12:42:10.244  7389  7389 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:42:10.248  7389  7389 I AndroidRuntime: Using default boot image
+12-29 12:42:10.248  7389  7389 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:42:10.334  7389  7389 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:42:11.366  7389  7389 D AndroidRuntime: Shutting down VM
+12-29 12:42:12.256  7407  7407 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:42:12.258  7407  7407 I AndroidRuntime: Using default boot image
+12-29 12:42:12.258  7407  7407 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:42:12.330  7407  7407 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:42:13.385  7407  7407 D AndroidRuntime: Shutting down VM
+12-29 12:42:21.766  7476  7476 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:42:21.773  7476  7476 I AndroidRuntime: Using default boot image
+12-29 12:42:21.773  7476  7476 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:42:21.920  7476  7476 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:42:22.962  7476  7476 D AndroidRuntime: Shutting down VM
+12-29 12:42:25.863  7500  7500 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:42:25.866  7500  7500 I AndroidRuntime: Using default boot image
+12-29 12:42:25.866  7500  7500 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:42:25.948  7500  7500 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:42:26.992  7500  7500 D AndroidRuntime: Shutting down VM
+12-29 12:42:27.837  7524  7524 W libpython.so: type=1400 audit(0.0:115): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:42:27.837  7525  7525 W libpython.so: type=1400 audit(0.0:116): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:42:27.837  7524  7524 W libpython.so: type=1400 audit(0.0:117): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:42:27.837  7524  7524 W libpython.so: type=1400 audit(0.0:118): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:42:27.837  7524  7524 W libpython.so: type=1400 audit(0.0:119): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:42:27.837  7525  7525 W libpython.so: type=1400 audit(0.0:120): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:42:27.837  7525  7525 W libpython.so: type=1400 audit(0.0:121): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:42:27.837  7525  7525 W libpython.so: type=1400 audit(0.0:122): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:42:27.893  7524  7524 W libpython.so: type=1400 audit(0.0:123): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libandroid-support.so" dev="dm-34" ino=139308 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:42:27.932  4562  4562 W vn.tds.tube2mp3: Entry not found
+12-29 12:42:27.981  4562  7534 I cr_VariationsUtils: Failed reading seed file "/data/user/0/vn.tds.tube2mp3/app_webview/variations_seed_new"
+12-29 12:42:27.981  4562  7534 I cr_VariationsUtils: Failed reading seed file "/data/user/0/vn.tds.tube2mp3/app_webview/variations_seed"
+12-29 12:42:28.045   481   523 I ActivityManager: Start proc 7539:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {vn.tds.tube2mp3/org.chromium.content.app.SandboxedProcessService0:0}
+12-29 12:42:28.109  7539  7539 I cr_WebViewApkApp: Launched version=109.0.5414.123 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-29 12:42:28.219   481   523 I ActivityManager: Start proc 7574:com.google.android.webview:webview_apk/u0a123 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-29 12:42:28.256   481  2332 D ConnectivityService: requestNetwork for uid/pid:10174/4562 activeRequest: null callbackRequest: 151 [NetworkRequest [ REQUEST id=152, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: vn.tds.tube2mp3 UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-29 12:42:28.284   481   710 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=152, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: vn.tds.tube2mp3 UnderlyingNetworks: Null] ]
+12-29 12:42:28.286   481   710 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=152, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: vn.tds.tube2mp3 UnderlyingNetworks: Null] ]
+12-29 12:42:28.288   481   710 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=152, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: vn.tds.tube2mp3 UnderlyingNetworks: Null] ]
+12-29 12:42:28.289   481   710 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=152, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10174 RequestorUid: 10174 RequestorPkg: vn.tds.tube2mp3 UnderlyingNetworks: Null] ]
+12-29 12:42:28.548  7574  7600 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:48)
+12-29 12:42:28.905  7525  7525 W libpython.so: type=1400 audit(0.0:210): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/python3.12/site-packages/Cryptodome/Math/_modexp.abi3.so" dev="dm-34" ino=140184 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:42:28.945  7524  7524 W libpython.so: type=1400 audit(0.0:211): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/python3.12/lib-dynload/_opcode.cpython-312.so" dev="dm-34" ino=139712 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:42:28.969  7525  7525 W libpython.so: type=1400 audit(0.0:212): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/python3.12/lib-dynload/_opcode.cpython-312.so" dev="dm-34" ino=139712 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:42:28.985  7525  7525 W libpython.so: type=1400 audit(0.0:213): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/python3.12/lib-dynload/_elementtree.cpython-312.so" dev="dm-34" ino=139718 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:42:28.985  7524  7524 W libpython.so: type=1400 audit(0.0:214): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/python3.12/lib-dynload/_elementtree.cpython-312.so" dev="dm-34" ino=139718 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:42:29.048  7574  7597 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:48)
+12-29 12:42:29.048  7574  7597 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:48)
+12-29 12:42:29.087  7574  7599 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:48)
+12-29 12:42:29.133  4562  4562 I chromium: [INFO:CONSOLE(148)] "Unrecognized feature: 'picture-in-picture'.", source: https://www.youtube.com/s/player/4c4e7363/www-widgetapi.vflset/www-widgetapi.js (148)
+12-29 12:42:29.133  4562  4562 I chromium: [INFO:CONSOLE(148)] "Unrecognized feature: 'web-share'.", source: https://www.youtube.com/s/player/4c4e7363/www-widgetapi.vflset/www-widgetapi.js (148)
+12-29 12:42:29.264  4562  4562 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'ch-ua-form-factors'.", source:  (0)
+12-29 12:42:29.929  7524  7524 W libpython.so: type=1400 audit(0.0:224): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/python3.12/lib-dynload/_heapq.cpython-312.so" dev="dm-34" ino=139768 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:42:29.997  7525  7525 W libpython.so: type=1400 audit(0.0:225): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/python3.12/lib-dynload/_asyncio.cpython-312.so" dev="dm-34" ino=139730 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:42:30.085  7524  7524 W libpython.so: type=1400 audit(0.0:226): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/python3.12/lib-dynload/_asyncio.cpython-312.so" dev="dm-34" ino=139730 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:42:30.749  7524  7524 W libpython.so: type=1400 audit(0.0:227): avc: denied { ioctl } for path="pipe:[76694]" dev="pipefs" ino=76694 ioctlcmd=0x5413 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tclass=fifo_file permissive=0 app=vn.tds.tube2mp3
+12-29 12:42:30.840  4562  7558 W chromium: [WARNING:aw_contents_io_thread_client.cc(270)] No IoThreadClient associated with parent RenderFrameHost.
+12-29 12:42:30.842  7539  7612 E chromium: [ERROR:tile_manager.cc(826)] WARNING: tile memory limits exceeded, some content may not draw
+12-29 12:42:30.842  7539  7612 E chromium: [ERROR:tile_manager.cc(826)] WARNING: tile memory limits exceeded, some content may not draw
+12-29 12:42:30.977  7525  7525 W libpython.so: type=1400 audit(0.0:228): avc: denied { ioctl } for path="pipe:[75595]" dev="pipefs" ino=75595 ioctlcmd=0x5413 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tclass=fifo_file permissive=0 app=vn.tds.tube2mp3
+12-29 12:42:31.237  7646  7646 W file    : type=1400 audit(0.0:229): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libcrypto.so.3" dev="dm-34" ino=140062 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:42:31.237  7646  7646 W file    : type=1400 audit(0.0:230): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libz.so.1.3.1" dev="dm-34" ino=139313 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:42:31.249  7647  7647 W uname   : type=1400 audit(0.0:231): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libcrypto.so.3" dev="dm-34" ino=140062 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file
+12-29 12:42:31.249  7647  7647 W uname   : type=1400 audit(0.0:232): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libz.so.1.3.1" dev="dm-34" ino=139313 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file
+12-29 12:42:31.285  7648  7648 W file    : type=1400 audit(0.0:233): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libz.so.1.3.1" dev="dm-34" ino=139313 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:42:31.350   481  2064 W ActivityManager: Exception when unbinding service vn.tds.tube2mp3/org.chromium.content.app.SandboxedProcessService0:0
+12-29 12:42:31.352   481  2064 I ActivityManager: Killing 7539:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a174i0 (adj 905): isolated not needed
+12-29 12:42:32.789  7674  7674 W libqjs.so: type=1400 audit(0.0:241): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:42:32.801  7674  7674 W libqjs.so: type=1400 audit(0.0:242): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:42:32.801  7674  7674 W libqjs.so: type=1400 audit(0.0:243): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:42:32.801  7674  7674 W libqjs.so: type=1400 audit(0.0:244): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:42:35.097  7687  7687 W libpython.so: type=1400 audit(0.0:245): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:42:35.097  7687  7687 W libpython.so: type=1400 audit(0.0:246): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:42:35.097  7687  7687 W libpython.so: type=1400 audit(0.0:247): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:42:35.097  7687  7687 W libpython.so: type=1400 audit(0.0:248): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:42:35.097  7687  7687 W libpython.so: type=1400 audit(0.0:249): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libandroid-support.so" dev="dm-34" ino=139308 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:42:35.097  7687  7687 W libpython.so: type=1400 audit(0.0:250): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libpython3.12.so.1.0" dev="dm-34" ino=140056 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:42:36.145  7693  7693 W file    : type=1400 audit(0.0:301): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libz.so.1.3.1" dev="dm-34" ino=139313 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:42:36.145  7693  7693 W file    : type=1400 audit(0.0:302): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libcrypto.so.3" dev="dm-34" ino=140062 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:42:36.149  7694  7694 W uname   : type=1400 audit(0.0:303): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libz.so.1.3.1" dev="dm-34" ino=139313 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file
+12-29 12:42:36.149  7694  7694 W uname   : type=1400 audit(0.0:304): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libcrypto.so.3" dev="dm-34" ino=140062 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file
+12-29 12:43:00.146  7712  7712 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:43:00.150  7712  7712 I AndroidRuntime: Using default boot image
+12-29 12:43:00.150  7712  7712 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:43:00.227  7712  7712 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:43:01.283  7712  7712 D AndroidRuntime: Shutting down VM
+12-29 12:43:02.167  7730  7730 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:43:02.169  7730  7730 I AndroidRuntime: Using default boot image
+12-29 12:43:02.169  7730  7730 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:43:02.238  7730  7730 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:43:03.253  7730  7730 D AndroidRuntime: Shutting down VM
+12-29 12:43:06.154  7767  7767 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:43:06.157  7767  7767 I AndroidRuntime: Using default boot image
+12-29 12:43:06.157  7767  7767 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:43:06.228  7767  7767 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:43:07.257  7767  7767 D AndroidRuntime: Shutting down VM
+12-29 12:43:08.475   481  2075 I WindowManager: finishDrawing of orientation change: Window{1fc702b u0 vn.tds.tube2mp3/vn.tds.tube2mp3.MainActivity} 163ms
+12-29 12:43:08.514   481   515 I WindowManager: Screen frozen for +393ms due to Window{1fc702b u0 vn.tds.tube2mp3/vn.tds.tube2mp3.MainActivity}
+12-29 12:43:08.645  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=null}, true)
+12-29 12:43:14.539  7837  7837 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:43:14.550  7837  7837 I AndroidRuntime: Using default boot image
+12-29 12:43:14.550  7837  7837 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:43:14.664  7837  7837 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:43:15.688  7837  7837 D AndroidRuntime: Shutting down VM
+12-29 12:43:16.759  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=null}, false)
+12-29 12:43:18.609  7863  7863 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:43:18.615  7863  7863 I AndroidRuntime: Using default boot image
+12-29 12:43:18.615  7863  7863 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:43:18.695  7863  7863 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:43:19.711  7863  7863 D AndroidRuntime: Shutting down VM
+12-29 12:43:21.905  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=null}, true)
+12-29 12:43:22.383   481  2332 I WindowManager: finishDrawing of orientation change: Window{1fc702b u0 vn.tds.tube2mp3/vn.tds.tube2mp3.MainActivity} 498ms
+12-29 12:43:22.406   481   515 I WindowManager: Screen frozen for +628ms due to Window{1fc702b u0 vn.tds.tube2mp3/vn.tds.tube2mp3.MainActivity}
+12-29 12:43:26.235  7897  7897 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:43:26.238  7897  7897 I AndroidRuntime: Using default boot image
+12-29 12:43:26.238  7897  7897 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:43:26.323  7897  7897 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:43:27.379  7897  7897 D AndroidRuntime: Shutting down VM
+12-29 12:43:28.277   481  2092 I MediaFocusControl: requestAudioFocus() from uid/pid 10174/4562 AA=USAGE_MEDIA/CONTENT_TYPE_MUSIC clientId=android.media.AudioManager@a45139eandroidx.media3.exoplayer.AudioFocusManager$AudioFocusListener@597ae7f callingPack=vn.tds.tube2mp3 req=1 flags=0x0 sdk=35
+12-29 12:43:28.283   481  2092 I MediaSessionStack: onPlaybackStateChanged - Pushing session to top | record: vn.tds.tube2mp3/androidx.media3.session.id. (userId=0)
+12-29 12:43:28.367   481   481 D MediaSessionService: Media button session is changed to vn.tds.tube2mp3/androidx.media3.session.id. (userId=0)
+12-29 12:43:28.377   971   971 I MediaPlayerList: onMediaKeyEventSessionChanged: token=vn.tds.tube2mp3
+12-29 12:43:28.384   971   971 D MediaPlayerList: setActivePlayer(): setting player to vn.tds.tube2mp3
+12-29 12:43:28.413   971   971 D MediaPlayerList: onActiveSessionsChanged: controller: vn.tds.tube2mp3
+12-29 12:43:28.413   971   971 D MediaPlayerList: Already have a controller for the player: vn.tds.tube2mp3, updating instead
+12-29 12:43:28.453   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=0, buffered position=0, speed=1.0, updated=243651, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:43:28.454   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:43:28.456   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=0, buffered position=0, speed=1.0, updated=243655, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:43:28.456   971   971 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 tried to update with no new data
+12-29 12:43:28.468  4562  4570 I vn.tds.tube2mp3: Background concurrent copying GC freed 153245(5772KB) AllocSpace objects, 33(904KB) LOS objects, 49% free, 10MB/21MB, paused 33us,19us total 134.627ms
+12-29 12:43:28.712   775   775 D MediaResumeListener: Checking for service component for vn.tds.tube2mp3
+12-29 12:43:30.503  7939  7939 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:43:30.506  7939  7939 I AndroidRuntime: Using default boot image
+12-29 12:43:30.506  7939  7939 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:43:30.590  7939  7939 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:43:31.637  7939  7939 D AndroidRuntime: Shutting down VM
+12-29 12:43:32.023   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=3582, buffered position=10000, speed=1.0, updated=247221, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:43:32.025   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:43:35.025   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=6579, buffered position=10000, speed=1.0, updated=250223, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:43:35.026   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:43:38.026   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=9588, buffered position=10000, speed=1.0, updated=253225, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:43:38.027   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:43:38.452   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=14, buffered position=10000, speed=1.0, updated=253650, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:43:38.453   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:43:38.454   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=14, buffered position=10000, speed=1.0, updated=253651, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:43:38.454   971   971 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 tried to update with no new data
+12-29 12:43:41.464   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=3026, buffered position=10000, speed=1.0, updated=256663, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:43:41.465   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:43:44.466   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=6029, buffered position=10000, speed=1.0, updated=259665, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:43:44.467   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:43:47.469   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=9029, buffered position=10000, speed=1.0, updated=262667, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:43:47.469   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:43:48.453   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=16, buffered position=10000, speed=1.0, updated=263652, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:43:48.454   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:43:48.455   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=16, buffered position=10000, speed=1.0, updated=263653, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:43:48.455   971   971 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 tried to update with no new data
+12-29 12:43:48.564   971   971 V AudioMediaPlayerWrapper: onQueueChanged(): vn.tds.tube2mp3
+12-29 12:43:48.565   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:43:48.566   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=6, position=0, buffered position=0, speed=0.0, updated=263764, actions=7339671, custom actions=[], active item id=0, error=null}
+12-29 12:43:48.567   971   971 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 tried to update with no new data
+12-29 12:43:48.567   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=6, position=0, buffered position=0, speed=0.0, updated=263766, actions=7339671, custom actions=[], active item id=0, error=null}
+12-29 12:43:48.567   971   971 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 tried to update with no new data
+12-29 12:43:48.568   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=6, position=0, buffered position=0, speed=0.0, updated=263766, actions=7339671, custom actions=[], active item id=0, error=null}
+12-29 12:43:48.568   971   971 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 tried to update with no new data
+12-29 12:43:48.569   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=6, position=0, buffered position=0, speed=0.0, updated=263768, actions=7339671, custom actions=[], active item id=0, error=null}
+12-29 12:43:48.569   971   971 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 tried to update with no new data
+12-29 12:43:48.570   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=6, position=0, buffered position=0, speed=0.0, updated=263768, actions=7339671, custom actions=[], active item id=0, error=null}
+12-29 12:43:48.570   971   971 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 tried to update with no new data
+12-29 12:43:48.578   971   971 V AudioMediaPlayerWrapper: onQueueChanged(): vn.tds.tube2mp3
+12-29 12:43:48.578   971   971 W AudioMediaPlayerWrapper: onQueueChanged(): vn.tds.tube2mp3 tried to update with no new data
+12-29 12:43:48.599   971   971 V AudioMediaPlayerWrapper: onQueueChanged(): vn.tds.tube2mp3
+12-29 12:43:48.600   971   971 W AudioMediaPlayerWrapper: onQueueChanged(): vn.tds.tube2mp3 tried to update with no new data
+12-29 12:43:48.601   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=6, position=0, buffered position=0, speed=0.0, updated=263800, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:43:48.601   971   971 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 tried to update with no new data
+12-29 12:43:48.621   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=0, buffered position=6217, speed=1.0, updated=263819, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:43:48.624   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:43:48.626   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=0, buffered position=6217, speed=1.0, updated=263825, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:43:48.626   971   971 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 tried to update with no new data
+12-29 12:43:48.675   481   481 I NotificationService: Cannot find enqueued record for key: 0|vn.tds.tube2mp3|1|null|10174
+12-29 12:43:51.654   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=2867, buffered position=131030, speed=1.0, updated=266852, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:43:51.654   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:43:54.655   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=5868, buffered position=131030, speed=1.0, updated=269854, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:43:54.655   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:43:57.656   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=8861, buffered position=131030, speed=1.0, updated=272855, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:43:57.657   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:00.658   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=11870, buffered position=131030, speed=1.0, updated=275856, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:00.660   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:03.659   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=14863, buffered position=131030, speed=1.0, updated=278858, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:03.660   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:06.661   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=17868, buffered position=131030, speed=1.0, updated=281859, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:06.661   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:09.662   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=20875, buffered position=131030, speed=1.0, updated=284861, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:09.663   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:12.664   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=23878, buffered position=131030, speed=1.0, updated=287863, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:12.665   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:15.665   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=26877, buffered position=131030, speed=1.0, updated=290864, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:15.666   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:18.666   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=29872, buffered position=131030, speed=1.0, updated=293865, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:18.667   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:21.667   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=32878, buffered position=131030, speed=1.0, updated=296865, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:21.667   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:24.668   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=35881, buffered position=131030, speed=1.0, updated=299866, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:24.668   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:27.669   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=38878, buffered position=131030, speed=1.0, updated=302868, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:27.670   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:30.670   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=41876, buffered position=131030, speed=1.0, updated=305869, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:30.671   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:33.671   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=44877, buffered position=131030, speed=1.0, updated=308870, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:33.672   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:36.672   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=47878, buffered position=131030, speed=1.0, updated=311871, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:36.673   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:39.674   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=50881, buffered position=131030, speed=1.0, updated=314872, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:39.675   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:42.675   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=53881, buffered position=131030, speed=1.0, updated=317874, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:42.676   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:45.677   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=56884, buffered position=131030, speed=1.0, updated=320875, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:45.677   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:48.678   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=59889, buffered position=131030, speed=1.0, updated=323877, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:48.679   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:51.681   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=62891, buffered position=131030, speed=1.0, updated=326879, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:51.681   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:54.682   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=65886, buffered position=131030, speed=1.0, updated=329881, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:54.683   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:44:57.684   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=68891, buffered position=131030, speed=1.0, updated=332883, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:44:57.685   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:00.685   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=71892, buffered position=131030, speed=1.0, updated=335883, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:00.686   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:03.686   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=74891, buffered position=131030, speed=1.0, updated=338884, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:03.686   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:06.688   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=77894, buffered position=131030, speed=1.0, updated=341886, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:06.688   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:09.689   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=80900, buffered position=131030, speed=1.0, updated=344888, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:09.690   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:12.839   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=84049, buffered position=200045, speed=1.0, updated=348037, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:12.839   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:15.839   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=87049, buffered position=200045, speed=1.0, updated=351037, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:15.840   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:18.840   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=90050, buffered position=200045, speed=1.0, updated=354039, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:18.841   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:21.841   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=93052, buffered position=200045, speed=1.0, updated=357040, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:21.842   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:24.842   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=96051, buffered position=200045, speed=1.0, updated=360040, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:24.843   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:27.843   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=99053, buffered position=200045, speed=1.0, updated=363042, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:27.844   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:30.843   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=102056, buffered position=200045, speed=1.0, updated=366042, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:30.844   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:33.845   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=105055, buffered position=200045, speed=1.0, updated=369043, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:33.846   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:36.845   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=108059, buffered position=200045, speed=1.0, updated=372044, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:36.846   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:39.846   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=111050, buffered position=200045, speed=1.0, updated=375045, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:39.847   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:42.847   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=114051, buffered position=200045, speed=1.0, updated=378046, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:42.847   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:45.848   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=117053, buffered position=200045, speed=1.0, updated=381046, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:45.849   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:47.759   481   522 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.USER_PRESENT flg=0x24200010 } to com.android.chrome/org.chromium.chrome.browser.sharing.click_to_call.ClickToCallMessageHandler$PhoneUnlockedReceiver
+12-29 12:45:48.244  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=null}, false)
+12-29 12:45:48.850   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=120062, buffered position=200045, speed=1.0, updated=384048, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:48.851   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:51.201  8164  8164 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:45:51.210  8164  8164 I AndroidRuntime: Using default boot image
+12-29 12:45:51.210  8164  8164 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:45:51.415  8164  8164 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:45:51.856   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=122986, buffered position=200045, speed=1.0, updated=387050, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:51.858   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:52.438  8164  8164 D AndroidRuntime: Shutting down VM
+12-29 12:45:53.314  8182  8182 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:45:53.316  8182  8182 I AndroidRuntime: Using default boot image
+12-29 12:45:53.316  8182  8182 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:45:53.410  8182  8182 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:45:54.440  8182  8182 D AndroidRuntime: Shutting down VM
+12-29 12:45:54.857   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=125988, buffered position=200045, speed=1.0, updated=390055, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:54.857   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:57.356  8207  8207 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:45:57.359  8207  8207 I AndroidRuntime: Using default boot image
+12-29 12:45:57.359  8207  8207 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:45:57.439  8207  8207 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:45:57.862   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=128996, buffered position=200045, speed=1.0, updated=393056, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:45:57.863   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:45:58.467  8207  8207 D AndroidRuntime: Shutting down VM
+12-29 12:46:00.861   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=132001, buffered position=200045, speed=1.0, updated=396059, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:46:00.862   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:46:03.605  8236  8236 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:46:03.608  8236  8236 I AndroidRuntime: Using default boot image
+12-29 12:46:03.608  8236  8236 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:46:03.680  8236  8236 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:46:03.870   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=134999, buffered position=200045, speed=1.0, updated=399064, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:46:03.874   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:46:04.733  8236  8236 D AndroidRuntime: Shutting down VM
+12-29 12:46:05.831  8262  8262 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:46:05.834  8262  8262 I AndroidRuntime: Using default boot image
+12-29 12:46:05.834  8262  8262 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:46:05.931  8262  8262 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:46:06.871   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=3, position=138003, buffered position=200045, speed=1.0, updated=402065, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:46:06.872   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:46:06.982  8262  8262 D AndroidRuntime: Shutting down VM
+12-29 12:46:07.867  8280  8280 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:46:07.870  8280  8280 I AndroidRuntime: Using default boot image
+12-29 12:46:07.870  8280  8280 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:46:07.951  8280  8280 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:46:09.000  8280  8280 D AndroidRuntime: Shutting down VM
+12-29 12:46:09.859   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=0, position=140990, buffered position=140990, speed=0.0, updated=405057, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:46:09.860   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=0, position=140990, buffered position=140990, speed=0.0, updated=405058, actions=7339999, custom actions=[], active item id=0, error=null}
+12-29 12:46:09.866   971   971 V AudioMediaPlayerWrapper: onQueueChanged(): vn.tds.tube2mp3
+12-29 12:46:09.867   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:46:09.868   971   971 V AudioMediaPlayerWrapper: trySendMediaUpdate(): Metadata has been updated for vn.tds.tube2mp3
+12-29 12:46:09.869   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=0, position=0, buffered position=0, speed=0.0, updated=405061, actions=7339655, custom actions=[], active item id=0, error=null}
+12-29 12:46:09.869   971   971 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 tried to update with no new data
+12-29 12:46:09.869   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=0, position=0, buffered position=0, speed=0.0, updated=405061, actions=7339655, custom actions=[], active item id=0, error=null}
+12-29 12:46:09.869   971   971 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 tried to update with no new data
+12-29 12:46:09.869   971   971 V AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 : PlaybackState {state=0, position=0, buffered position=0, speed=0.0, updated=405061, actions=7339655, custom actions=[], active item id=0, error=null}
+12-29 12:46:09.869   971   971 W AudioMediaPlayerWrapper: onPlaybackStateChanged(): vn.tds.tube2mp3 tried to update with no new data
+12-29 12:46:11.894  8305  8305 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:46:11.897  8305  8305 I AndroidRuntime: Using default boot image
+12-29 12:46:11.897  8305  8305 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:46:11.963  8305  8305 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:46:13.014  8305  8305 D AndroidRuntime: Shutting down VM
+12-29 12:46:17.904  8337  8337 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:46:17.907  8337  8337 I AndroidRuntime: Using default boot image
+12-29 12:46:17.907  8337  8337 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:46:17.973  8337  8337 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:46:18.994  8337  8337 D AndroidRuntime: Shutting down VM
+12-29 12:46:20.137  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=16908290 fieldName=null extras=null}, false)
+12-29 12:46:21.912  8362  8362 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:46:21.914  8362  8362 I AndroidRuntime: Using default boot image
+12-29 12:46:21.914  8362  8362 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:46:21.976  8362  8362 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:46:23.047  8362  8362 D AndroidRuntime: Shutting down VM
+12-29 12:46:24.104  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=null}, false)
+12-29 12:46:26.160  8391  8391 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:46:26.163  8391  8391 I AndroidRuntime: Using default boot image
+12-29 12:46:26.163  8391  8391 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:46:26.241  8391  8391 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:46:27.294  8391  8391 D AndroidRuntime: Shutting down VM
+12-29 12:46:28.281  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=16908290 fieldName=null extras=null}, false)
+12-29 12:46:30.193  8416  8416 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:46:30.195  8416  8416 I AndroidRuntime: Using default boot image
+12-29 12:46:30.195  8416  8416 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:46:30.261  8416  8416 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:46:31.342  8416  8416 D AndroidRuntime: Shutting down VM
+12-29 12:46:32.213   481  1610 D CoreBackPreview: Window{dfe6743 u0 vn.tds.tube2mp3/vn.tds.tube2mp3.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a3d51b5, mPriority=0}
+12-29 12:46:32.422   481  1610 E WindowManager: setOnBackInvokedCallback(): No window state for package:vn.tds.tube2mp3
+12-29 12:46:32.427  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=null}, false)
+12-29 12:46:35.249  8442  8442 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:46:35.252  8442  8442 I AndroidRuntime: Using default boot image
+12-29 12:46:35.252  8442  8442 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:46:35.317  8442  8442 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:46:36.341  8442  8442 D AndroidRuntime: Shutting down VM
+12-29 12:46:37.194  1614  1641 I MediaProvider: Deleted 0 0 1 0 0 0 0 items on external due to vn.tds.tube2mp3
+12-29 12:46:37.208   481   704 D CoreBackPreview: Window{dfe6743 u0 vn.tds.tube2mp3/vn.tds.tube2mp3.MainActivity}: Setting back callback null
+12-29 12:46:37.211   481   560 W InputManager-JNI: Input channel object 'dfe6743 vn.tds.tube2mp3/vn.tds.tube2mp3.MainActivity (client)' was disposed without first being removed with the input manager!
+12-29 12:46:37.297  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=null}, false)
+12-29 12:46:40.479  8466  8484 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-29 12:46:41.275  8491  8491 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:46:41.281  8491  8491 I AndroidRuntime: Using default boot image
+12-29 12:46:41.281  8491  8491 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:46:41.398  8491  8491 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:46:42.463  8491  8491 D AndroidRuntime: Shutting down VM
+12-29 12:46:46.597  8521  8521 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:46:46.601  8521  8521 I AndroidRuntime: Using default boot image
+12-29 12:46:46.601  8521  8521 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:46:46.685  8521  8521 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:46:47.714  8521  8521 D AndroidRuntime: Shutting down VM
+12-29 12:46:48.593  8547  8547 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:46:48.595  8547  8547 I AndroidRuntime: Using default boot image
+12-29 12:46:48.595  8547  8547 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:46:48.662  8547  8547 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:46:49.690  8547  8547 D AndroidRuntime: Shutting down VM
+12-29 12:46:53.579  8570  8570 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:46:53.581  8570  8570 I AndroidRuntime: Using default boot image
+12-29 12:46:53.581  8570  8570 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:46:53.646  8570  8570 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:46:54.698  8570  8570 D AndroidRuntime: Shutting down VM
+12-29 12:46:57.870  8599  8599 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:46:57.874  8599  8599 I AndroidRuntime: Using default boot image
+12-29 12:46:57.874  8599  8599 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:46:57.953  8599  8599 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:46:58.979  8599  8599 D AndroidRuntime: Shutting down VM
+12-29 12:46:59.856  8617  8617 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:46:59.859  8617  8617 I AndroidRuntime: Using default boot image
+12-29 12:46:59.859  8617  8617 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:46:59.930  8617  8617 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:47:00.970  8617  8617 D AndroidRuntime: Shutting down VM
+12-29 12:47:01.862   481  1796 D CoreBackPreview: Window{1741fdf u0 vn.tds.tube2mp3/vn.tds.tube2mp3.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@38ae571, mPriority=0}
+12-29 12:47:01.947  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=null}, false)
+12-29 12:47:05.086  8646  8646 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:47:05.089  8646  8646 I AndroidRuntime: Using default boot image
+12-29 12:47:05.089  8646  8646 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:47:05.158  8646  8646 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:47:06.195  8646  8646 D AndroidRuntime: Shutting down VM
+12-29 12:47:10.620   481   523 I ActivityManager: Start proc 8709:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i1 for  {com.google.android.gms/org.chromium.content.app.SandboxedProcessService0:0}
+12-29 12:47:10.653  8709  8709 I cr_WebViewApkApp: Launched version=109.0.5414.123 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-29 12:47:13.412  5527  5527 E chromium: [ERROR:web_contents_delegate.cc(239)] WebContentsDelegate::CheckMediaAccessPermission: Not supported.
+12-29 12:47:13.412  5527  5527 E chromium: [ERROR:web_contents_delegate.cc(239)] WebContentsDelegate::CheckMediaAccessPermission: Not supported.
+12-29 12:47:13.439  5527  8743 E cr_VideoCapture: 	at Bx0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:15)
+12-29 12:47:13.439  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.439  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getDeviceName(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.442  5527  8743 E cr_VideoCapture: 	at Bx0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:15)
+12-29 12:47:13.442  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.442  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getDeviceId(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.442  5527  8743 E cr_VideoCapture: 	at Bx0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:15)
+12-29 12:47:13.442  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.442  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getCaptureApiType(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.443  5527  8743 E cr_VideoCapture: 	at Bx0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:15)
+12-29 12:47:13.443  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.443  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getFacingMode(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.444  5527  8743 E cr_VideoCapture: 	at Bx0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:15)
+12-29 12:47:13.444  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.444  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isZoomSupported(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.444  5527  8743 E cr_VideoCapture: 	at Bx0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:15)
+12-29 12:47:13.444  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.444  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getDeviceSupportedFormats(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.521  5527  5527 E chromium: [ERROR:web_contents_delegate.cc(239)] WebContentsDelegate::CheckMediaAccessPermission: Not supported.
+12-29 12:47:13.521  5527  5527 E chromium: [ERROR:web_contents_delegate.cc(239)] WebContentsDelegate::CheckMediaAccessPermission: Not supported.
+12-29 12:47:13.522  5527  8743 E cr_VideoCapture: 	at Bx0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:15)
+12-29 12:47:13.522  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.522  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getDeviceName(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.524  5527  8743 E cr_VideoCapture: 	at Bx0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:15)
+12-29 12:47:13.524  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.524  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getDeviceId(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.524  5527  8743 E cr_VideoCapture: 	at Bx0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:15)
+12-29 12:47:13.524  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.524  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getCaptureApiType(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.524  5527  8743 E cr_VideoCapture: 	at Bx0.i(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:15)
+12-29 12:47:13.524  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.isLegacyOrDeprecatedDevice(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:13.524  5527  8743 E cr_VideoCapture: 	at org.chromium.media.VideoCaptureFactory.getFacingMode(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:1)
+12-29 12:47:14.568  4562  4570 W vn.tds.tube2mp3: Cleared Reference was only reachable from finalizer (only reported once)
+12-29 12:47:21.341  8789  8789 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:47:21.346  8789  8789 I AndroidRuntime: Using default boot image
+12-29 12:47:21.346  8789  8789 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:47:21.433  8789  8789 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:47:22.457  8789  8789 D AndroidRuntime: Shutting down VM
+12-29 12:47:23.840   481  1796 I ActivityManager: Killing 8709:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a119i1 (adj 0): isolated not needed
+12-29 12:47:23.862  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=null}, false)
+12-29 12:47:26.602  8825  8825 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:47:26.605  8825  8825 I AndroidRuntime: Using default boot image
+12-29 12:47:26.605  8825  8825 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:47:26.684  8825  8825 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:47:27.703  8825  8825 D AndroidRuntime: Shutting down VM
+12-29 12:47:28.580  8842  8842 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:47:28.582  8842  8842 I AndroidRuntime: Using default boot image
+12-29 12:47:28.582  8842  8842 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:47:28.655  8842  8842 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:47:29.666  8842  8842 D AndroidRuntime: Shutting down VM
+12-29 12:47:30.524   481   496 D CoreBackPreview: Window{1741fdf u0 vn.tds.tube2mp3/vn.tds.tube2mp3.MainActivity}: Setting back callback null
+12-29 12:47:30.528   481   496 W InputManager-JNI: Input channel object '1741fdf vn.tds.tube2mp3/vn.tds.tube2mp3.MainActivity (client)' was disposed without first being removed with the input manager!
+12-29 12:47:30.609  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=null}, false)
+12-29 12:47:32.531   481  1610 I ActivityTaskManager: START u0 {act=android.intent.action.SEND typ=text/plain flg=0x10000000 cmp=vn.tds.tube2mp3/.MainActivity (has extras)} from uid 2000
+12-29 12:47:32.545  8871  8871 W libpython.so: type=1400 audit(0.0:315): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:47:32.545  8871  8871 W libpython.so: type=1400 audit(0.0:316): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:47:32.545  8871  8871 W libpython.so: type=1400 audit(0.0:317): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:47:32.545  8871  8871 W libpython.so: type=1400 audit(0.0:318): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:47:32.545  8871  8871 W libpython.so: type=1400 audit(0.0:319): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libandroid-support.so" dev="dm-34" ino=139308 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:47:32.545  8871  8871 W libpython.so: type=1400 audit(0.0:320): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libpython3.12.so.1.0" dev="dm-34" ino=140056 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:47:33.785  8879  8879 W file    : type=1400 audit(0.0:371): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libcrypto.so.3" dev="dm-34" ino=140062 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:47:33.785  8879  8879 W file    : type=1400 audit(0.0:372): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libz.so.1.3.1" dev="dm-34" ino=139313 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file app=vn.tds.tube2mp3
+12-29 12:47:33.789  8880  8880 W uname   : type=1400 audit(0.0:373): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libcrypto.so.3" dev="dm-34" ino=140062 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file
+12-29 12:47:33.793  8880  8880 W uname   : type=1400 audit(0.0:374): avc: granted { execute } for path="/data/data/vn.tds.tube2mp3/no_backup/youtubedl-android/packages/python/usr/lib/libz.so.1.3.1" dev="dm-34" ino=139313 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:app_data_file:s0:c174,c256,c512,c768 tclass=file
+12-29 12:47:35.117  8885  8885 W libqjs.so: type=1400 audit(0.0:375): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:47:35.117  8885  8885 W libqjs.so: type=1400 audit(0.0:376): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:47:35.117  8885  8885 W libqjs.so: type=1400 audit(0.0:377): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:47:35.117  8885  8885 W libqjs.so: type=1400 audit(0.0:378): avc: denied { search } for name="tests" dev="dm-34" ino=65540 scontext=u:r:untrusted_app:s0:c174,c256,c512,c768 tcontext=u:object_r:shell_test_data_file:s0 tclass=dir permissive=0 app=vn.tds.tube2mp3
+12-29 12:47:57.806  8903  8903 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 12:47:57.808  8903  8903 I AndroidRuntime: Using default boot image
+12-29 12:47:57.808  8903  8903 I AndroidRuntime: Leaving lock profiling enabled
+12-29 12:47:57.881  8903  8903 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 12:47:58.910  8903  8903 D AndroidRuntime: Shutting down VM
+12-29 12:47:59.886  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=null}, true)
+12-29 12:47:59.958   481  2109 D CoreBackPreview: Window{1fc702b u0 vn.tds.tube2mp3/vn.tds.tube2mp3.MainActivity}: Setting back callback null
+12-29 12:47:59.959   481  2109 W InputManager-JNI: Input channel object '1fc702b vn.tds.tube2mp3/vn.tds.tube2mp3.MainActivity (client)' was disposed without first being removed with the input manager!
+12-29 12:48:00.090   481  1737 D CoreBackPreview: Window{c583dc1 u0 vn.tds.tube2mp3/vn.tds.tube2mp3.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f5584a7, mPriority=0}
+12-29 12:48:00.096  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=null}, true)
+12-29 12:48:00.266   481   827 I WindowManager: finishDrawing of relaunch: Window{c583dc1 u0 vn.tds.tube2mp3/vn.tds.tube2mp3.MainActivity} 368ms
+12-29 12:48:00.273  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=null}, true)
+12-29 12:48:00.726  1493  1493 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.tube2mp3 fieldId=-1 fieldName=null extras=null}, false)

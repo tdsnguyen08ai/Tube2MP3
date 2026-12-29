@@ -1,0 +1,36 @@
+x86_64
+
+Serving...
+Performing Incremental Install
+Success
+Install command complete in 10455 ms
+All files should be loaded. Notifying the device.
+
+media: Row: 0 _display_name=bai-thu.mp3, _data=/storage/emulated/0/Music/Tube2MP3/bai-thu.mp3, duration=60029
+Row: 1 _display_name=bai-hai.mp3, _data=/storage/emulated/0/Music/Tube2MP3/bai-hai.mp3, duration=90044
+
+start: Tube2MP3 | Đăng nhập | Tìm trên YouTube hoặc dán link | Nhập tên bài hát, ca sĩ hoặc chủ đề để bắt đầu. | Tìm kiếm | Tải xuống | Nghe nhạc
+library: Tube2MP3 | Đăng nhập | Chưa có bài nào. Nhạc tải xong sẽ nằm ở đây. | Tìm kiếm | Tải xuống | Nghe nhạc
+KHONG THAY: Phát
+search ok: True
+results: Tube2MP3 | Đăng nhập | blender open movie | Tìm trên YouTube hoặc dán link | Tất cả | Dưới 5 phút | 5-20 phút | Trên 20 phút | 7:45 | Spring - Blender Open Movie | Blender Studio · 11 triệu lượt xem | Tải MP3 | 4:23 | CHARGE - Blender Open Movie | Blender Studio · 2,5 triệu lượt xem | Tải MP3 | 10:30 | Sprite Fright - Blender Open Movie | Blender Studio · 9,6 triệu lượt xem | Tải MP3 | 3:58 | WING IT!   Blender Open Movie full movie 1 | Maceraci Cocuklar  · 3 lượt xem | Tải MP3 | 3:58 | WING IT! - Blender Open Movie | Blender Studio · 1,2 triệu lượt xem | Tải MP3 | We are making a feature film! | Blender Studio · 193 nghìn lượt xem | Tìm kiếm | Tải xuống | Nghe nhạc
+watch: Quay lại | Video này không cho phát trong app khác. | Mở bằng YouTube | Thử lại | Spring - Blender Open Movie | Blender Studio · 11 triệu lượt xem | Nghe nền | Tải MP3 rồi tự phát tiếp từ đoạn đang xem. Tắt màn hình vẫn nghe được. | Tải MP3 | Lưu xem sau | Chia sẻ | Toàn màn hình | Produced by Blender Studio. Made in Blender 2.8. Get the production files, assets and exclusive making-of videos by joining ... | Xem hết mô tả | Video liên quan | 3:09 | Spring - Blender Open Movie Showreel | Blender Studio · 1,4 triệu lượt xem | Tải MP3
+waiting: Spring - Blender Open Movie | Đang chuẩn bị… | Nhạc sẽ tự phát khi tải xong. Bạn có thể tắt màn hình ngay bây giờ. | Hủy
+screen: mWakefulness=Asleep
+session: state=PlaybackState {state=3, position=6579, buffered position=10000, speed=1.0, updated=250223, actions=733999 / description=Spring - Blender Open Movie, Đang tải để nghe nền, null / state=PlaybackState {state=7, position=0, buffered position=0, speed=0.0, updated=53191, actions=0, custom acti / state=PlaybackState {state=7, position=0, buffered position=0, speed=0.0, updated=53613, actions=0, custom acti
+foreground: ServiceRecord{f5108d1 u0 vn.tds.tube2mp3/.DownloadService} / isForeground=true / ServiceRecord{44588d1 u0 vn.tds.tube2mp3/.PlaybackService} / isForeground=true
+screen: mWakefulness=Asleep
+session: state=PlaybackState {state=3, position=26877, buffered position=131030, speed=1.0, updated=290864, actions=7339 / description=Spring - Blender Open Movie, Kênh thử, null / state=PlaybackState {state=7, position=0, buffered position=0, speed=0.0, updated=53191, actions=0, custom acti / state=PlaybackState {state=7, position=0, buffered position=0, speed=0.0, updated=53613, actions=0, custom acti
+foreground: ServiceRecord{44588d1 u0 vn.tds.tube2mp3/.PlaybackService} / isForeground=true
+screen: mWakefulness=Asleep
+session: state=PlaybackState {state=3, position=117053, buffered position=200045, speed=1.0, updated=381046, actions=733 / description=Spring - Blender Open Movie, Kênh thử, null / state=PlaybackState {state=7, position=0, buffered position=0, speed=0.0, updated=53191, actions=0, custom acti / state=PlaybackState {state=7, position=0, buffered position=0, speed=0.0, updated=53613, actions=0, custom acti
+foreground: ServiceRecord{44588d1 u0 vn.tds.tube2mp3/.PlaybackService} / isForeground=true
+after: Spring - Blender Open Movie | Kênh thử | 2:03 | 3:20 | Tốc độ 1x | Hẹn giờ tắt
+download ok: True
+downloads: Tube2MP3 | Đăng nhập | Link YouTube | Dán link | Hoặc trong app YouTube, bấm Chia sẻ rồi chọn Tube2MP3. | Chất lượng MP3 | 128 kbps | 192 kbps | 320 kbps | Vừa tải | Dọn danh sách | Spring - Blender Open Movie | Đã tải | Nghe | Bộ tải yt-dlp | 2026.12.12 | Cập nhật bộ tải | Spring - Blender Open Movie | Tìm kiếm | Tải xuống | Nghe nhạc
+missing: Tube2MP3 | Đăng nhập | Tất cả (0) | Yêu thích | Tạo playlist | Tìm bài hát, kênh | Chưa có trên máy này (1) | 3:20 | Spring - Blender Open Movie | Blender Studio | Tải MP3 | Bỏ khỏi danh sách này | Tìm kiếm | Tải xuống | Nghe nhạc
+home: Tube2MP3 | Đăng nhập | Tìm trên YouTube hoặc dán link | Tìm gần đây | Xóa tất cả | blender open movie | Xem sau (1) | 7:45 | Spring - Blender Open Movie | Blender Studio · 11 triệu lượt xem | Tải MP3 | Đã xem gần đây | Xóa tất cả | 7:45 | Spring - Blender Open Movie | Blender Studio · 11 triệu lượt xem | Tải MP3 | Tìm kiếm | Tải xuống | Nghe nhạc
+login: 
+cancelled: Tài khoản Google | Đăng nhập để lịch sử, yêu thích, xem sau và playlist giống nhau trên mọi máy. Dữ liệu nằm trong thư mục Tube2MP3 trên Google Drive của bạn. | Bạn chưa cho phép kết nối. | Đăng nhập Google | Đóng
+share: Tube2MP3 | Đăng nhập | https://youtu.be/aqz-KE-bpKQ | Link YouTube | YouTube đang tạm chặn mạng này. Hãy đợi một lúc, hoặc đổi giữa Wi-Fi và 4G. | Thử lại | Chất lượng MP3 | 128 kbps | 192 kbps | 320 kbps | Vừa tải | Dọn danh sách | Spring - Blender Open Movie | Tải MP3 | Bộ tải yt-dlp | 2026.12.12 | Cập nhật bộ tải | Tìm kiếm | Tải xuống | Nghe nhạc
+no crash
