@@ -103,7 +103,7 @@ if tap("Ghi am 1"):
 
 # File mới tự hiện khi mở lại app; file bị xóa thì báo mất.
 adb("push", "mau.m4a", "/sdcard/tmp.m4a"); adb("shell", f"mv /sdcard/tmp.m4a '{ROOT}/Moi(0911222333)_20261230100000.m4a'")
-adb("shell", f"rm '{ROOT}/{FILES[0]}'")
+adb("shell", f"rm '{ROOT}/{FILES[2]}'")
 adb("shell", "input", "keyevent", "3"); time.sleep(8)
 adb("shell", "am", "start", "-n", f"{PKG}/.MainActivity"); time.sleep(6)
 now("11-file-moi")

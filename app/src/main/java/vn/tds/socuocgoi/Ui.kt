@@ -310,16 +310,18 @@ private fun CallsTab(book: Book, list: LazyListState, model: AppModel, actions: 
 }
 
 @Composable
-fun Panel(content: @Composable () -> Unit) = Surface(
-    Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp),
+fun Panel(modifier: Modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp), content: @Composable () -> Unit) = Surface(
+    modifier.fillMaxWidth(),
     shape = RoundedCornerShape(12.dp), color = MaterialTheme.colorScheme.surfaceContainer
 ) { Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(12.dp)) { content() } }
 
 @Composable
-fun Confirm(title: String, text: String, action: String, onClose: () -> Unit, onYes: () -> Unit) = AlertDialog(
+fun Confirm(
+    title: String, text: String, action: String, onClose: () -> Unit, cancel: String = "Giữ lại", onYes: () -> Unit
+) = AlertDialog(
     onDismissRequest = onClose, title = { Text(title) }, text = { Text(text) },
     confirmButton = { TextButton({ onClose(); onYes() }) { Text(action, color = MaterialTheme.colorScheme.error) } },
-    dismissButton = { TextButton(onClose) { Text("Giữ lại") } }
+    dismissButton = { TextButton(onClose) { Text(cancel) } }
 )
 
 @Composable
@@ -416,7 +418,7 @@ private fun RecordTab(state: Recording, book: Book, model: AppModel, actions: Ac
 private fun Result(state: Recording.Finished, book: Book, model: AppModel, playback: Playback) {
     val context = LocalContext.current
     val rec = book.recs.find { it.id == state.recId }
-    Panel {
+    Panel(Modifier) {
         val bad = state.verdict == Verdict.SILENT
         Text(
             when (state.verdict) {

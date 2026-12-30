@@ -103,7 +103,7 @@ fun SettingsTab(ui: Ui, model: AppModel, actions: Actions) {
             "Tự xóa sau $value ngày?",
             if (own > 0) "Hiện có $own bản ghi do app tạo đã quá hạn và sẽ bị xóa ngay, không khôi phục được."
             else "Từ nay bản ghi do app tạo quá $value ngày sẽ bị xóa, trừ mục quan trọng.",
-            "Bật tự xóa", { days = null }
+            "Bật tự xóa", { days = null }, "Hủy"
         ) { Store.setKeepDays(value); model.refresh() }
     }
     if (consent) AlertDialog(
