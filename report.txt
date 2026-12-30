@@ -1,0 +1,53 @@
+Performing Streamed Install
+Success
+
+total 2080
+-rw-rw---- 1 root sdcard_rw 530666 2026-12-30 15:11 Anh Ba-2612291430.m4a
+-rw-rw---- 1 root sdcard_rw 530666 2026-12-30 15:11 Call recording Nguyen Van A_240115_143022.m4a
+-rw-rw---- 1 root sdcard_rw 530666 2026-12-30 15:11 Chi Hoa(0901234567)_20261230080500.m4a
+-rw-rw---- 1 root sdcard_rw 530666 2026-12-30 15:11 Ghi am 1.m4a
+
+01-dat-pin: Sổ cuộc gọi | Đặt mã PIN 4 đến 8 số để khóa app. App không lấy lại được PIN đã quên, nên hãy nhớ kỹ. | Mã PIN mới | Nhập lại mã PIN | Đặt mã PIN
+02-trong: Sổ cuộc gọi | Chọn thư mục ghi âm của máy | App đọc các bản ghi mà trình gọi điện của máy đã lưu. Chỉ cần chọn một lần, file mới sẽ tự hiện ở đây. | Chọn thư mục | Cuộc gọi | Ghi âm | Cài đặt
+03-chon-thu-muc: Call | Name | Anh Ba-2612291430.m4a | 531 kB | 3:11 PM | Call recording Nguyen Van A_240115_143022.m4a | 531 kB | 3:11 PM | Chi Hoa(0901234567)_20261230080500.m4a | 531 kB | 3:11 PM | Ghi am 1.m4a | 531 kB | 3:11 PM | SELECT
+KHONG THAY: USE THIS FOLDER
+KHONG THAY: Use this folder
+03b-cho-phep: Sổ cuộc gọi | Quét lại | Tìm tên, số, ngày, ghi chú | Quan trọng | Hôm nay | Ghi am 1 | 15:11 · 01:00 | Chi Hoa | 08:05 · 0901234567 · 01:00 | Hôm qua | Anh Ba | 14:30 · 01:00 | 15/01/2024 | Nguyen Van A | 14:30 · 01:00 | Cuộc gọi | Ghi âm | Cài đặt
+KHONG THAY: ALLOW
+KHONG THAY: Allow
+04-danh-sach: Sổ cuộc gọi | Quét lại | Tìm tên, số, ngày, ghi chú | Quan trọng | Hôm nay | Ghi am 1 | 15:11 · 01:00 | Chi Hoa | 08:05 · 0901234567 · 01:00 | Hôm qua | Anh Ba | 14:30 · 01:00 | 15/01/2024 | Nguyen Van A | 14:30 · 01:00 | Cuộc gọi | Ghi âm | Cài đặt
+05-tim: Sổ cuộc gọi | Quét lại | hoa | Tìm tên, số, ngày, ghi chú | Quan trọng | Hôm nay | Chi Hoa | 08:05 · 0901234567 · 01:00 | Cuộc gọi | Ghi âm | Cài đặt
+06-chi-tiet: Chi Hoa | 0901234567 · 30/12/2026 08:05 | Sửa tên, số, giờ | Chọn từ danh bạ | 00:00 | 01:00 | -10 giây | +10 giây | 0,75x | 1x | 1,25x | 1,5x | 2x | Thêm ghi chú tại 00:00 | Ghi chú | Thêm nhãn | Chi Hoa(0901234567)_20261230080500.m4a | Bỏ khỏi sổ | Xóa file
+07-nghe: Chi Hoa | 0901234567 · 30/12/2026 08:05 | Sửa tên, số, giờ | Chọn từ danh bạ | 00:26 | 01:00 | -10 giây | +10 giây | 0,75x | 1x | 1,25x | 1,5x | 2x | Thêm ghi chú tại 00:26 | Ghi chú | Thêm nhãn | Chi Hoa(0901234567)_20261230080500.m4a | Bỏ khỏi sổ | Xóa file
+08-da-ghi-chu: Chi Hoa | 0901234567 · 30/12/2026 08:05 | Sửa tên, số, giờ | Chọn từ danh bạ | 00:28 | 01:00 | -10 giây | +10 giây | 0,75x | 1x | 1,25x | 1,5x | 2x | Thêm ghi chú tại 00:28 | Mốc ghi chú | 00:28 | hen gap | Ghi chú | Due an | Thêm nhãn | Chi Hoa(0901234567)_20261230080500.m4a | Bỏ khỏi sổ | Xóa file
+09-sau-ghi-chu: Sổ cuộc gọi | Quét lại | Tìm tên, số, ngày, ghi chú | Quan trọng | Due an | Hôm nay | Ghi am 1 | 15:11 · 01:00 | Chi Hoa | 08:05 · 0901234567 · 01:00 · Due an | Hôm qua | Anh Ba | 14:30 · 01:00 | 15/01/2024 | Nguyen Van A | 14:30 · 01:00 | Cuộc gọi | Ghi âm | Cài đặt
+10-sua: Sửa thông tin | Ghi am 1 | Tên | Số điện thoại | 30/12/2026 15:11 | Ngày giờ | Hủy | Lưu
+10b-sua-xong: GXhi am 1 | 30/12/2026 15:11 | Sửa tên, số, giờ | Chọn từ danh bạ | 00:00 | 01:00 | -10 giây | +10 giây | 0,75x | 1x | 1,25x | 1,5x | 2x | Thêm ghi chú tại 00:00 | Ghi chú | Due an | Thêm nhãn | Ghi am 1.m4a | Bỏ khỏi sổ | Xóa file
+11-file-moi: Sổ cuộc gọi | Quét lại | Tìm tên, số, ngày, ghi chú | Quan trọng | Due an | Hôm nay | GXhi am 1 | 15:11 · 01:00 | Moi | 10:00 · 0911222333 · 01:00 | Chi Hoa | 08:05 · 0901234567 · 01:00 · Due an | Hôm qua | Anh Ba | 14:30 · 01:00 | File gốc không còn | 15/01/2024 | Nguyen Van A | 14:30 · 01:00 | Cuộc gọi | Ghi âm | Cài đặt
+12-ghi-am: Ghi âm | Ghi bằng micro của máy. Trong cuộc gọi, hãy bật loa ngoài để micro thu được tiếng bên kia. | Bắt đầu ghi | Kiểm tra máy | Android thường tắt tiếng micro của app khác trong lúc gọi, nên không phải máy nào cũng ghi được. Hãy gọi cho một người quen, bật loa ngoài, mở lại app rồi bấm nút dưới đây. | Ghi thử 10 giây | Cuộc gọi | Ghi âm | Cài đặt
+13-xin-quyen: Cần quyền micro | App chỉ dùng micro khi bạn bấm ghi, và luôn hiện thông báo trong lúc ghi. Quyền thông báo dùng để hiện nút Dừng. | Để sau | Tiếp tục
+14-dang-thu: Ghi âm | Máy không thu được tiếng | Hãy kiểm tra micro có bị che hoặc bị tắt trong cài đặt nhanh không, rồi thử lại. | Ghi bằng micro của máy. Trong cuộc gọi, hãy bật loa ngoài để micro thu được tiếng bên kia. | Bắt đầu ghi | Kiểm tra máy | Android thường tắt tiếng micro của app khác trong lúc gọi, nên không phải máy nào cũng ghi được. Hãy gọi cho một người quen, bật loa ngoài, mở lại app rồi bấm nút dưới đây. | Ghi thử 10 giây | Cuộc gọi | Ghi âm | Cài đặt
+15-ket-qua-ngoai-cuoc-goi: Ghi âm | Máy không thu được tiếng | Hãy kiểm tra micro có bị che hoặc bị tắt trong cài đặt nhanh không, rồi thử lại. | Ghi bằng micro của máy. Trong cuộc gọi, hãy bật loa ngoài để micro thu được tiếng bên kia. | Bắt đầu ghi | Kiểm tra máy | Android thường tắt tiếng micro của app khác trong lúc gọi, nên không phải máy nào cũng ghi được. Hãy gọi cho một người quen, bật loa ngoài, mở lại app rồi bấm nút dưới đây. | Ghi thử 10 giây | Cuộc gọi | Ghi âm | Cài đặt
+call: OK
+
+mode: - mode (internal) = NORMAL / - mode (external) = NORMAL
+17-ghi-trong-cuoc-goi: Ghi âm | 00:08 | Đang ghi. Nhớ bật loa ngoài. | Dừng | Cuộc gọi | Đang ghi | Cài đặt
+notif: (098 / Preparing for setup… / Đang ghi âm
+18-ket-qua-trong-cuoc-goi: Ghi âm | Bản ghi im lặng, coi như chưa ghi được | Hãy kiểm tra micro có bị che hoặc bị tắt trong cài đặt nhanh không, rồi thử lại. | Mở và đặt tên | Xóa bản này | Ghi bằng micro của máy. Trong cuộc gọi, hãy bật loa ngoài để micro thu được tiếng bên kia. | Bắt đầu ghi | Kiểm tra máy | Android thường tắt tiếng micro của app khác trong lúc gọi, nên không phải máy nào cũng ghi được. Hãy gọi cho một người quen, bật loa ngoài, mở lại app rồi bấm nút dưới đây. | Ghi thử 10 giây | Cuộc gọi | Ghi âm | Cài đặt
+19-ban-ghi: Chưa rõ người gọi | 30/12/2026 15:18 | Sửa tên, số, giờ | Chọn từ danh bạ | File này im lặng, không ghi được tiếng. | 00:00 | 00:09 | -10 giây | +10 giây | 0,75x | 1x | 1,25x | 1,5x | 2x | Thêm ghi chú tại 00:00 | Ghi chú | Due an | Thêm nhãn | 20261230_151816.m4a | Xóa file
+20-xac-nhan: Xóa bản ghi này? | File sẽ bị xóa hẳn khỏi máy, không khôi phục được. | Giữ lại | Xóa
+21-da-xoa: Đã xóa 1 bản ghi. | Đóng
+22-cai-dat: Cài đặt | Thư mục ghi âm | Recordings/Call | Đổi | Khóa app | Đổi mã PIN | Khóa ngay | PIN khóa sổ và ghi chú trong app. File gốc trong thư mục của máy vẫn mở được bằng app khác. | Tự xóa bản ghi cũ | Không xóa | 30 ngày | 90 ngày | 180 ngày | Bản ghi do app tạo sẽ tự xóa. File gốc của máy thì app hỏi bạn trước. Mục quan trọng luôn được giữ. | Sao lưu Google Drive | Đang tắt. App không gửi dữ liệu đi đâu. | Bật sao lưu | Cuộc gọi | Ghi âm | Cài đặt
+23-tu-xoa: Tự xóa sau 30 ngày? | Từ nay bản ghi do app tạo quá 30 ngày sẽ bị xóa, trừ mục quan trọng. | Hủy | Bật tự xóa
+24-sao-luu: Bật sao lưu? | File ghi âm, tên, số điện thoại và ghi chú sẽ được tải lên thư mục "So cuoc goi" trong Google Drive của bạn. Xóa trên máy không xóa bản trên Drive. | Để sau | Đăng nhập Google
+25-qua-han: Sổ cuộc gọi | Quét lại | 1 file gốc đã quá 30 ngày | App không tự xóa file gốc của máy. Bạn muốn xóa thì xác nhận ở đây. | Xem và xóa | Tìm tên, số, ngày, ghi chú | Quan trọng | Due an | Hôm nay | GXhi am 1 | 15:11 · 01:00 | Moi | 10:00 · 0911222333 · 01:00 | Chi Hoa | 08:05 · 0901234567 · 01:00 · Due an | Hôm qua | Anh Ba | 14:30 · 01:00 | File gốc không còn | 15/01/2024 | Cuộc gọi | Ghi âm | Cài đặt
+26-xoa-file-goc: Xóa 1 file gốc? | Các file này sẽ bị xóa hẳn khỏi máy, không khôi phục được: Nguyen Van A (15/01/2024 14:30). | Giữ lại | Xóa
+27-sau-xoa: Đã xóa 1 bản ghi. | Đóng
+files left: Chi Hoa(0901234567)_20261230080500.m4a
+Ghi am 1.m4a
+Moi(0911222333)_20261230100000.m4a
+
+28-toi: Sổ cuộc gọi | Quét lại | Tìm tên, số, ngày, ghi chú | Quan trọng | Due an | Hôm nay | GXhi am 1 | 15:11 · 01:00 | Moi | 10:00 · 0911222333 · 01:00 | Chi Hoa | 08:05 · 0901234567 · 01:00 · Due an | Hôm qua | Anh Ba | 14:30 · 01:00 | File gốc không còn | Cuộc gọi | Ghi âm | Cài đặt
+29-sai-pin: Sổ cuộc gọi | Mã PIN | Mã PIN không đúng. | Mở
+30-mo-lai: Sổ cuộc gọi | Quét lại | Tìm tên, số, ngày, ghi chú | Quan trọng | Due an | Hôm nay | GXhi am 1 | 15:11 · 01:00 | Moi | 10:00 · 0911222333 · 01:00 | Chi Hoa | 08:05 · 0901234567 · 01:00 · Due an | Hôm qua | Anh Ba | 14:30 · 01:00 | File gốc không còn | Cuộc gọi | Ghi âm | Cài đặt
+no crash

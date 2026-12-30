@@ -1,0 +1,562 @@
+12-30 15:14:24.832  1749  2087 V installed: DexInv: --- END '/data/app/vn.tds.socuocgoi-CYt9Y_vDQlB86geKdetZaw==/base.apk' (success) ---
+12-30 15:14:25.517  2287  2287 D ImsResolver: maybeAddedImsService, packageName: vn.tds.socuocgoi
+12-30 15:14:25.720  2002  2705 I ActivityManager: START u0 {flg=0x10000000 cmp=vn.tds.socuocgoi/.MainActivity} from uid 2000
+12-30 15:14:25.899  2002  2026 I ActivityManager: Start proc 5151:vn.tds.socuocgoi/u0a86 for activity vn.tds.socuocgoi/.MainActivity
+12-30 15:14:26.719  5151  5151 I chatty  : uid=10086(vn.tds.socuocgoi) identical 1 line
+12-30 15:14:26.970  2184  5080 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:vn.tds.socuocgoi flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-30 15:14:26.973  2184  5093 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:vn.tds.socuocgoi flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-30 15:14:27.027  2530  5087 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:vn.tds.socuocgoi flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-30 15:14:27.100  2002  2032 I ActivityManager: Displayed vn.tds.socuocgoi/.MainActivity: +1s243ms
+12-30 15:14:27.243  2530  5087 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://hUpLfXiEfYGyjtCcBjVFdCILeWGNK22wjmPVw8oNxrsswCHhbGCyj2uju85bjFUzrL-xHOghhmJv-Ym6lNDxHw==@vn.tds.socuocgoi/ was not found. Marking affiliation data as stale...
+12-30 15:14:27.421  5151  5168 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=19a770e7-84f4-4dd1-aded-f7deaf03a00d, tags={ vn.tds.socuocgoi.UpkeepWorker } ]
+12-30 15:14:32.296  5151  5251 D ProfileInstaller: Installing profile for vn.tds.socuocgoi
+12-30 15:14:35.482  5294  5294 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:14:35.860  5294  5294 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:14:36.301  2184  5079 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package:vn.tds.socuocgoi flg=0x45000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-30 15:14:36.324  2287  2287 D ImsResolver: maybeAddedImsService, packageName: vn.tds.socuocgoi
+12-30 15:14:36.968  5294  5294 D AndroidRuntime: Shutting down VM
+12-30 15:14:37.140  5331  5331 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:14:37.185  5331  5331 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:14:38.280  5331  5331 D AndroidRuntime: Shutting down VM
+12-30 15:14:38.424  5359  5359 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:14:38.476  5359  5359 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:14:38.497  5359  5359 D AndroidRuntime: Shutting down VM
+12-30 15:14:38.601  2886  2886 W Conv2QueryExtension: Conv2Query not enabled due to current app [vn.tds.socuocgoi] not in whitelist
+12-30 15:14:40.625  5394  5394 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:14:40.663  5394  5394 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:14:40.821  5394  5394 D AndroidRuntime: Shutting down VM
+12-30 15:14:41.987  5420  5420 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:14:42.033  5420  5420 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:14:43.077  5420  5420 D AndroidRuntime: Shutting down VM
+12-30 15:14:43.185  5455  5455 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:14:43.186  2002  2059 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:vn.tds.socuocgoi flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+12-30 15:14:43.186  2002  2024 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:vn.tds.socuocgoi flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-30 15:14:43.187  2002  2024 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:vn.tds.socuocgoi flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-30 15:14:43.187  2002  2024 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:vn.tds.socuocgoi flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-30 15:14:43.187  2002  2024 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:vn.tds.socuocgoi flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-30 15:14:43.187  2002  2024 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:vn.tds.socuocgoi flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-30 15:14:43.244  5455  5455 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:14:43.260  5455  5455 D AndroidRuntime: Shutting down VM
+12-30 15:14:43.337  2886  2886 W Conv2QueryExtension: Conv2Query not enabled due to current app [vn.tds.socuocgoi] not in whitelist
+12-30 15:14:45.386  5484  5484 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:14:45.424  5484  5484 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:14:45.434  5484  5484 D AndroidRuntime: Shutting down VM
+12-30 15:14:46.537  5496  5496 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:14:46.572  5496  5496 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:14:46.579  5496  5496 D AndroidRuntime: Shutting down VM
+12-30 15:14:48.644  5509  5509 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:14:48.681  5509  5509 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:14:49.708  5509  5509 D AndroidRuntime: Shutting down VM
+12-30 15:14:49.793  5523  5523 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:14:49.830  5523  5523 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:14:49.886  5523  5523 D AndroidRuntime: Shutting down VM
+12-30 15:14:56.125  5638  5638 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:14:56.160  5638  5638 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:14:57.192  5638  5638 D AndroidRuntime: Shutting down VM
+12-30 15:14:57.278  5652  5652 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:14:57.321  5652  5652 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:14:58.348  5652  5652 D AndroidRuntime: Shutting down VM
+12-30 15:14:58.434  5666  5666 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:14:58.471  5666  5666 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:14:58.520  5666  5666 D AndroidRuntime: Shutting down VM
+12-30 15:15:04.763  5823  5823 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:04.799  5823  5823 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:15:05.838  5823  5823 D AndroidRuntime: Shutting down VM
+12-30 15:15:05.930  5838  5838 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:05.970  5838  5838 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:15:07.014  5838  5838 D AndroidRuntime: Shutting down VM
+12-30 15:15:07.113  5852  5852 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:07.154  5852  5852 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:15:08.193  5852  5852 D AndroidRuntime: Shutting down VM
+12-30 15:15:08.283  5866  5866 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:08.323  5866  5866 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:15:09.367  5866  5866 D AndroidRuntime: Shutting down VM
+12-30 15:15:09.455  5880  5880 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:09.492  5880  5880 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:15:09.497  5880  5880 D AndroidRuntime: Shutting down VM
+12-30 15:15:13.774  5926  5926 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:13.809  5926  5926 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:15:14.856  5926  5926 D AndroidRuntime: Shutting down VM
+12-30 15:15:14.948  5941  5941 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:14.985  5941  5941 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:15:16.025  5941  5941 D AndroidRuntime: Shutting down VM
+12-30 15:15:16.114  5958  5958 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:16.150  5958  5958 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:15:17.183  5958  5958 D AndroidRuntime: Shutting down VM
+12-30 15:15:25.422  6004  6004 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:25.459  6004  6004 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:15:26.507  6004  6004 D AndroidRuntime: Shutting down VM
+12-30 15:15:26.582  6018  6018 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:26.618  6018  6018 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:15:27.647  6018  6018 D AndroidRuntime: Shutting down VM
+12-30 15:15:27.737  6032  6032 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:27.774  6032  6032 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:15:27.784  6032  6032 D AndroidRuntime: Shutting down VM
+12-30 15:15:27.918  2886  2886 I LatinIme: onActivate() : EditorInfo = Package = vn.tds.socuocgoi : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : Incognito = Disable
+12-30 15:15:28.028  2886  2886 W Conv2QueryExtension: Conv2Query not enabled due to current app [vn.tds.socuocgoi] not in whitelist
+12-30 15:15:29.880  6045  6045 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:29.916  6045  6045 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:15:29.930  6045  6045 D AndroidRuntime: Shutting down VM
+12-30 15:15:31.224  6059  6059 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:31.260  6059  6059 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:15:32.286  6059  6059 D AndroidRuntime: Shutting down VM
+12-30 15:15:32.383  6074  6074 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:32.418  6074  6074 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:15:33.445  6074  6074 D AndroidRuntime: Shutting down VM
+12-30 15:15:33.580  6090  6090 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:33.617  6090  6090 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:15:33.625  6090  6090 D AndroidRuntime: Shutting down VM
+12-30 15:15:33.643  2886  2886 I LatinIme: onActivate() : EditorInfo = Package = vn.tds.socuocgoi : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : Incognito = Disable
+12-30 15:15:33.831  2886  2886 W Conv2QueryExtension: Conv2Query not enabled due to current app [vn.tds.socuocgoi] not in whitelist
+12-30 15:15:35.689  6101  6101 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:35.743  6101  6101 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:15:35.749  6101  6101 D AndroidRuntime: Shutting down VM
+12-30 15:15:37.814  6111  6111 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:37.853  6111  6111 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:15:38.899  6111  6111 D AndroidRuntime: Shutting down VM
+12-30 15:15:38.993  6127  6127 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:39.029  6127  6127 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:15:39.039  6127  6127 D AndroidRuntime: Shutting down VM
+12-30 15:15:41.259  6143  6143 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:41.295  6143  6143 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:15:42.357  6143  6143 D AndroidRuntime: Shutting down VM
+12-30 15:15:42.441  6157  6157 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:42.477  6157  6157 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:15:43.512  6157  6157 D AndroidRuntime: Shutting down VM
+12-30 15:15:43.601  6171  6171 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:43.638  6171  6171 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:15:43.687  2002  4116 I MediaFocusControl: requestAudioFocus() from uid/pid 10086/5151 clientId=android.media.AudioManager@3702234androidx.media3.exoplayer.AudioFocusManager$AudioFocusListener@962985d callingPack=vn.tds.socuocgoi req=1 flags=0x2 sdk=35
+12-30 15:15:43.690  6171  6171 D AndroidRuntime: Shutting down VM
+12-30 15:15:43.902  5151  5157 I n.tds.socuocgo: Compiler allocated 5MB to compile void vn.tds.socuocgoi.DetailScreenKt.DetailScreen(vn.tds.socuocgoi.Rec, java.util.List, vn.tds.socuocgoi.AppModel, vn.tds.socuocgoi.Actions, androidx.compose.runtime.Composer, int)
+12-30 15:15:49.827  6194  6194 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:49.869  6194  6194 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:15:50.918  6194  6194 D AndroidRuntime: Shutting down VM
+12-30 15:15:51.028  6208  6208 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:51.066  6208  6208 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:15:51.083  6208  6208 D AndroidRuntime: Shutting down VM
+12-30 15:15:53.225  6223  6223 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:53.295  6223  6223 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:15:54.332  6223  6223 D AndroidRuntime: Shutting down VM
+12-30 15:15:54.431  6237  6237 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:54.469  6237  6237 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:15:54.477  6237  6237 D AndroidRuntime: Shutting down VM
+12-30 15:15:57.733  6252  6252 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:57.793  6252  6252 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:15:58.835  6252  6252 D AndroidRuntime: Shutting down VM
+12-30 15:15:58.927  6269  6269 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:15:58.963  6269  6269 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:16:00.042  6269  6269 D AndroidRuntime: Shutting down VM
+12-30 15:16:00.159  6283  6283 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:00.196  6283  6283 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:16:00.203  6283  6283 D AndroidRuntime: Shutting down VM
+12-30 15:16:02.271  6294  6294 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:02.308  6294  6294 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:16:03.348  6294  6294 D AndroidRuntime: Shutting down VM
+12-30 15:16:03.435  6308  6308 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:03.472  6308  6308 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:16:03.481  6308  6308 D AndroidRuntime: Shutting down VM
+12-30 15:16:03.556  1960  1960 D SurfaceFlinger: duplicate layer name: changing vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity to vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:16:03.638  5151  5181 I chatty  : uid=10086(vn.tds.socuocgoi) RenderThread identical 1 line
+12-30 15:16:05.543  6319  6319 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:05.579  6319  6319 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:16:06.610  6319  6319 D AndroidRuntime: Shutting down VM
+12-30 15:16:06.724  6333  6333 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:06.760  6333  6333 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:16:06.767  6333  6333 D AndroidRuntime: Shutting down VM
+12-30 15:16:06.797  2886  2886 I LatinIme: onActivate() : EditorInfo = Package = vn.tds.socuocgoi : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : Incognito = Disable
+12-30 15:16:06.877  2886  2886 W Conv2QueryExtension: Conv2Query not enabled due to current app [vn.tds.socuocgoi] not in whitelist
+12-30 15:16:08.857  6346  6346 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:08.893  6346  6346 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:16:09.250  6346  6346 D AndroidRuntime: Shutting down VM
+12-30 15:16:10.356  6358  6358 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:10.391  6358  6358 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:16:11.416  6358  6358 D AndroidRuntime: Shutting down VM
+12-30 15:16:11.517  6373  6373 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:11.554  6373  6373 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:16:11.563  6373  6373 D AndroidRuntime: Shutting down VM
+12-30 15:16:11.628  1960  2080 W SurfaceFlinger: Attempting to set client state on removed layer: vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:16:11.628  1960  2080 W SurfaceFlinger: Attempting to destroy on removed layer: vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:16:13.624  6384  6384 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:13.663  6384  6384 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:16:14.707  6384  6384 D AndroidRuntime: Shutting down VM
+12-30 15:16:14.789  6398  6398 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:14.823  6398  6398 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:16:14.831  6398  6398 D AndroidRuntime: Shutting down VM
+12-30 15:16:14.855  5151  5157 I n.tds.socuocgo: Compiler allocated 5MB to compile void vn.tds.socuocgoi.DetailScreenKt.DetailScreen(vn.tds.socuocgoi.Rec, java.util.List, vn.tds.socuocgoi.AppModel, vn.tds.socuocgoi.Actions, androidx.compose.runtime.Composer, int)
+12-30 15:16:14.897  1960  1960 D SurfaceFlinger: duplicate layer name: changing vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity to vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:16:16.960  6409  6409 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:16.999  6409  6409 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:16:18.043  6409  6409 D AndroidRuntime: Shutting down VM
+12-30 15:16:18.160  6423  6423 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:18.195  6423  6423 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:16:18.202  6423  6423 D AndroidRuntime: Shutting down VM
+12-30 15:16:18.227  2886  2886 I LatinIme: onActivate() : EditorInfo = Package = vn.tds.socuocgoi : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : Incognito = Disable
+12-30 15:16:18.287  2886  2886 W Conv2QueryExtension: Conv2Query not enabled due to current app [vn.tds.socuocgoi] not in whitelist
+12-30 15:16:20.298  6435  6435 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:20.333  6435  6435 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:16:20.575  6435  6435 D AndroidRuntime: Shutting down VM
+12-30 15:16:21.658  6445  6445 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:21.695  6445  6445 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:16:22.723  6445  6445 D AndroidRuntime: Shutting down VM
+12-30 15:16:22.843  6461  6461 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:22.883  6461  6461 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:16:22.891  6461  6461 D AndroidRuntime: Shutting down VM
+12-30 15:16:22.943  1960  2080 W SurfaceFlinger: Attempting to set client state on removed layer: vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:16:22.943  1960  2080 W SurfaceFlinger: Attempting to destroy on removed layer: vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:16:22.948  1960  2036 W SurfaceFlinger: Attempting to set client state on removed layer: Surface(name=10c47ca vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity)/@0xa8f1696 - animation-leash#0
+12-30 15:16:22.948  1960  2036 W SurfaceFlinger: Attempting to destroy on removed layer: Surface(name=10c47ca vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity)/@0xa8f1696 - animation-leash#0
+12-30 15:16:24.961  6471  6471 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:25.004  6471  6471 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:16:26.048  6471  6471 D AndroidRuntime: Shutting down VM
+12-30 15:16:26.157  6485  6485 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:26.193  6485  6485 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:16:26.201  6485  6485 D AndroidRuntime: Shutting down VM
+12-30 15:16:26.233  5151  5157 I n.tds.socuocgo: Compiler allocated 5MB to compile void vn.tds.socuocgoi.DetailScreenKt.DetailScreen(vn.tds.socuocgoi.Rec, java.util.List, vn.tds.socuocgoi.AppModel, vn.tds.socuocgoi.Actions, androidx.compose.runtime.Composer, int)
+12-30 15:16:28.428  6500  6500 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:28.464  6500  6500 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:16:29.509  6500  6500 D AndroidRuntime: Shutting down VM
+12-30 15:16:29.592  6515  6515 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:29.629  6515  6515 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:16:30.667  6515  6515 D AndroidRuntime: Shutting down VM
+12-30 15:16:30.754  6529  6529 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:30.789  6529  6529 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:16:30.799  6529  6529 D AndroidRuntime: Shutting down VM
+12-30 15:16:33.019  6546  6546 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:33.055  6546  6546 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:16:34.081  6546  6546 D AndroidRuntime: Shutting down VM
+12-30 15:16:34.172  6560  6560 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:34.209  6560  6560 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:16:35.237  6560  6560 D AndroidRuntime: Shutting down VM
+12-30 15:16:35.323  6574  6574 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:35.360  6574  6574 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:16:35.367  6574  6574 D AndroidRuntime: Shutting down VM
+12-30 15:16:37.459  6585  6585 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:37.495  6585  6585 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:16:38.547  6585  6585 D AndroidRuntime: Shutting down VM
+12-30 15:16:38.623  6599  6599 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:38.658  6599  6599 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:16:38.665  6599  6599 D AndroidRuntime: Shutting down VM
+12-30 15:16:38.752  1960  1960 D SurfaceFlinger: duplicate layer name: changing vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity to vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:16:38.883  5151  5181 I chatty  : uid=10086(vn.tds.socuocgoi) RenderThread identical 2 lines
+12-30 15:16:40.918  6615  6615 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:40.955  6615  6615 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:16:41.999  6615  6615 D AndroidRuntime: Shutting down VM
+12-30 15:16:42.121  6630  6630 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:42.159  6630  6630 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:16:43.187  6630  6630 D AndroidRuntime: Shutting down VM
+12-30 15:16:43.290  6644  6644 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:43.327  6644  6644 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:16:43.335  6644  6644 D AndroidRuntime: Shutting down VM
+12-30 15:16:43.374  2886  2886 I LatinIme: onActivate() : EditorInfo = Package = vn.tds.socuocgoi : Type = Text : Learning = Enable : Suggestion = Show : AutoCorrection = Enable : Microphone = Show : Incognito = Disable
+12-30 15:16:43.515  5151  5181 I chatty  : uid=10086(vn.tds.socuocgoi) RenderThread identical 1 line
+12-30 15:16:43.642  2886  2886 W Conv2QueryExtension: Conv2Query not enabled due to current app [vn.tds.socuocgoi] not in whitelist
+12-30 15:16:45.408  6660  6660 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:45.444  6660  6660 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:16:45.635  6660  6660 D AndroidRuntime: Shutting down VM
+12-30 15:16:46.711  6670  6670 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:46.747  6670  6670 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:16:47.768  6670  6670 D AndroidRuntime: Shutting down VM
+12-30 15:16:47.887  6685  6685 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:47.924  6685  6685 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:16:47.931  6685  6685 D AndroidRuntime: Shutting down VM
+12-30 15:16:50.153  6699  6699 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:50.190  6699  6699 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:16:51.231  6699  6699 D AndroidRuntime: Shutting down VM
+12-30 15:16:51.316  6713  6713 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:51.354  6713  6713 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:16:52.394  6713  6713 D AndroidRuntime: Shutting down VM
+12-30 15:16:52.482  6728  6728 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:52.519  6728  6728 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:16:52.529  6728  6728 D AndroidRuntime: Shutting down VM
+12-30 15:16:54.721  6748  6748 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:16:54.757  6748  6748 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:16:54.795  6748  6748 D AndroidRuntime: Shutting down VM
+12-30 15:16:55.120  1960  2080 W SurfaceFlinger: Attempting to set client state on removed layer: vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#0
+12-30 15:16:55.120  1960  2080 W SurfaceFlinger: Attempting to destroy on removed layer: vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#0
+12-30 15:16:55.123  1960  1974 W SurfaceFlinger: Attempting to set client state on removed layer: vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#0
+12-30 15:16:55.123  1960  1974 W SurfaceFlinger: Attempting to destroy on removed layer: vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#0
+12-30 15:17:02.926  2002  2021 I ActivityManager: START u0 {flg=0x10000000 cmp=vn.tds.socuocgoi/.MainActivity} from uid 2000
+12-30 15:17:09.142  6789  6789 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:09.178  6789  6789 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:10.245  6789  6789 D AndroidRuntime: Shutting down VM
+12-30 15:17:10.324  6803  6803 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:10.362  6803  6803 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:11.400  6803  6803 D AndroidRuntime: Shutting down VM
+12-30 15:17:11.477  6818  6818 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:11.511  6818  6818 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:17:11.517  6818  6818 D AndroidRuntime: Shutting down VM
+12-30 15:17:13.740  6833  6833 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:13.775  6833  6833 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:14.802  6833  6833 D AndroidRuntime: Shutting down VM
+12-30 15:17:14.893  6847  6847 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:14.928  6847  6847 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:15.951  6847  6847 D AndroidRuntime: Shutting down VM
+12-30 15:17:16.041  6861  6861 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:16.078  6861  6861 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:17:16.084  6861  6861 D AndroidRuntime: Shutting down VM
+12-30 15:17:16.136  1960  1960 D SurfaceFlinger: duplicate layer name: changing vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity to vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:17:16.214  5151  5181 I chatty  : uid=10086(vn.tds.socuocgoi) RenderThread identical 1 line
+12-30 15:17:18.312  6876  6876 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:18.350  6876  6876 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:19.384  6876  6876 D AndroidRuntime: Shutting down VM
+12-30 15:17:19.524  6891  6891 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:19.560  6891  6891 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:20.578  6891  6891 D AndroidRuntime: Shutting down VM
+12-30 15:17:20.685  6905  6905 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:20.719  6905  6905 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:17:20.731  6905  6905 D AndroidRuntime: Shutting down VM
+12-30 15:17:24.855  6934  6934 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:24.891  6934  6934 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:25.910  6934  6934 D AndroidRuntime: Shutting down VM
+12-30 15:17:26.035  6948  6948 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:26.072  6948  6948 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:27.106  6948  6948 D AndroidRuntime: Shutting down VM
+12-30 15:17:27.214  6962  6962 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:27.250  6962  6962 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:28.296  6962  6962 D AndroidRuntime: Shutting down VM
+12-30 15:17:28.395  6976  6976 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:28.430  6976  6976 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:29.448  6976  6976 D AndroidRuntime: Shutting down VM
+12-30 15:17:29.568  6990  6990 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:29.603  6990  6990 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:30.631  6990  6990 D AndroidRuntime: Shutting down VM
+12-30 15:17:30.738  7004  7004 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:30.773  7004  7004 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:17:30.780  7004  7004 D AndroidRuntime: Shutting down VM
+12-30 15:17:32.900  7031  7031 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:32.943  7031  7031 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:33.979  7031  7031 D AndroidRuntime: Shutting down VM
+12-30 15:17:34.091  7047  7047 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:34.127  7047  7047 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:35.153  7047  7047 D AndroidRuntime: Shutting down VM
+12-30 15:17:35.268  7061  7061 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:35.308  7061  7061 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:36.337  7061  7061 D AndroidRuntime: Shutting down VM
+12-30 15:17:36.434  7075  7075 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:36.494  7075  7075 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:37.520  7075  7075 D AndroidRuntime: Shutting down VM
+12-30 15:17:37.623  7089  7089 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:37.680  7089  7089 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:38.704  7089  7089 D AndroidRuntime: Shutting down VM
+12-30 15:17:38.796  7103  7103 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:38.833  7103  7103 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:39.886  7103  7103 D AndroidRuntime: Shutting down VM
+12-30 15:17:39.973  7117  7117 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:40.009  7117  7117 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:41.045  7117  7117 D AndroidRuntime: Shutting down VM
+12-30 15:17:41.148  7131  7131 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:41.184  7131  7131 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:42.411  7131  7131 D AndroidRuntime: Shutting down VM
+12-30 15:17:46.653  7150  7150 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:46.688  7150  7150 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:17:47.712  7150  7150 D AndroidRuntime: Shutting down VM
+12-30 15:17:59.963  7211  7211 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:17:59.999  7211  7211 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:18:01.032  7211  7211 D AndroidRuntime: Shutting down VM
+12-30 15:18:05.157  7274  7274 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:05.194  7274  7274 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:18:05.200  7274  7274 D AndroidRuntime: Shutting down VM
+12-30 15:18:09.426  2002  2785 I ActivityManager: START u0 {flg=0x10000000 cmp=vn.tds.socuocgoi/.MainActivity} from uid 2000
+12-30 15:18:12.486  7300  7300 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:12.522  7300  7300 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:18:13.544  7300  7300 D AndroidRuntime: Shutting down VM
+12-30 15:18:13.650  7315  7315 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:13.686  7315  7315 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:18:13.691  7315  7315 D AndroidRuntime: Shutting down VM
+12-30 15:18:15.753  7325  7325 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:15.791  7325  7325 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:18:16.845  7325  7325 D AndroidRuntime: Shutting down VM
+12-30 15:18:16.934  7339  7339 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:16.971  7339  7339 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:18:16.981  7339  7339 D AndroidRuntime: Shutting down VM
+12-30 15:18:24.253  7366  7366 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:24.300  7366  7366 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:18:25.337  7366  7366 D AndroidRuntime: Shutting down VM
+12-30 15:18:25.477  7383  7383 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:25.533  7383  7383 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:18:26.556  7383  7383 D AndroidRuntime: Shutting down VM
+12-30 15:18:26.656  7397  7397 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:26.724  7397  7397 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:18:26.733  7397  7397 D AndroidRuntime: Shutting down VM
+12-30 15:18:31.973  7414  7414 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:32.008  7414  7414 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:18:33.031  7414  7414 D AndroidRuntime: Shutting down VM
+12-30 15:18:35.117  7451  7451 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:35.153  7451  7451 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:18:36.187  7451  7451 D AndroidRuntime: Shutting down VM
+12-30 15:18:36.270  7465  7465 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:36.305  7465  7465 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:18:36.312  7465  7465 D AndroidRuntime: Shutting down VM
+12-30 15:18:38.528  7481  7481 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:38.568  7481  7481 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:18:39.608  7481  7481 D AndroidRuntime: Shutting down VM
+12-30 15:18:39.694  7495  7495 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:39.730  7495  7495 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:18:40.765  7495  7495 D AndroidRuntime: Shutting down VM
+12-30 15:18:40.845  7510  7510 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:40.880  7510  7510 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:18:40.886  7510  7510 D AndroidRuntime: Shutting down VM
+12-30 15:18:40.926  1960  1960 D SurfaceFlinger: duplicate layer name: changing vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity to vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:18:41.009  5151  5181 I chatty  : uid=10086(vn.tds.socuocgoi) RenderThread identical 1 line
+12-30 15:18:43.111  7527  7527 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:43.147  7527  7527 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:18:44.199  7527  7527 D AndroidRuntime: Shutting down VM
+12-30 15:18:44.290  7542  7542 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:44.327  7542  7542 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:18:45.348  7542  7542 D AndroidRuntime: Shutting down VM
+12-30 15:18:45.462  7556  7556 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:45.500  7556  7556 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:18:45.507  7556  7556 D AndroidRuntime: Shutting down VM
+12-30 15:18:45.554  1960  1974 W SurfaceFlinger: Attempting to set client state on removed layer: vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:18:45.554  1960  1974 W SurfaceFlinger: Attempting to destroy on removed layer: vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:18:45.642  1960  1960 D SurfaceFlinger: duplicate layer name: changing vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity to vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:18:50.731  7571  7571 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:50.767  7571  7571 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:18:51.789  7571  7571 D AndroidRuntime: Shutting down VM
+12-30 15:18:51.897  7586  7586 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:51.935  7586  7586 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:18:52.958  7586  7586 D AndroidRuntime: Shutting down VM
+12-30 15:18:53.063  7601  7601 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:53.098  7601  7601 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:18:53.109  7601  7601 D AndroidRuntime: Shutting down VM
+12-30 15:18:55.195  7614  7614 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:55.233  7614  7614 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:18:56.286  7614  7614 D AndroidRuntime: Shutting down VM
+12-30 15:18:56.361  7629  7629 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:56.394  7629  7629 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:18:56.400  7629  7629 D AndroidRuntime: Shutting down VM
+12-30 15:18:58.619  7644  7644 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:58.655  7644  7644 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:18:59.697  7644  7644 D AndroidRuntime: Shutting down VM
+12-30 15:18:59.777  7658  7658 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:18:59.816  7658  7658 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:19:00.846  7658  7658 D AndroidRuntime: Shutting down VM
+12-30 15:19:00.931  7672  7672 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:00.969  7672  7672 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:19:00.975  7672  7672 D AndroidRuntime: Shutting down VM
+12-30 15:19:01.017  1960  1960 D SurfaceFlinger: duplicate layer name: changing vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity to vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:19:03.224  7687  7687 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:03.260  7687  7687 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:19:04.284  7687  7687 D AndroidRuntime: Shutting down VM
+12-30 15:19:04.395  7704  7704 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:04.430  7704  7704 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:19:05.446  7704  7704 D AndroidRuntime: Shutting down VM
+12-30 15:19:05.548  7718  7718 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:05.584  7718  7718 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:19:05.599  7718  7718 D AndroidRuntime: Shutting down VM
+12-30 15:19:05.620  1960  2036 W SurfaceFlinger: Attempting to set client state on removed layer: vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:19:05.620  1960  2036 W SurfaceFlinger: Attempting to destroy on removed layer: vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:19:05.627  1960  1974 W SurfaceFlinger: Attempting to set client state on removed layer: Surface(name=a5520b7 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity)/@0x295ad42 - animation-leash#0
+12-30 15:19:05.627  1960  1974 W SurfaceFlinger: Attempting to destroy on removed layer: Surface(name=a5520b7 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity)/@0x295ad42 - animation-leash#0
+12-30 15:19:10.692  7728  7728 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:10.730  7728  7728 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:19:11.779  7728  7728 D AndroidRuntime: Shutting down VM
+12-30 15:19:11.866  7742  7742 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:11.903  7742  7742 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:19:11.912  7742  7742 D AndroidRuntime: Shutting down VM
+12-30 15:19:11.941  1960  1960 D SurfaceFlinger: duplicate layer name: changing vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity to vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:19:12.005  5151  5181 I chatty  : uid=10086(vn.tds.socuocgoi) RenderThread identical 1 line
+12-30 15:19:14.160  7762  7762 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:14.196  7762  7762 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:19:15.232  7762  7762 D AndroidRuntime: Shutting down VM
+12-30 15:19:15.335  7776  7776 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:15.372  7776  7776 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:19:16.400  7776  7776 D AndroidRuntime: Shutting down VM
+12-30 15:19:16.506  7794  7794 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:16.540  7794  7794 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:19:16.546  7794  7794 D AndroidRuntime: Shutting down VM
+12-30 15:19:16.609  1960  1964 W SurfaceFlinger: Attempting to set client state on removed layer: vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:19:16.609  1960  1964 W SurfaceFlinger: Attempting to destroy on removed layer: vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:19:18.634  7807  7807 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:18.674  7807  7807 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:19:19.705  7807  7807 D AndroidRuntime: Shutting down VM
+12-30 15:19:19.792  7821  7821 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:19.828  7821  7821 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:19:19.834  7821  7821 D AndroidRuntime: Shutting down VM
+12-30 15:19:23.048  7835  7835 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:23.085  7835  7835 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:19:24.127  7835  7835 D AndroidRuntime: Shutting down VM
+12-30 15:19:24.218  7864  7864 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:24.254  7864  7864 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:19:25.288  7864  7864 D AndroidRuntime: Shutting down VM
+12-30 15:19:25.368  7878  7878 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:25.406  7878  7878 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:19:25.415  7878  7878 D AndroidRuntime: Shutting down VM
+12-30 15:19:25.463  1960  1960 D SurfaceFlinger: duplicate layer name: changing vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity to vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:19:25.529  5151  5181 I chatty  : uid=10086(vn.tds.socuocgoi) RenderThread identical 1 line
+12-30 15:19:27.681  7894  7894 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:27.719  7894  7894 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:19:28.746  7894  7894 D AndroidRuntime: Shutting down VM
+12-30 15:19:28.856  7908  7908 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:28.892  7908  7908 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:19:29.911  7908  7908 D AndroidRuntime: Shutting down VM
+12-30 15:19:30.018  7922  7922 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:30.054  7922  7922 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:19:30.060  7922  7922 D AndroidRuntime: Shutting down VM
+12-30 15:19:30.113  1960  1974 W SurfaceFlinger: Attempting to set client state on removed layer: vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:19:30.113  1960  1974 W SurfaceFlinger: Attempting to destroy on removed layer: vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#1
+12-30 15:19:30.128  1960  1960 D SurfaceFlinger: duplicate layer name: changing vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity to vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#2
+12-30 15:19:35.292  7938  7938 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:35.332  7938  7938 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:19:36.361  7938  7938 D AndroidRuntime: Shutting down VM
+12-30 15:19:36.457  7953  7953 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:36.493  7953  7953 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:19:37.511  7953  7953 D AndroidRuntime: Shutting down VM
+12-30 15:19:37.609  7969  7969 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:37.645  7969  7969 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:19:37.651  7969  7969 D AndroidRuntime: Shutting down VM
+12-30 15:19:37.721  1960  1964 W SurfaceFlinger: Attempting to set client state on removed layer: vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#2
+12-30 15:19:37.721  1960  1964 W SurfaceFlinger: Attempting to destroy on removed layer: vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity#2
+12-30 15:19:43.961  8024  8024 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:43.998  8024  8024 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:19:45.025  8024  8024 D AndroidRuntime: Shutting down VM
+12-30 15:19:45.113  8038  8038 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:45.152  8038  8038 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:19:46.185  8038  8038 D AndroidRuntime: Shutting down VM
+12-30 15:19:46.273  8055  8055 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:46.310  8055  8055 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:19:46.315  8055  8055 D AndroidRuntime: Shutting down VM
+12-30 15:19:48.380  8065  8065 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:48.416  8065  8065 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:19:49.452  8065  8065 D AndroidRuntime: Shutting down VM
+12-30 15:19:49.534  8080  8080 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:49.570  8080  8080 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:19:49.576  8080  8080 D AndroidRuntime: Shutting down VM
+12-30 15:19:53.638  8092  8092 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:53.673  8092  8092 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:19:54.692  8092  8092 D AndroidRuntime: Shutting down VM
+12-30 15:19:54.780  8106  8106 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:54.818  8106  8106 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:19:54.827  8106  8106 D AndroidRuntime: Shutting down VM
+12-30 15:19:54.854  2886  2886 W Conv2QueryExtension: Conv2Query not enabled due to current app [vn.tds.socuocgoi] not in whitelist
+12-30 15:19:56.928  8117  8117 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:56.967  8117  8117 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:19:56.989  8117  8117 D AndroidRuntime: Shutting down VM
+12-30 15:19:58.097  8127  8127 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:58.134  8127  8127 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:19:59.166  8127  8127 D AndroidRuntime: Shutting down VM
+12-30 15:19:59.256  8142  8142 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:19:59.292  8142  8142 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:19:59.301  8142  8142 D AndroidRuntime: Shutting down VM
+12-30 15:19:59.718  2886  2886 W Conv2QueryExtension: Conv2Query not enabled due to current app [vn.tds.socuocgoi] not in whitelist
+12-30 15:20:04.567  8158  8158 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:20:04.603  8158  8158 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:20:05.621  8158  8158 D AndroidRuntime: Shutting down VM
+12-30 15:20:05.710  8172  8172 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:20:05.750  8172  8172 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:20:06.811  8172  8172 D AndroidRuntime: Shutting down VM
+12-30 15:20:06.904  8187  8187 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:20:06.943  8187  8187 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:20:06.950  8187  8187 D AndroidRuntime: Shutting down VM
+12-30 15:20:09.019  8197  8197 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:20:09.054  8197  8197 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:20:09.066  8197  8197 D AndroidRuntime: Shutting down VM
+12-30 15:20:10.200  8207  8207 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:20:10.239  8207  8207 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:20:11.278  8207  8207 D AndroidRuntime: Shutting down VM
+12-30 15:20:11.358  8221  8221 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:20:11.393  8221  8221 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-30 15:20:11.400  8221  8221 D AndroidRuntime: Shutting down VM
+12-30 15:20:16.652  8235  8235 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:20:16.690  8235  8235 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:20:17.725  8235  8235 D AndroidRuntime: Shutting down VM
