@@ -1,0 +1,662 @@
+12-30 15:25:26.673   480  2146 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=vn.tds.socuocgoi/.MainActivity} from uid 2000
+12-30 15:25:26.800   976   976 D CarrierSvcBindHelper: onPackageAdded: vn.tds.socuocgoi
+12-30 15:25:27.062   480   514 I ActivityManager: Start proc 2917:vn.tds.socuocgoi/u0a174 for next-top-activity {vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}
+12-30 15:25:27.084  2917  2917 I n.tds.socuocgoi: Using CollectorTypeCC GC.
+12-30 15:25:27.089  2917  2917 W n.tds.socuocgoi: Unexpected CPU variant for x86: x86_64.
+12-30 15:25:27.089  2917  2917 W n.tds.socuocgoi: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-30 15:25:27.262  2917  2917 W ziparchive: Unable to open '/data/app/~~PTv0pc0mvsS2WT1fxsV96A==/vn.tds.socuocgoi-JBAuyMfFsevVLK4Yr7Oltg==/base.dm': No such file or directory
+12-30 15:25:27.262  2917  2917 W ziparchive: Unable to open '/data/app/~~PTv0pc0mvsS2WT1fxsV96A==/vn.tds.socuocgoi-JBAuyMfFsevVLK4Yr7Oltg==/base.dm': No such file or directory
+12-30 15:25:27.282   480  2126 D CoreBackPreview: Window{d20c4f0 u0 Splash Screen vn.tds.socuocgoi}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ca53cee, mPriority=0}
+12-30 15:25:28.153   976   976 D ImsResolver: maybeAddedImsService, packageName: vn.tds.socuocgoi
+12-30 15:25:28.384  2917  2917 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~PTv0pc0mvsS2WT1fxsV96A==/vn.tds.socuocgoi-JBAuyMfFsevVLK4Yr7Oltg==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~PTv0pc0mvsS2WT1fxsV96A==/vn.tds.socuocgoi-JBAuyMfFsevVLK4Yr7Oltg==/lib/x86_64:/data/app/~~PTv0pc0mvsS2WT1fxsV96A==/vn.tds.socuocgoi-JBAuyMfFsevVLK4Yr7Oltg==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/vn.tds.socuocgoi
+12-30 15:25:28.534  2917  2917 V GraphicsEnvironment: ANGLE Developer option for 'vn.tds.socuocgoi' set to: 'default'
+12-30 15:25:28.535  2917  2917 V GraphicsEnvironment: ANGLE GameManagerService for vn.tds.socuocgoi: false
+12-30 15:25:29.620   480  2147 D CoreBackPreview: Window{54ccb93 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2970ace, mPriority=0}
+12-30 15:25:29.798   480  2150 E JobScheduler.JobStatus: App vn.tds.socuocgoi became active but still in NEVER bucket
+12-30 15:25:29.868  2917  2917 W n.tds.socuocgoi: Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate(boolean, kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-30 15:25:29.868  2917  2917 W n.tds.socuocgoi: Common causes for lock verification issues are non-optimized dex code
+12-30 15:25:29.868  2917  2917 W n.tds.socuocgoi: and incorrect proguard optimizations.
+12-30 15:25:29.868  2917  2917 W n.tds.socuocgoi: Method boolean androidx.compose.runtime.snapshots.SnapshotStateList.conditionalUpdate$default(androidx.compose.runtime.snapshots.SnapshotStateList, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object) failed lock verification and will run slower.
+12-30 15:25:29.868  2917  2917 W n.tds.socuocgoi: Method java.lang.Object androidx.compose.runtime.snapshots.SnapshotStateList.mutate(kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-30 15:25:29.868  2917  2917 W n.tds.socuocgoi: Method void androidx.compose.runtime.snapshots.SnapshotStateList.update(boolean, kotlin.jvm.functions.Function1) failed lock verification and will run slower.
+12-30 15:25:29.868  2917  2917 W n.tds.socuocgoi: Method void androidx.compose.runtime.snapshots.SnapshotStateList.update$default(androidx.compose.runtime.snapshots.SnapshotStateList, boolean, kotlin.jvm.functions.Function1, int, java.lang.Object) failed lock verification and will run slower.
+12-30 15:25:30.594  2917  3046 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=041cc762-0c35-4694-9058-33484803a5bb, tags={ vn.tds.socuocgoi.UpkeepWorker } ]
+12-30 15:25:30.612   480  2140 D CoreBackPreview: Window{d20c4f0 u0 Splash Screen vn.tds.socuocgoi EXITING}: Setting back callback null
+12-30 15:25:30.612   480   815 W InputManager-JNI: Input channel object 'd20c4f0 Splash Screen vn.tds.socuocgoi (client)' was disposed without first being removed with the input manager!
+12-30 15:25:30.686  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:25:30.718   480  1924 E JobScheduler.JobStatus: App vn.tds.socuocgoi became active but still in NEVER bucket
+12-30 15:25:30.905   480   502 W ziparchive: Unable to open '/data/app/~~PTv0pc0mvsS2WT1fxsV96A==/vn.tds.socuocgoi-JBAuyMfFsevVLK4Yr7Oltg==/base.dm': No such file or directory
+12-30 15:25:30.918   480   502 I ActivityTaskManager: Displayed vn.tds.socuocgoi/.MainActivity: +3s890ms
+12-30 15:25:33.983  1284  3110 I BlockstoreStorage: Clearing Blockstore Data for package vn.tds.socuocgoi [CONTEXT service_id=258 ]
+12-30 15:25:35.196  2917  3543 D ProfileInstaller: Installing profile for vn.tds.socuocgoi
+12-30 15:25:38.553   945   945 D MediaPlayerList: Name of package changed: vn.tds.socuocgoi
+12-30 15:25:38.568   976   976 D CarrierSvcBindHelper: onPackageModified: vn.tds.socuocgoi
+12-30 15:25:38.582   976   976 D ImsResolver: maybeAddedImsService, packageName: vn.tds.socuocgoi
+12-30 15:25:39.486  3743  3743 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:25:39.517  3743  3743 I AndroidRuntime: Using default boot image
+12-30 15:25:39.517  3743  3743 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:25:39.832  3743  3743 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:25:41.132  2917  2931 I n.tds.socuocgoi: Background concurrent copying GC freed 289911(7120KB) AllocSpace objects, 24(1332KB) LOS objects, 49% free, 4243KB/8486KB, paused 45us,8us total 192.362ms
+12-30 15:25:41.286  3743  3743 D AndroidRuntime: Shutting down VM
+12-30 15:25:42.306  3875  3875 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:25:42.319  3875  3875 I AndroidRuntime: Using default boot image
+12-30 15:25:42.319  3875  3875 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:25:42.543  3875  3875 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:25:43.756  3875  3875 D AndroidRuntime: Shutting down VM
+12-30 15:25:44.802  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=168]}, false)
+12-30 15:25:44.813  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=168]}, true)
+12-30 15:25:44.849  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[{androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false}]}, false)
+12-30 15:25:45.175   480  2140 D CoreBackPreview: Window{54ccb93 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@686054d, mPriority=0}
+12-30 15:25:48.085  4176  4176 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:25:48.091  4176  4176 I AndroidRuntime: Using default boot image
+12-30 15:25:48.091  4176  4176 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:25:48.490  4176  4176 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:25:49.776  4176  4176 D AndroidRuntime: Shutting down VM
+12-30 15:25:50.721  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=168]}, true)
+12-30 15:25:50.740  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[{androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false}]}, true)
+12-30 15:25:53.866   480  1021 D CoreBackPreview: Window{54ccb93 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@22f0bf5, mPriority=0}
+12-30 15:25:56.080  4729  4729 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:25:56.093  4729  4729 I AndroidRuntime: Using default boot image
+12-30 15:25:56.093  4729  4729 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:25:56.474  4729  4729 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:25:57.571  4729  4729 D AndroidRuntime: Shutting down VM
+12-30 15:25:57.576  4729  4803 I AndroidRuntime: NOTE: attach of thread 'binder:4729_3' failed
+12-30 15:25:59.672  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, true)
+12-30 15:26:03.878  4855  4855 I HibernationPolicy: ed_rro_vendor__=Thu Jan 01 00:00:00 UTC 1970, com.android.internal.systemui.navbar.twobutton=Thu Jan 01 00:00:00 UTC 1970, com.google.android.as=Wed Dec 30 15:25:29 UTC 2026, com.google.android.gm=Wed Dec 30 15:25:55 UTC 2026, com.android.internal.systemui.navbar.gestural_extra_wide_back=Thu Jan 01 00:00:00 UTC 1970, com.google.android.permissioncontroller=Wed Dec 30 15:26:00 UTC 2026, com.android.systemui.emulation.pixel_3=Thu Jan 01 00:00:00 UTC 1970, com.android.systemui.emulation.pixel_4=Thu Jan 01 00:00:00 UTC 1970, com.android.systemui.emulation.pixel_5=Thu Jan 01 00:00:00 UTC 1970, com.android.systemui.emulation.pixel_6=Thu Jan 01 00:00:00 UTC 1970, com.android.systemui.emulation.pixel_7=Thu Jan 01 00:00:00 UTC 1970, com.google.android.setupwizard=Wed Dec 30 15:25:19 UTC 2026, com.android.emulator.radio.config=Thu Jan 01 00:00:00 UTC 1970, com.google.android.bluetooth=Wed Dec 30 15:25:07 UTC 2026, com.android.providers.settings=Thu Jan 01 00:00:00 UTC 1970, com.android.sharedstoragebackup=Thu Jan 01 00:00:00 UTC 1970, com.android.nfc.auto_generated_rro_product__=Thu Jan 01 00:00:00 UTC 1970, com.android.printspooler=Wed Dec 30 15:25:24 UTC 2026, vn.tds.socuocgoi=Wed Dec 30 15:25:27 UTC 2026, com.android.emergency.auto_generated_rro_product__=Thu Jan 01 00:00:00 UTC 1970, com.google.android.connectivity.resources.goldfish.overlay=Thu Jan 01 00:00:00 UTC 1970, com.android.dreams.basic=Thu Jan 01 00:00:00 UTC 1970, com.google.android.networkstack.tethering.emulator=Thu Jan 01 00:00:00 UTC 1970, com.android.providers.settings.auto_generated_rro_product__=Thu Jan 01 00:00:00 UTC 1970, com.google.android.as.oss=Wed Dec 30 15:25:31 UTC 2026, com.android.se=Wed Dec 30 15:25:07 UTC 2026, com.android.inputdevices=Thu Jan 01 00:00:00 UTC 1970, com.android.traceur.auto_generated_rro_product__=Thu Jan 01 00:00:00 UTC 1970, com.google.android.apps.wellbeing=Wed Dec 30 15:26:01 UTC 2026, com.google.android.dialer=Wed Dec 30 15:25:49 UTC 2026, com.android.bips=Thu Jan 01 00:00:00 UTC 1970, com.android.internal.emulation.pixel_3=Thu Jan 01 00:00:00 UTC 1970, com.android.internal.emulation.pixel_4=Thu Jan 01 00:00:00 UTC 1970, com.android.internal.emulation.pixel_5=Thu Jan 01 00:00:00 UTC 1970, com.android.internal.emulation.pixel_6=Thu Jan 01 00:00:00 UTC 1970, com.android.internal.emulation.pixel_7=Thu Jan 01 00:00:00 UTC 1970, com.google.android.captiveportallogin=Thu Jan 01 00:00:00 UTC 1970, com.android.musicfx=Thu Jan 01 00:00:00 UTC 1970, com.google.android.apps.docs=Wed Dec 30 15:25:42 UTC 2026, com.google.android.modulemetadata=Thu Jan 01 00:00:00 UTC 1970, com.android.internal.display.cutout.emulation.emu01=Thu Jan 01 00:00:00 UTC 1970, com.google.android.markup=Thu Jan 01 00:00:00 UTC 1970, com.android.providers.settings.auto_generated_rro_vendor__=Thu Jan 01 00:00:00 UTC 1970, com.android.cellbroadcastreceiver=Wed Dec 30 15:25:09 UTC 2026, com.google.android.webview=Wed Dec 30 15:25:24 UTC 2026, com.google.android.networkstack=Wed Dec 30 15:25:07 UTC 2026, com.google.android.contacts=Wed Dec 30 15:25:15 UTC 2026, com.android.server.telecom=Wed Dec 30 15:25:06 UTC 2026, com.android.keychain=Wed Dec 30 15:25:14 UTC 2026, com.android.server.telecom.auto_generated_rro_product__=Thu Jan 01 00:00:00 UTC 1970, com.google.android.overlay.googleconfig=Thu Jan 01 00:00:00 UTC 1970, com.android.chrome=Wed Dec 30 15:25:22 UTC 2026, com.android.bips.auto_generated_rro_product__=Thu Jan 01 00:00:00 UTC 1970, com.google.android.packageinstaller=Thu Jan 01 00:00:00 UTC 1970, com.google.android.apps.customization.pixel=Thu Jan 01 00:00:00 UTC 1970, com.google.android.gms=Wed Dec 30 15:26:01 UTC 2026, com.google.android.gsf=Wed Dec 30 15:25:42 UTC 2026, com.google.android.ims=Wed Dec 30 15:25:41 UTC 2026, com.google.android.tag=Thu Jan 01 00:00:00 UTC 1970, com.google.android.tts=Thu Jan 01 00:00:00 UTC 1970, com.google.android.overlay.permissioncontroller=Thu Jan 01 00:00:00 UTC 1970, com.android.calllogbackup=Thu Jan 01 00:00:00 UTC 1970, com.google.android.
+12-30 15:26:05.512  5110  5110 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:26:05.533  5110  5110 I AndroidRuntime: Using default boot image
+12-30 15:26:05.533  5110  5110 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:26:05.891  5110  5110 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:26:07.105  5110  5110 D AndroidRuntime: Shutting down VM
+12-30 15:26:08.173  5206  5206 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:26:08.188  5206  5206 I AndroidRuntime: Using default boot image
+12-30 15:26:08.188  5206  5206 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:26:08.517  5206  5206 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:26:09.580  5206  5206 D AndroidRuntime: Shutting down VM
+12-30 15:26:17.337  5366  5366 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:26:17.358  5366  5366 I AndroidRuntime: Using default boot image
+12-30 15:26:17.358  5366  5366 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:26:17.679  5366  5366 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:26:18.885  5366  5366 D AndroidRuntime: Shutting down VM
+12-30 15:26:19.854  5463  5463 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:26:19.858  5463  5463 I AndroidRuntime: Using default boot image
+12-30 15:26:19.858  5463  5463 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:26:19.959  5463  5463 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:26:21.044  5463  5463 D AndroidRuntime: Shutting down VM
+12-30 15:26:23.245  4488  4488 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:23.421  5556  5556 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:23.592  5574  5574 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:23.780  5601  5601 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:24.135  5683  5683 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:24.352  5711  5711 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:24.459  5729  5729 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:24.560  5751  5751 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:24.663  5784  5784 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:24.816  5811  5811 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:24.943  5858  5858 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:25.040  5898  5898 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:25.111  5926  5926 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:25.182  5953  5953 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:25.308  6003  6003 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:25.538  6026  6026 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:25.666  6057  6057 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:25.984  6082  6082 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:26.448  6118  6118 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:26:26.472  6118  6118 I AndroidRuntime: Using default boot image
+12-30 15:26:26.472  6118  6118 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:26:26.730  6118  6118 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:26:27.909  6118  6118 D AndroidRuntime: Shutting down VM
+12-30 15:26:27.971  6157  6157 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:28.838  6186  6186 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:26:28.851  6186  6186 I AndroidRuntime: Using default boot image
+12-30 15:26:28.851  6186  6186 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:26:29.016  6186  6186 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:26:30.049  6186  6186 D AndroidRuntime: Shutting down VM
+12-30 15:26:32.192  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:26:35.460  6353  6353 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:35.626  6378  6378 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:35.705  6400  6400 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:35.783  6417  6417 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:39.264  6470  6470 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:41.630  6492  6492 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:26:41.650  6492  6492 I AndroidRuntime: Using default boot image
+12-30 15:26:41.650  6492  6492 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:26:41.907  6492  6492 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:26:43.069  6492  6492 D AndroidRuntime: Shutting down VM
+12-30 15:26:44.013  6522  6522 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:26:44.015  6522  6522 I AndroidRuntime: Using default boot image
+12-30 15:26:44.015  6522  6522 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:26:44.145  6522  6522 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:26:45.198  6522  6522 D AndroidRuntime: Shutting down VM
+12-30 15:26:46.151  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=168]}, false)
+12-30 15:26:46.309  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=168]}, true)
+12-30 15:26:46.310  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[{androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false}]}, false)
+12-30 15:26:46.353  1451  1451 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[{androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false}], IncognitoMode = false, DeviceLocked = false
+12-30 15:26:46.407   480  1675 D CoreBackPreview: Window{54ccb93 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@23b6e3d, mPriority=0}
+12-30 15:26:49.752  6725  6725 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:26:49.764  6725  6725 I AndroidRuntime: Using default boot image
+12-30 15:26:49.764  6725  6725 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:26:50.042  6725  6725 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:26:51.166  6725  6725 D AndroidRuntime: Shutting down VM
+12-30 15:26:52.087  6757  6757 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:26:52.090  6757  6757 I AndroidRuntime: Using default boot image
+12-30 15:26:52.091  6757  6757 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:26:52.191  6757  6757 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:26:53.249  6757  6757 D AndroidRuntime: Shutting down VM
+12-30 15:26:54.095  6808  6808 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:54.282  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=168]}, true)
+12-30 15:26:54.304  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[{androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false}]}, true)
+12-30 15:26:54.421  1451  1451 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[{androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false}], IncognitoMode = false, DeviceLocked = false
+12-30 15:26:54.500  6833  6833 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:54.645  6853  6853 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:26:56.317   480  1225 D CoreBackPreview: Window{54ccb93 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@eeecf28, mPriority=0}
+12-30 15:26:58.591  6904  6904 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:26:58.614  6904  6904 I AndroidRuntime: Using default boot image
+12-30 15:26:58.614  6904  6904 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:26:58.936  6904  6904 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:27:00.029  6904  6904 D AndroidRuntime: Shutting down VM
+12-30 15:27:01.064  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, true)
+12-30 15:27:03.285  6934  6934 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:27:03.289  6934  6934 I AndroidRuntime: Using default boot image
+12-30 15:27:03.289  6934  6934 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:27:03.450  6934  6934 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:27:04.509  6934  6934 D AndroidRuntime: Shutting down VM
+12-30 15:27:05.391  6972  6972 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:27:05.393  6972  6972 I AndroidRuntime: Using default boot image
+12-30 15:27:05.393  6972  6972 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:27:05.472  6972  6972 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:27:06.500  6972  6972 D AndroidRuntime: Shutting down VM
+12-30 15:27:07.675   480   871 I MediaFocusControl: requestAudioFocus() from uid/pid 10174/2917 AA=USAGE_MEDIA/CONTENT_TYPE_SPEECH clientId=android.media.AudioManager@b339a09androidx.media3.exoplayer.AudioFocusManager$AudioFocusListener@9dd840e callingPack=vn.tds.socuocgoi req=1 flags=0x2 sdk=35
+12-30 15:27:07.768  2917  2931 I n.tds.socuocgoi: Background concurrent copying GC freed 93301(4245KB) AllocSpace objects, 3(128KB) LOS objects, 49% free, 5787KB/11MB, paused 122us,9us total 107.065ms
+12-30 15:27:10.063  2917  2930 I n.tds.socuocgoi: Compiler allocated 4153KB to compile void vn.tds.socuocgoi.DetailScreenKt.DetailScreen(vn.tds.socuocgoi.Rec, java.util.List, vn.tds.socuocgoi.AppModel, vn.tds.socuocgoi.Actions, androidx.compose.runtime.Composer, int)
+12-30 15:27:13.751  7068  7068 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:27:13.754  7068  7068 I AndroidRuntime: Using default boot image
+12-30 15:27:13.754  7068  7068 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:27:13.870  7068  7068 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:27:14.906  7068  7068 D AndroidRuntime: Shutting down VM
+12-30 15:27:17.829  7099  7099 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:27:17.841  7099  7099 I AndroidRuntime: Using default boot image
+12-30 15:27:17.841  7099  7099 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:27:17.919  7099  7099 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:27:18.961  7099  7099 D AndroidRuntime: Shutting down VM
+12-30 15:27:23.173  7135  7135 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:27:23.177  7135  7135 I AndroidRuntime: Using default boot image
+12-30 15:27:23.177  7135  7135 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:27:23.306  7135  7135 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:27:24.381  7135  7135 D AndroidRuntime: Shutting down VM
+12-30 15:27:25.268  7156  7156 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:27:25.271  7156  7156 I AndroidRuntime: Using default boot image
+12-30 15:27:25.271  7156  7156 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:27:25.378  7156  7156 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:27:26.414  7156  7156 D AndroidRuntime: Shutting down VM
+12-30 15:27:29.328  7181  7181 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:27:29.331  7181  7181 I AndroidRuntime: Using default boot image
+12-30 15:27:29.331  7181  7181 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:27:29.406  7181  7181 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:27:30.450  7181  7181 D AndroidRuntime: Shutting down VM
+12-30 15:27:31.375   480  2153 D CoreBackPreview: Window{e5518ed u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@108e60f, mPriority=0}
+12-30 15:27:31.655  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:27:33.351  7207  7207 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:27:33.354  7207  7207 I AndroidRuntime: Using default boot image
+12-30 15:27:33.354  7207  7207 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:27:33.430  7207  7207 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:27:34.453  7207  7207 D AndroidRuntime: Shutting down VM
+12-30 15:27:35.328  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x28001(Normal) imeOptions=0x42000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=168]}, false)
+12-30 15:27:35.330  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x28001(Normal) imeOptions=0x42000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=168]}, true)
+12-30 15:27:35.335  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x28001(Normal) imeOptions=0x42000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[{androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false}]}, false)
+12-30 15:27:35.352  1451  1451 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x28001(Normal) imeOptions=0x42000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[{androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false}], IncognitoMode = false, DeviceLocked = false
+12-30 15:27:35.488   480  1673 D CoreBackPreview: Window{e5518ed u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a4fb2fc, mPriority=0}
+12-30 15:27:38.450  7238  7238 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:27:38.453  7238  7238 I AndroidRuntime: Using default boot image
+12-30 15:27:38.453  7238  7238 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:27:38.547  7238  7238 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:27:39.566  7238  7238 D AndroidRuntime: Shutting down VM
+12-30 15:27:40.462   480  2146 D CoreBackPreview: Window{e5518ed u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@caafa2e, mPriority=0}
+12-30 15:27:40.463   480  2146 D CoreBackPreview: Window{e5518ed u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback null
+12-30 15:27:40.479   480  2153 W InputManager-JNI: Input channel object 'e5518ed vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 15:27:40.741  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:27:42.522  7264  7264 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:27:42.525  7264  7264 I AndroidRuntime: Using default boot image
+12-30 15:27:42.525  7264  7264 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:27:42.609  7264  7264 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:27:43.648  7264  7264 D AndroidRuntime: Shutting down VM
+12-30 15:27:44.530   480  2146 D CoreBackPreview: Window{9439b89 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@378f3cb, mPriority=0}
+12-30 15:27:44.635  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:27:46.569  7289  7289 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:27:46.572  7289  7289 I AndroidRuntime: Using default boot image
+12-30 15:27:46.572  7289  7289 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:27:46.653  7289  7289 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:27:47.687  7289  7289 D AndroidRuntime: Shutting down VM
+12-30 15:27:48.577  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x28001(Normal) imeOptions=0x42000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=168]}, false)
+12-30 15:27:48.578  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x28001(Normal) imeOptions=0x42000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=168]}, true)
+12-30 15:27:48.580  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x28001(Normal) imeOptions=0x42000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[{androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false}]}, false)
+12-30 15:27:48.588  1451  1451 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x28001(Normal) imeOptions=0x42000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[{androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false}], IncognitoMode = false, DeviceLocked = false
+12-30 15:27:48.631   480  1674 D CoreBackPreview: Window{9439b89 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9d652, mPriority=0}
+12-30 15:27:52.081  7331  7331 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:27:52.084  7331  7331 I AndroidRuntime: Using default boot image
+12-30 15:27:52.084  7331  7331 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:27:52.164  7331  7331 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:27:53.180  7331  7331 D AndroidRuntime: Shutting down VM
+12-30 15:27:54.062   480  1674 D CoreBackPreview: Window{9439b89 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ea8c5e5, mPriority=0}
+12-30 15:27:54.062   480  1674 D CoreBackPreview: Window{9439b89 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback null
+12-30 15:27:54.066   480  1674 W InputManager-JNI: Input channel object '9439b89 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 15:27:54.326  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:27:56.116  7356  7356 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:27:56.121  7356  7356 I AndroidRuntime: Using default boot image
+12-30 15:27:56.121  7356  7356 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:27:56.218  7356  7356 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:27:57.266  7356  7356 D AndroidRuntime: Shutting down VM
+12-30 15:28:00.403  7385  7385 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:28:00.408  7385  7385 I AndroidRuntime: Using default boot image
+12-30 15:28:00.408  7385  7385 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:28:00.536  7385  7385 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:28:01.618  7385  7385 D AndroidRuntime: Shutting down VM
+12-30 15:28:01.627  2917  2931 W n.tds.socuocgoi: Cleared Reference was only reachable from finalizer (only reported once)
+12-30 15:28:02.529  7403  7403 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:28:02.532  7403  7403 I AndroidRuntime: Using default boot image
+12-30 15:28:02.532  7403  7403 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:28:02.634  7403  7403 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:28:03.678  7403  7403 D AndroidRuntime: Shutting down VM
+12-30 15:28:07.217  7450  7450 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:28:07.228  7450  7450 I AndroidRuntime: Using default boot image
+12-30 15:28:07.228  7450  7450 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:28:07.415  7450  7450 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:28:08.493  7450  7450 D AndroidRuntime: Shutting down VM
+12-30 15:28:09.382  7468  7468 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:28:09.385  7468  7468 I AndroidRuntime: Using default boot image
+12-30 15:28:09.385  7468  7468 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:28:09.476  7468  7468 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:28:10.498  7468  7468 D AndroidRuntime: Shutting down VM
+12-30 15:28:13.405  7491  7491 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:28:13.408  7491  7491 I AndroidRuntime: Using default boot image
+12-30 15:28:13.408  7491  7491 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:28:13.483  7491  7491 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:28:14.539  7491  7491 D AndroidRuntime: Shutting down VM
+12-30 15:28:15.433   480  1673 D CoreBackPreview: Window{1e174c9 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@cd6030b, mPriority=0}
+12-30 15:28:15.647  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:28:17.708  7525  7525 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:28:17.713  7525  7525 I AndroidRuntime: Using default boot image
+12-30 15:28:17.713  7525  7525 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:28:17.840  7525  7525 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:28:18.911  7525  7525 D AndroidRuntime: Shutting down VM
+12-30 15:28:19.818  7565  7565 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:28:19.821  7565  7565 I AndroidRuntime: Using default boot image
+12-30 15:28:19.821  7565  7565 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:28:19.916  7565  7565 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:28:20.960  7565  7565 D AndroidRuntime: Shutting down VM
+12-30 15:28:21.832  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=1 initialSelEnd=1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=168]}, false)
+12-30 15:28:21.838  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=1 initialSelEnd=1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=168]}, true)
+12-30 15:28:21.840  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=1 initialSelEnd=1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[{androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false}]}, false)
+12-30 15:28:21.983  1451  1451 I AndroidIME: AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x8001(Normal) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=1 initialSelEnd=1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[{androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false}], IncognitoMode = false, DeviceLocked = false
+12-30 15:28:22.416   480   819 D CoreBackPreview: Window{1e174c9 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@8994ec6, mPriority=0}
+12-30 15:28:24.904  7595  7595 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:28:24.909  7595  7595 I AndroidRuntime: Using default boot image
+12-30 15:28:24.909  7595  7595 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:28:24.990  7595  7595 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:28:26.007  7595  7595 D AndroidRuntime: Shutting down VM
+12-30 15:28:26.877   480  1675 D CoreBackPreview: Window{1e174c9 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1df277c, mPriority=0}
+12-30 15:28:26.877   480  1675 D CoreBackPreview: Window{1e174c9 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback null
+12-30 15:28:26.881   480   822 W InputManager-JNI: Input channel object '1e174c9 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 15:28:26.969  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:28:29.170  7624  7624 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:28:29.174  7624  7624 I AndroidRuntime: Using default boot image
+12-30 15:28:29.174  7624  7624 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:28:29.294  7624  7624 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:28:30.378  7624  7624 D AndroidRuntime: Shutting down VM
+12-30 15:28:31.259  7642  7642 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:28:31.262  7642  7642 I AndroidRuntime: Using default boot image
+12-30 15:28:31.262  7642  7642 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:28:31.341  7642  7642 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:28:32.369  7642  7642 D AndroidRuntime: Shutting down VM
+12-30 15:28:43.373   480   559 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=vn.tds.socuocgoi/.MainActivity} from uid 2000
+12-30 15:28:43.665   480   502 W ziparchive: Unable to open '/data/app/~~PTv0pc0mvsS2WT1fxsV96A==/vn.tds.socuocgoi-JBAuyMfFsevVLK4Yr7Oltg==/base.dm': No such file or directory
+12-30 15:28:43.754  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:28:49.677  7712  7712 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:28:49.682  7712  7712 I AndroidRuntime: Using default boot image
+12-30 15:28:49.682  7712  7712 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:28:49.811  7712  7712 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:28:50.889  7712  7712 D AndroidRuntime: Shutting down VM
+12-30 15:28:51.796  7730  7730 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:28:51.799  7730  7730 I AndroidRuntime: Using default boot image
+12-30 15:28:51.799  7730  7730 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:28:51.880  7730  7730 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:28:52.911  7730  7730 D AndroidRuntime: Shutting down VM
+12-30 15:28:56.057  7760  7760 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:28:56.061  7760  7760 I AndroidRuntime: Using default boot image
+12-30 15:28:56.062  7760  7760 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:28:56.187  7760  7760 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:28:57.243  7760  7760 D AndroidRuntime: Shutting down VM
+12-30 15:28:58.128  7778  7778 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:28:58.131  7778  7778 I AndroidRuntime: Using default boot image
+12-30 15:28:58.131  7778  7778 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:28:58.229  7778  7778 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:28:59.244  7778  7778 D AndroidRuntime: Shutting down VM
+12-30 15:29:00.117   480  1496 D CoreBackPreview: Window{802241f u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e1ec7b1, mPriority=0}
+12-30 15:29:00.302  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:29:02.403  7808  7808 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:29:02.408  7808  7808 I AndroidRuntime: Using default boot image
+12-30 15:29:02.408  7808  7808 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:29:02.532  7808  7808 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:29:03.583  7808  7808 D AndroidRuntime: Shutting down VM
+12-30 15:29:04.473  7826  7826 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:29:04.476  7826  7826 I AndroidRuntime: Using default boot image
+12-30 15:29:04.476  7826  7826 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:29:04.571  7826  7826 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:29:05.585  7826  7826 D AndroidRuntime: Shutting down VM
+12-30 15:29:06.487   480  2140 D CoreBackPreview: Window{802241f u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback null
+12-30 15:29:06.503   480  2140 W InputManager-JNI: Input channel object '802241f vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 15:29:06.601  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:29:10.557  7852  7852 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:29:10.561  7852  7852 I AndroidRuntime: Using default boot image
+12-30 15:29:10.561  7852  7852 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:29:10.684  7852  7852 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:29:11.712  7852  7852 D AndroidRuntime: Shutting down VM
+12-30 15:29:12.600  7869  7869 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:29:12.603  7869  7869 I AndroidRuntime: Using default boot image
+12-30 15:29:12.603  7869  7869 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:29:12.691  7869  7869 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:29:13.703  7869  7869 D AndroidRuntime: Shutting down VM
+12-30 15:29:14.552  4855  4855 V GrantPermissionsViewModel: Logged buttons presented and clicked permissionGroupName=android.permission-group.MICROPHONE uid=10174 selectedPrecision=0 package=vn.tds.socuocgoi presentedButtons=44 clickedButton=4 sessionId=3149503122974359786 targetSdk=35
+12-30 15:29:14.564  4855  4855 V GrantPermissionsViewModel: Permission grant result requestId=3149503122974359786 callingUid=10174 callingPackage=vn.tds.socuocgoi permission=android.permission.RECORD_AUDIO isImplicit=false result=4
+12-30 15:29:16.609  7895  7895 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:29:16.612  7895  7895 I AndroidRuntime: Using default boot image
+12-30 15:29:16.612  7895  7895 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:29:16.696  7895  7895 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:29:17.710  7895  7895 D AndroidRuntime: Shutting down VM
+12-30 15:29:18.593  7912  7912 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:29:18.595  7912  7912 I AndroidRuntime: Using default boot image
+12-30 15:29:18.595  7912  7912 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:29:18.668  7912  7912 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:29:19.698  7912  7912 D AndroidRuntime: Shutting down VM
+12-30 15:29:20.576  7929  7929 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:29:20.579  7929  7929 I AndroidRuntime: Using default boot image
+12-30 15:29:20.579  7929  7929 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:29:20.660  7929  7929 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:29:21.675  7929  7929 D AndroidRuntime: Shutting down VM
+12-30 15:29:22.556  7946  7946 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:29:22.559  7946  7946 I AndroidRuntime: Using default boot image
+12-30 15:29:22.559  7946  7946 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:29:22.636  7946  7946 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:29:23.651  7946  7946 D AndroidRuntime: Shutting down VM
+12-30 15:29:24.505  4855  4855 V GrantPermissionsViewModel: Logged buttons presented and clicked permissionGroupName=android.permission-group.NOTIFICATIONS uid=10174 selectedPrecision=0 package=vn.tds.socuocgoi presentedButtons=9 clickedButton=1 sessionId=3149503122974359786 targetSdk=35
+12-30 15:29:24.508  4855  4855 V GrantPermissionsViewModel: Permission grant result requestId=3149503122974359786 callingUid=10174 callingPackage=vn.tds.socuocgoi permission=android.permission.POST_NOTIFICATIONS isImplicit=false result=4
+12-30 15:29:25.080  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:29:26.578  7990  7990 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:29:26.581  7990  7990 I AndroidRuntime: Using default boot image
+12-30 15:29:26.581  7990  7990 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:29:26.658  7990  7990 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:29:27.681  7990  7990 D AndroidRuntime: Shutting down VM
+12-30 15:29:28.742  8008  8008 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:29:28.746  8008  8008 I AndroidRuntime: Using default boot image
+12-30 15:29:28.746  8008  8008 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:29:28.909  8008  8008 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:29:29.936  8008  8008 D AndroidRuntime: Shutting down VM
+12-30 15:29:30.848  8027  8027 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:29:30.851  8027  8027 I AndroidRuntime: Using default boot image
+12-30 15:29:30.851  8027  8027 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:29:30.938  8027  8027 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:29:31.954  8027  8027 D AndroidRuntime: Shutting down VM
+12-30 15:29:32.864  8045  8045 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:29:32.867  8045  8045 I AndroidRuntime: Using default boot image
+12-30 15:29:32.867  8045  8045 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:29:32.943  8045  8045 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:29:33.957  8045  8045 D AndroidRuntime: Shutting down VM
+12-30 15:29:39.075  8071  8071 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:29:39.079  8071  8071 I AndroidRuntime: Using default boot image
+12-30 15:29:39.079  8071  8071 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:29:39.204  8071  8071 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:29:40.259  8071  8071 D AndroidRuntime: Shutting down VM
+12-30 15:29:53.392  8096  8096 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:29:53.396  8096  8096 I AndroidRuntime: Using default boot image
+12-30 15:29:53.396  8096  8096 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:29:53.525  8096  8096 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:29:54.582  8096  8096 D AndroidRuntime: Shutting down VM
+12-30 15:30:04.338   480  1924 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=vn.tds.socuocgoi/.MainActivity} from uid 2000
+12-30 15:30:07.421  8295  8295 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:30:07.426  8295  8295 I AndroidRuntime: Using default boot image
+12-30 15:30:07.426  8295  8295 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:30:07.550  8295  8295 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:30:08.583  8295  8295 D AndroidRuntime: Shutting down VM
+12-30 15:30:11.497  8320  8320 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:30:11.500  8320  8320 I AndroidRuntime: Using default boot image
+12-30 15:30:11.500  8320  8320 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:30:11.615  8320  8320 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:30:12.687  8320  8320 D AndroidRuntime: Shutting down VM
+12-30 15:30:20.969  8361  8361 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:30:20.974  8361  8361 I AndroidRuntime: Using default boot image
+12-30 15:30:20.974  8361  8361 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:30:21.128  8361  8361 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:30:22.181  8361  8361 D AndroidRuntime: Shutting down VM
+12-30 15:30:23.145  8381  8381 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:30:23.148  8381  8381 I AndroidRuntime: Using default boot image
+12-30 15:30:23.148  8381  8381 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:30:23.244  8381  8381 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:30:24.273  8381  8381 D AndroidRuntime: Shutting down VM
+12-30 15:30:25.203   480  1675 E AppOps  : Operation not started: uid=10174 pkg=vn.tds.socuocgoi(null) op=RECORD_AUDIO
+12-30 15:30:30.503  8417  8417 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:30:30.508  8417  8417 I AndroidRuntime: Using default boot image
+12-30 15:30:30.508  8417  8417 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:30:30.649  8417  8417 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:30:31.714  8417  8417 D AndroidRuntime: Shutting down VM
+12-30 15:30:34.621  8464  8464 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:30:34.624  8464  8464 I AndroidRuntime: Using default boot image
+12-30 15:30:34.624  8464  8464 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:30:34.727  8464  8464 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:30:35.740  8464  8464 D AndroidRuntime: Shutting down VM
+12-30 15:30:38.874  8492  8492 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:30:38.878  8492  8492 I AndroidRuntime: Using default boot image
+12-30 15:30:38.878  8492  8492 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:30:39.000  8492  8492 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:30:40.060  8492  8492 D AndroidRuntime: Shutting down VM
+12-30 15:30:40.940  8510  8510 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:30:40.943  8510  8510 I AndroidRuntime: Using default boot image
+12-30 15:30:40.943  8510  8510 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:30:41.020  8510  8510 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:30:42.042  8510  8510 D AndroidRuntime: Shutting down VM
+12-30 15:30:42.921   480  2152 D CoreBackPreview: Window{b78db32 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2224e2c, mPriority=0}
+12-30 15:30:43.127  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:30:45.266  8549  8549 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:30:45.270  8549  8549 I AndroidRuntime: Using default boot image
+12-30 15:30:45.270  8549  8549 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:30:45.385  8549  8549 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:30:46.415  8549  8549 D AndroidRuntime: Shutting down VM
+12-30 15:30:47.299  8567  8567 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:30:47.301  8567  8567 I AndroidRuntime: Using default boot image
+12-30 15:30:47.302  8567  8567 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:30:47.377  8567  8567 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:30:48.396  8567  8567 D AndroidRuntime: Shutting down VM
+12-30 15:30:49.266   480  2152 D CoreBackPreview: Window{b78db32 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback null
+12-30 15:30:49.269   480  2152 W InputManager-JNI: Input channel object 'b78db32 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 15:30:49.299   480  2152 D CoreBackPreview: Window{901a8b u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7c22abd, mPriority=0}
+12-30 15:30:49.611  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:30:54.541  8597  8597 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:30:54.545  8597  8597 I AndroidRuntime: Using default boot image
+12-30 15:30:54.545  8597  8597 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:30:54.672  8597  8597 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:30:55.734  8597  8597 D AndroidRuntime: Shutting down VM
+12-30 15:30:56.621  8615  8615 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:30:56.624  8615  8615 I AndroidRuntime: Using default boot image
+12-30 15:30:56.624  8615  8615 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:30:56.703  8615  8615 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:30:57.717  8615  8615 D AndroidRuntime: Shutting down VM
+12-30 15:30:58.575   480  1225 D CoreBackPreview: Window{901a8b u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback null
+12-30 15:30:58.579   480  1225 W InputManager-JNI: Input channel object '901a8b vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 15:30:58.638  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:31:00.624  8637  8637 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:31:00.627  8637  8637 I AndroidRuntime: Using default boot image
+12-30 15:31:00.627  8637  8637 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:31:00.708  8637  8637 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:31:01.722  8637  8637 D AndroidRuntime: Shutting down VM
+12-30 15:31:02.597   480  1496 D BiometricService/PreAuthInfo: Package: vn.tds.socuocgoi Sensor ID: 0 Modality: 2 Status: 7
+12-30 15:31:04.863  8664  8664 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:31:04.867  8664  8664 I AndroidRuntime: Using default boot image
+12-30 15:31:04.867  8664  8664 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:31:04.988  8664  8664 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:31:06.039  8664  8664 D AndroidRuntime: Shutting down VM
+12-30 15:31:06.936  8685  8685 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:31:06.939  8685  8685 I AndroidRuntime: Using default boot image
+12-30 15:31:06.939  8685  8685 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:31:07.035  8685  8685 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:31:08.055  8685  8685 D AndroidRuntime: Shutting down VM
+12-30 15:31:08.924   480  2152 D BiometricService/PreAuthInfo: Package: vn.tds.socuocgoi Sensor ID: 0 Modality: 2 Status: 7
+12-30 15:31:08.936   480  2152 D CoreBackPreview: Window{1a3c8be u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@edef58, mPriority=0}
+12-30 15:31:09.107  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:31:11.203  8715  8715 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:31:11.207  8715  8715 I AndroidRuntime: Using default boot image
+12-30 15:31:11.207  8715  8715 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:31:11.330  8715  8715 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:31:12.397  8715  8715 D AndroidRuntime: Shutting down VM
+12-30 15:31:13.283  8733  8733 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:31:13.286  8733  8733 I AndroidRuntime: Using default boot image
+12-30 15:31:13.287  8733  8733 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:31:13.386  8733  8733 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:31:14.399  8733  8733 D AndroidRuntime: Shutting down VM
+12-30 15:31:15.258   480  2152 D BiometricService/PreAuthInfo: Package: vn.tds.socuocgoi Sensor ID: 0 Modality: 2 Status: 7
+12-30 15:31:15.261   480  2152 D CoreBackPreview: Window{1a3c8be u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback null
+12-30 15:31:15.265   480  2152 W InputManager-JNI: Input channel object '1a3c8be vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 15:31:15.298  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:31:20.303  8755  8755 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:31:20.305  8755  8755 I AndroidRuntime: Using default boot image
+12-30 15:31:20.305  8755  8755 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:31:20.392  8755  8755 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:31:21.424  8755  8755 D AndroidRuntime: Shutting down VM
+12-30 15:31:22.289   480  1225 D BiometricService/PreAuthInfo: Package: vn.tds.socuocgoi Sensor ID: 0 Modality: 2 Status: 7
+12-30 15:31:22.299   480  1225 D CoreBackPreview: Window{3fa1632 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6e1b12c, mPriority=0}
+12-30 15:31:22.400  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:31:24.589  8786  8786 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:31:24.597  8786  8786 I AndroidRuntime: Using default boot image
+12-30 15:31:24.597  8786  8786 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:31:24.730  8786  8786 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:31:25.818  8786  8786 D AndroidRuntime: Shutting down VM
+12-30 15:31:26.698  8805  8805 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:31:26.701  8805  8805 I AndroidRuntime: Using default boot image
+12-30 15:31:26.701  8805  8805 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:31:26.773  8805  8805 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:31:27.790  8805  8805 D AndroidRuntime: Shutting down VM
+12-30 15:31:28.658   480  1021 D BiometricService/PreAuthInfo: Package: vn.tds.socuocgoi Sensor ID: 0 Modality: 2 Status: 7
+12-30 15:31:28.660   480  1021 D CoreBackPreview: Window{3fa1632 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback null
+12-30 15:31:28.663   480  1021 W InputManager-JNI: Input channel object '3fa1632 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 15:31:28.698  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:31:30.697  8827  8827 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:31:30.700  8827  8827 I AndroidRuntime: Using default boot image
+12-30 15:31:30.700  8827  8827 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:31:30.798  8827  8827 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:31:31.820  8827  8827 D AndroidRuntime: Shutting down VM
+12-30 15:31:35.963  8855  8855 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:31:35.967  8855  8855 I AndroidRuntime: Using default boot image
+12-30 15:31:35.967  8855  8855 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:31:36.092  8855  8855 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:31:37.160  8855  8855 D AndroidRuntime: Shutting down VM
+12-30 15:31:38.040  8873  8873 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:31:38.043  8873  8873 I AndroidRuntime: Using default boot image
+12-30 15:31:38.043  8873  8873 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:31:38.138  8873  8873 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:31:39.161  8873  8873 D AndroidRuntime: Shutting down VM
+12-30 15:31:40.037   480  1496 D CoreBackPreview: Window{9acf897 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a9c3869, mPriority=0}
+12-30 15:31:40.168  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:31:42.309  8904  8904 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:31:42.313  8904  8904 I AndroidRuntime: Using default boot image
+12-30 15:31:42.313  8904  8904 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:31:42.439  8904  8904 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:31:43.496  8904  8904 D AndroidRuntime: Shutting down VM
+12-30 15:31:44.380  8921  8921 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:31:44.382  8921  8921 I AndroidRuntime: Using default boot image
+12-30 15:31:44.382  8921  8921 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:31:44.465  8921  8921 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:31:45.484  8921  8921 D AndroidRuntime: Shutting down VM
+12-30 15:31:46.352   480  2050 D CoreBackPreview: Window{9acf897 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback null
+12-30 15:31:46.355   480  2050 W InputManager-JNI: Input channel object '9acf897 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 15:31:46.408  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:31:46.471   480  1496 D CoreBackPreview: Window{44d5e80 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@27d870a, mPriority=0}
+12-30 15:31:46.627  2917  2931 I n.tds.socuocgoi: Background young concurrent copying GC freed 108731(4671KB) AllocSpace objects, 2(104KB) LOS objects, 31% free, 10MB/14MB, paused 24us,130us total 120.022ms
+12-30 15:31:46.709  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:31:51.627  8951  8951 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:31:51.631  8951  8951 I AndroidRuntime: Using default boot image
+12-30 15:31:51.631  8951  8951 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:31:51.755  8951  8951 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:31:52.829  8951  8951 D AndroidRuntime: Shutting down VM
+12-30 15:31:53.714  8969  8969 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:31:53.717  8969  8969 I AndroidRuntime: Using default boot image
+12-30 15:31:53.717  8969  8969 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:31:53.814  8969  8969 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:31:54.836  8969  8969 D AndroidRuntime: Shutting down VM
+12-30 15:31:55.693   480  2152 D CoreBackPreview: Window{44d5e80 u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback null
+12-30 15:31:55.697   480  2152 W InputManager-JNI: Input channel object '44d5e80 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 15:31:55.750  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:31:57.866  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, true)
+12-30 15:31:57.905   480   819 W InputManager-JNI: Input channel object '54ccb93 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 15:31:57.917   480  2140 E WindowManager: setOnBackInvokedCallback(): No window state for package:vn.tds.socuocgoi
+12-30 15:31:58.010   480  2146 D CoreBackPreview: Window{b8980da u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c59ae7, mPriority=0}
+12-30 15:31:58.030  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, true)
+12-30 15:31:58.105  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, true)
+12-30 15:31:58.219   480  1021 I WindowManager: finishDrawing of relaunch: Window{b8980da u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity} 348ms
+12-30 15:31:58.660  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, false)
+12-30 15:31:59.851  9031  9046 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:32:00.265  9053  9053 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:32:00.457  9085  9085 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:32:00.521  9104  9104 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:32:00.574  9121  9121 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+12-30 15:32:02.755  9166  9166 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:32:02.781  9166  9166 I AndroidRuntime: Using default boot image
+12-30 15:32:02.781  9166  9166 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:32:03.108  9166  9166 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:32:04.234  9166  9166 D AndroidRuntime: Shutting down VM
+12-30 15:32:05.163  9223  9223 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:32:05.167  9223  9223 I AndroidRuntime: Using default boot image
+12-30 15:32:05.167  9223  9223 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:32:05.261  9223  9223 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:32:06.280  9223  9223 D AndroidRuntime: Shutting down VM
+12-30 15:32:07.198   480  2140 D BiometricService/PreAuthInfo: Package: vn.tds.socuocgoi Sensor ID: 0 Modality: 2 Status: 7
+12-30 15:32:09.219  9245  9245 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:32:09.222  9245  9245 I AndroidRuntime: Using default boot image
+12-30 15:32:09.222  9245  9245 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:32:09.306  9245  9245 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:32:10.327  9245  9245 D AndroidRuntime: Shutting down VM
+12-30 15:32:11.190   480  1021 D BiometricService/PreAuthInfo: Package: vn.tds.socuocgoi Sensor ID: 0 Modality: 2 Status: 7
+12-30 15:32:15.229  9270  9270 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:32:15.232  9270  9270 I AndroidRuntime: Using default boot image
+12-30 15:32:15.232  9270  9270 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:32:15.322  9270  9270 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:32:16.356  9270  9270 D AndroidRuntime: Shutting down VM
+12-30 15:32:17.242  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=168]}, false)
+12-30 15:32:17.255  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=168]}, true)
+12-30 15:32:17.305  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[{androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false}]}, false)
+12-30 15:32:17.352   480   822 D CoreBackPreview: Window{b8980da u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@cb467f4, mPriority=0}
+12-30 15:32:19.239   480  1225 D BiometricService/PreAuthInfo: Package: vn.tds.socuocgoi Sensor ID: 0 Modality: 2 Status: 7
+12-30 15:32:19.259   480  1312 D BiometricService/PreAuthInfo: Package: vn.tds.socuocgoi Sensor ID: 0 Modality: 2 Status: 7
+12-30 15:32:20.342  9301  9301 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:32:20.345  9301  9301 I AndroidRuntime: Using default boot image
+12-30 15:32:20.345  9301  9301 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:32:20.428  9301  9301 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:32:21.445  9301  9301 D AndroidRuntime: Shutting down VM
+12-30 15:32:22.314   480  1225 D BiometricService/PreAuthInfo: Package: vn.tds.socuocgoi Sensor ID: 0 Modality: 2 Status: 7
+12-30 15:32:22.592  2917  2931 I n.tds.socuocgoi: Background concurrent copying GC freed 258523(10MB) AllocSpace objects, 1(24KB) LOS objects, 49% free, 7659KB/14MB, paused 2.910ms,10us total 155.913ms
+12-30 15:32:22.724   480  1225 D BiometricService/PreAuthInfo: Package: vn.tds.socuocgoi Sensor ID: 0 Modality: 2 Status: 7
+12-30 15:32:22.739   480  1225 D BiometricService/PreAuthInfo: Package: vn.tds.socuocgoi Sensor ID: 0 Modality: 2 Status: 7
+12-30 15:32:22.743  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[mParcelledData.dataSize=168]}, true)
+12-30 15:32:22.745  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x12(NumberPassword) imeOptions=0x2000006 privateImeOptions=null actionName=DONE actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=Bundle[{androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=false}]}, true)
+12-30 15:32:27.614  9329  9329 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:32:27.618  9329  9329 I AndroidRuntime: Using default boot image
+12-30 15:32:27.618  9329  9329 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:32:27.748  9329  9329 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:32:28.842  9329  9329 D AndroidRuntime: Shutting down VM
+12-30 15:32:29.727  9346  9346 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:32:29.730  9346  9346 I AndroidRuntime: Using default boot image
+12-30 15:32:29.730  9346  9346 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:32:29.835  9346  9346 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:32:30.852  9346  9346 D AndroidRuntime: Shutting down VM
+12-30 15:32:33.756   480  1675 D BiometricService/PreAuthInfo: Package: vn.tds.socuocgoi Sensor ID: 0 Modality: 2 Status: 7
+12-30 15:32:34.821  9374  9374 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:32:34.825  9374  9374 I AndroidRuntime: Using default boot image
+12-30 15:32:34.825  9374  9374 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:32:34.922  9374  9374 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:32:35.936  9374  9374 D AndroidRuntime: Shutting down VM
+12-30 15:32:36.827   480  1675 D BiometricService/PreAuthInfo: Package: vn.tds.socuocgoi Sensor ID: 0 Modality: 2 Status: 7
+12-30 15:32:36.931  2917  2931 I n.tds.socuocgoi: Background young concurrent copying GC freed 170231(7996KB) AllocSpace objects, 2(104KB) LOS objects, 46% free, 8206KB/14MB, paused 300us,9us total 108.709ms
+12-30 15:32:37.215  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.socuocgoi fieldId=-1 fieldName=null extras=null}, true)
+12-30 15:32:37.240   480  1675 D CoreBackPreview: Window{b8980da u0 vn.tds.socuocgoi/vn.tds.socuocgoi.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@699f187, mPriority=0}
+12-30 15:32:42.118  9401  9401 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 15:32:42.123  9401  9401 I AndroidRuntime: Using default boot image
+12-30 15:32:42.123  9401  9401 I AndroidRuntime: Leaving lock profiling enabled
+12-30 15:32:42.251  9401  9401 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-30 15:32:43.321  9401  9401 D AndroidRuntime: Shutting down VM
