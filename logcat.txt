@@ -1,0 +1,159 @@
+01-01 12:12:59.719  1747  2054 V installed: DexInv: --- END '/data/app/vn.tds.nhocxuongtan-iWi30ilMxIpkMVexhVFh2g==/base.apk' (success) ---
+01-01 12:12:59.720  2006  2035 V BackupManagerService: restoreAtInstall pkg=vn.tds.nhocxuongtan token=1 restoreSet=0
+01-01 12:13:00.659  2006  4692 I ActivityManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity} from uid 2000
+01-01 12:13:01.259  2006  2024 I ActivityManager: Start proc 4744:vn.tds.nhocxuongtan/u0a86 for activity vn.tds.nhocxuongtan/.MainActivity
+01-01 12:13:02.009  2309  2309 D ImsResolver: maybeAddedImsService, packageName: vn.tds.nhocxuongtan
+01-01 12:13:03.396  2006  2030 W WindowManager: Force clearing orientation change: Window{ead1666 u0 Splash Screen vn.tds.nhocxuongtan}
+01-01 12:13:03.396  2006  2030 W WindowManager: Force clearing orientation change: Window{6dde75e u0 vn.tds.nhocxuongtan/vn.tds.nhocxuongtan.MainActivity}
+01-01 12:13:04.132  2006  2030 I ActivityManager: Displayed vn.tds.nhocxuongtan/.MainActivity: +2s357ms
+01-01 12:13:14.626  4970  4970 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:13:17.234  4970  4970 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:13:17.308  4970  4970 D AndroidRuntime: Shutting down VM
+01-01 12:13:26.440  5063  5063 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:13:26.810  5063  5063 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:13:26.998  5063  5063 D AndroidRuntime: Shutting down VM
+01-01 12:13:29.000  2527  4687 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:vn.tds.nhocxuongtan flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+01-01 12:13:29.002  2527  4992 I FontLog : Package vn.tds.nhocxuongtan has no metadata [CONTEXT service_id=132 ]
+01-01 12:13:29.036  2168  4275 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:vn.tds.nhocxuongtan flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-01 12:13:29.061  2168  5080 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:vn.tds.nhocxuongtan flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+01-01 12:13:30.097  2527  4687 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://i3VCd0AkOaw5WME16brTOIFJOvFAEQOtTwdkWswUBhwwFIo-6oZgZM9-sWSu1C3FfFK8jsmeEsesRTfnZUraww==@vn.tds.nhocxuongtan/ was not found. Marking affiliation data as stale...
+01-01 12:13:42.343  5181  5181 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:13:42.730  5181  5181 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:13:43.030  5181  5181 D AndroidRuntime: Shutting down VM
+01-01 12:13:56.498  5290  5290 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:13:57.462  5290  5290 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:13:57.641  5290  5290 D AndroidRuntime: Shutting down VM
+01-01 12:13:57.641  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:13:57.641  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:14:07.660  5372  5372 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:14:08.153  5372  5372 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:14:08.310  5372  5372 D AndroidRuntime: Shutting down VM
+01-01 12:14:12.402  5422  5422 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:14:12.928  5422  5422 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:14:13.091  5422  5422 D AndroidRuntime: Shutting down VM
+01-01 12:14:22.015  5503  5503 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:14:22.557  5503  5503 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:14:22.674  2006  2166 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:vn.tds.nhocxuongtan flg=0x4000010 (has extras) } to com.android.musicfx/.Compatibility$Receiver
+01-01 12:14:22.675  2006  2022 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:vn.tds.nhocxuongtan flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+01-01 12:14:22.675  2006  2022 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:vn.tds.nhocxuongtan flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+01-01 12:14:22.675  2006  2022 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:vn.tds.nhocxuongtan flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+01-01 12:14:22.675  2006  2022 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:vn.tds.nhocxuongtan flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+01-01 12:14:22.675  2006  2022 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:vn.tds.nhocxuongtan flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+01-01 12:14:25.297  5503  5503 D AndroidRuntime: Shutting down VM
+01-01 12:14:40.783  5625  5625 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:14:41.542  5625  5625 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:14:41.772  5625  5625 D AndroidRuntime: Shutting down VM
+01-01 12:15:02.585  2006  2703 I ActivityManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity (has extras)} from uid 2000
+01-01 12:15:02.709  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:15:02.709  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:16:56.479  6109  6109 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:16:57.455  6109  6109 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:16:57.720  6109  6109 D AndroidRuntime: Shutting down VM
+01-01 12:17:06.462  6131  6131 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:17:06.837  6131  6131 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:17:06.960  6131  6131 D AndroidRuntime: Shutting down VM
+01-01 12:17:16.844  6152  6152 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:17:16.965  6152  6152 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:17:17.079  6152  6152 D AndroidRuntime: Shutting down VM
+01-01 12:17:17.148  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:17:17.148  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:17:21.134  2006  2299 I ActivityManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity (has extras)} from uid 2000
+01-01 12:17:21.235  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:17:21.235  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:17:21.365  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:17:21.365  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:17:21.394  4744  4744 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:18:09.402  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:18:09.402  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:19:01.489  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:19:01.489  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:19:01.557  4744  4744 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:19:25.546  2006  2742 I ActivityManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity (has extras)} from uid 2000
+01-01 12:19:25.686  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:19:25.686  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:19:25.713  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:19:25.713  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:19:25.760  4744  4744 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:20:05.017  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:20:05.017  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:21:18.113  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:21:18.113  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:21:23.887  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:21:23.887  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:21:28.636  2006  3979 I ActivityManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity (has extras)} from uid 2000
+01-01 12:21:28.726  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:21:28.726  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:21:28.838  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:21:28.838  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:21:28.886  4744  4744 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:21:51.353  2006  4764 I ActivityManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity (has extras)} from uid 2000
+01-01 12:21:51.436  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:21:51.436  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:21:51.502  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:21:51.502  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:21:51.562  4744  4744 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:22:24.188  2006  4764 I ActivityManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity (has extras)} from uid 2000
+01-01 12:22:24.268  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:22:24.268  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:22:24.332  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:22:24.332  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:22:24.361  4744  4744 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:22:32.205  6624  6624 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:22:32.377  6624  6624 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:22:32.400  6624  6624 D AndroidRuntime: Shutting down VM
+01-01 12:22:32.404  6624  6632 I AndroidRuntime: NOTE: attach of thread 'Binder:6624_1' failed
+01-01 12:22:56.239  6658  6658 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:22:56.343  6658  6658 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:22:56.504  6658  6658 D AndroidRuntime: Shutting down VM
+01-01 12:23:02.851  6676  6676 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:23:02.989  6676  6676 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:23:03.116  6676  6676 D AndroidRuntime: Shutting down VM
+01-01 12:23:07.984  6691  6691 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:23:08.152  6691  6691 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:23:08.308  6691  6691 D AndroidRuntime: Shutting down VM
+01-01 12:23:13.314  6704  6704 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:23:13.690  6704  6704 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:23:13.933  6704  6704 D AndroidRuntime: Shutting down VM
+01-01 12:23:20.536  6723  6723 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:23:20.631  6723  6723 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:23:20.690  6723  6723 D AndroidRuntime: Shutting down VM
+01-01 12:23:25.063  6737  6737 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:23:25.229  6737  6737 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:23:25.423  6737  6737 D AndroidRuntime: Shutting down VM
+01-01 12:23:32.095  6755  6755 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:23:32.187  6755  6755 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:23:32.312  6755  6755 D AndroidRuntime: Shutting down VM
+01-01 12:23:37.764  6772  6772 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:23:37.926  6772  6772 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:23:38.099  6772  6772 D AndroidRuntime: Shutting down VM
+01-01 12:23:44.014  6789  6789 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:23:44.110  6789  6789 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:23:44.209  6789  6789 D AndroidRuntime: Shutting down VM
+01-01 12:23:49.164  6802  6802 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:23:49.322  6802  6802 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:23:49.496  6802  6802 D AndroidRuntime: Shutting down VM
+01-01 12:23:55.505  6817  6817 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:23:55.758  6817  6817 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:23:55.770  6817  6817 D AndroidRuntime: Shutting down VM
+01-01 12:24:02.479  6840  6840 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:24:02.564  6840  6840 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:24:02.693  6840  6840 D AndroidRuntime: Shutting down VM
+01-01 12:24:04.031  2006  3979 I ActivityManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity (has extras)} from uid 2000
+01-01 12:24:04.113  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:24:04.113  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:24:33.025  6872  6872 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:24:33.156  6872  6872 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:24:33.284  6872  6872 D AndroidRuntime: Shutting down VM
+01-01 12:24:36.972  2006  3979 I ActivityManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity (has extras)} from uid 2000
+01-01 12:24:37.058  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:24:37.058  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:24:37.120  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:24:37.124  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:24:37.172  4744  4744 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:24:37.172  4744  4744 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:24:41.502  6908  6908 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+01-01 12:24:41.613  6908  6908 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+01-01 12:24:41.790  4744  4744 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:24:41.790  4744  4744 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:24:43.590  6908  6908 D AndroidRuntime: Shutting down VM
+01-01 12:24:46.740  2006  2729 I ActivityManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity} from uid 2000

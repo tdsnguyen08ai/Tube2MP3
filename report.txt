@@ -1,0 +1,173 @@
+Performing Streamed Install
+Success
+
+quyen: 
+sau hoc: SCREEN PLAY Tạm dừng@2274,99;Mặt ngầu@1200,313
+man 4: SCREEN RESULT Màn tiếp@1425,771;Bản đồ@1425,906
+trum xe: SCREEN RESULT Màn tiếp@1425,771;Bản đồ@1425,906
+trum may: SCREEN ENDING Về bản đồ@2115,981
+KHONG THAY Khu trước | SCREEN TITLE Chơi@1545,396;Vô tận@1545,591;Tủ đồ@1297,801;Bạn bè@1627,801;Cài đặt@1957,801
+KHONG THAY Khó | SCREEN TITLE Chơi@1545,396;Vô tận@1545,591;Tủ đồ@1297,801;Bạn bè@1627,801;Cài đặt@1957,801
+KHONG THAY Quay lại | SCREEN TITLE Chơi@1545,396;Vô tận@1545,591;Tủ đồ@1297,801;Bạn bè@1627,801;Cài đặt@1957,801
+sau nghi: SCREEN TITLE Chơi@1545,396;Vô tận@1545,591;Tủ đồ@1297,801;Bạn bè@1627,801;Cài đặ
+mo lai: SCREEN PAUSE Chơi tiếp@1200,448;Chơi lại@1200,621;Thoát@1200
+FPS 22 null
+FPS 21 null
+FPS 22 null
+FPS 21 null
+FPS 20 null
+FPS 21 null
+FPS 20 null
+FPS 20 null
+FPS 21 null
+FPS 21 null
+FPS 20 null
+FPS 21 t=1 hearts=3 score=0 boss=null
+FPS 21 t=3 hearts=3 score=0 boss=null
+FPS 20 t=3 hearts=3 score=150 boss=null
+FPS 20 t=6 hearts=3 score=300 boss=null
+FPS 20 t=9 hearts=3 score=300 boss=null
+FPS 21 t=10 hearts=3 score=300 boss=null
+FPS 20 t=13 hearts=3 score=600 boss=null
+FPS 20 t=13 hearts=3 score=600 boss=null
+FPS 20 t=13 hearts=3 score=600 boss=null
+FPS 21 t=13 hearts=3 score=600 boss=null
+FPS 20 t=13 hearts=3 score=600 boss=null
+FPS 20 t=13 hearts=3 score=600 boss=null
+FPS 20 t=14 hearts=3 score=600 boss=null
+FPS 20 t=14 hearts=3 score=600 boss=null
+FPS 21 t=1 hearts=3 score=0 boss=null
+FPS 20 t=4 hearts=3 score=150 boss=null
+FPS 21 t=7 hearts=3 score=300 boss=null
+FPS 20 t=10 hearts=3 score=450 boss=null
+FPS 21 t=13 hearts=3 score=600 boss=null
+FPS 20 t=16 hearts=3 score=900 boss=null
+FPS 20 t=19 hearts=3 score=1500 boss=null
+FPS 20 t=22 hearts=3 score=1800 boss=null
+FPS 20 t=25 hearts=3 score=1800 boss=null
+FPS 20 t=28 hearts=3 score=2850 boss=null
+FPS 20 t=32 hearts=3 score=2850 boss=null
+FPS 21 t=35 hearts=3 score=3450 boss=null
+FPS 20 t=38 hearts=3 score=3900 boss=null
+FPS 20 t=41 hearts=3 score=4350 boss=null
+FPS 20 t=44 hearts=3 score=5550 boss=null
+FPS 20 t=47 hearts=3 score=5550 boss=null
+FPS 20 t=50 hearts=3 score=6750 boss=null
+FPS 20 t=53 hearts=3 score=7350 boss=null
+FPS 21 t=56 hearts=3 score=7950 boss=null
+FPS 20 t=59 hearts=3 score=9450 boss=null
+FPS 20 t=62 hearts=3 score=10200 boss=null
+FPS 20 t=65 hearts=3 score=10200 boss=null
+FPS 20 t=68 hearts=3 score=11700 boss=null
+FPS 20 t=69 hearts=3 score=12450 boss=null
+FPS 20 t=69 hearts=3 score=12450 boss=null
+FPS 21 t=1 hearts=3 score=0 boss=null
+FPS 21 t=4 hearts=3 score=0 boss=null
+FPS 20 t=6 hearts=2 score=0 boss=null
+FPS 20 t=6 hearts=2 score=0 boss=null
+FPS 20 t=6 hearts=2 score=0 boss=null
+FPS 21 t=1 hearts=3 score=0 boss=null
+FPS 20 t=4 hearts=3 score=150 boss=null
+FPS 20 t=7 hearts=3 score=300 boss=null
+FPS 20 t=10 hearts=3 score=450 boss=null
+FPS 20 t=13 hearts=3 score=750 boss=null
+FPS 20 t=16 hearts=3 score=1050 boss=null
+FPS 20 t=19 hearts=3 score=1350 boss=null
+FPS 20 t=22 hearts=3 score=1650 boss=null
+FPS 20 t=25 hearts=3 score=1950 boss=null
+FPS 20 t=28 hearts=3 score=2250 boss=null
+FPS 20 t=31 hearts=3 score=3150 boss=null
+FPS 21 t=34 hearts=3 score=3750 boss=ENTER
+FPS 20 t=37 hearts=3 score=3750 boss=WAVE
+FPS 20 t=40 hearts=3 score=4200 boss=WAVE
+FPS 20 t=43 hearts=3 score=4650 boss=CHARGE
+FPS 20 t=46 hearts=3 score=5730 boss=WAVE
+FPS 20 t=49 hearts=3 score=6330 boss=WAVE
+FPS 20 t=52 hearts=3 score=7530 boss=WINDUP
+FPS 20 t=55 hearts=3 score=8970 boss=BACK
+FPS 20 t=58 hearts=3 score=8970 boss=WAVE
+FPS 20 t=61 hearts=3 score=10170 boss=WAVE
+FPS 20 t=64 hearts=3 score=10920 boss=WAVE
+FPS 20 t=67 hearts=3 score=11670 boss=CHARGE
+FPS 20 t=70 hearts=3 score=23470 boss=DONE
+FPS 20 t=73 hearts=3 score=23470 boss=DONE
+FPS 20 t=73 hearts=3 score=23470 boss=DONE
+FPS 20 t=73 hearts=3 score=23470 boss=DONE
+FPS 20 t=73 hearts=3 score=23470 boss=DONE
+FPS 20 t=73 hearts=3 score=23470 boss=DONE
+FPS 21 t=2 hearts=3 score=0 boss=null
+FPS 20 t=5 hearts=3 score=150 boss=null
+FPS 20 t=8 hearts=3 score=450 boss=null
+FPS 20 t=11 hearts=3 score=750 boss=null
+FPS 20 t=14 hearts=3 score=1350 boss=null
+FPS 20 t=17 hearts=3 score=1950 boss=null
+FPS 20 t=20 hearts=3 score=2750 boss=null
+FPS 20 t=23 hearts=3 score=3650 boss=null
+FPS 20 t=26 hearts=3 score=3650 boss=null
+FPS 20 t=29 hearts=3 score=5000 boss=ENTER
+FPS 20 t=32 hearts=3 score=5000 boss=WAVE
+FPS 20 t=35 hearts=3 score=6200 boss=WAVE
+FPS 20 t=38 hearts=3 score=7280 boss=STUN
+FPS 20 t=42 hearts=3 score=8240 boss=WAVE
+FPS 20 t=45 hearts=3 score=9440 boss=WAVE
+FPS 20 t=48 hearts=3 score=10940 boss=WINDUP
+FPS 20 t=51 hearts=3 score=12740 boss=BACK
+FPS 20 t=54 hearts=3 score=13490 boss=WAVE
+FPS 20 t=57 hearts=3 score=14240 boss=WAVE
+FPS 20 t=60 hearts=3 score=15740 boss=WAVE
+FPS 20 t=63 hearts=3 score=17690 boss=STUN
+FPS 20 t=66 hearts=3 score=18290 boss=WAVE
+FPS 20 t=69 hearts=3 score=19790 boss=WAVE
+FPS 20 t=72 hearts=3 score=21290 boss=WAVE
+FPS 20 t=75 hearts=3 score=22040 boss=CHARGE
+FPS 20 t=78 hearts=3 score=33840 boss=DONE
+FPS 20 t=81 hearts=3 score=33840 boss=DONE
+FPS 21 t=81 hearts=3 score=33840 boss=DONE
+FPS 21 t=1 hearts=3 score=0 boss=null
+FPS 20 t=4 hearts=3 score=0 boss=null
+FPS 21 t=7 hearts=3 score=300 boss=null
+FPS 20 t=10 hearts=3 score=600 boss=null
+FPS 20 t=13 hearts=3 score=1050 boss=null
+FPS 21 t=0 hearts=3 score=0 boss=null
+FPS 21 t=3 hearts=3 score=0 boss=null
+FPS 20 t=6 hearts=3 score=150 boss=null
+FPS 20 t=9 hearts=3 score=300 boss=null
+FPS 20 t=12 hearts=3 score=450 boss=null
+FPS 20 t=15 hearts=3 score=900 boss=null
+FPS 20 t=18 hearts=3 score=1200 boss=null
+FPS 20 t=21 hearts=3 score=1500 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 21 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 21 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 21 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 21 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 20 t=24 hearts=3 score=1800 boss=null
+FPS 21 t=24 hearts=3 score=1800 boss=null
+FPS 21 t=1 hearts=3 score=0 boss=null
+FPS 21 t=3 hearts=3 score=0 boss=null
+FPS 20 t=3 hearts=3 score=0 boss=null
+no crash
