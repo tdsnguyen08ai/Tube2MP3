@@ -1,0 +1,411 @@
+01-01 12:12:48.092   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:12:48.092   960   960 D MediaPlayerList: Name of package changed: com.google.android.sdksetup
+01-01 12:12:48.153   485   566 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity} from uid 2000
+01-01 12:12:48.158   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:12:48.158   960   960 D MediaPlayerList: Name of package changed: com.google.android.providers.media.module
+01-01 12:12:48.161   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:12:48.161   960   960 D MediaPlayerList: Name of package changed: com.android.stk
+01-01 12:12:48.164   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:12:48.164   960   960 D MediaPlayerList: Name of package changed: com.google.android.as
+01-01 12:12:48.167   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:12:48.167   960   960 D MediaPlayerList: Name of package changed: com.google.android.permissioncontroller
+01-01 12:12:48.170   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:12:48.170   960   960 D MediaPlayerList: Name of package changed: com.google.android.setupwizard
+01-01 12:12:48.172   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:12:48.172   960   960 D MediaPlayerList: Name of package changed: com.google.android.bluetooth
+01-01 12:12:48.174   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:12:48.174   960   960 D MediaPlayerList: Name of package changed: com.google.android.apps.wellbeing
+01-01 12:12:48.182   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:12:48.182   960   960 D MediaPlayerList: Name of package changed: com.google.android.dialer
+01-01 12:12:48.185   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:12:48.185   960   960 D MediaPlayerList: Name of package changed: com.android.systemui
+01-01 12:12:48.205   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_ADDED
+01-01 12:12:48.205   960   960 D MediaPlayerList: Name of package changed: vn.tds.nhocxuongtan
+01-01 12:12:48.233   485   743 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10174, mPackageName='vn.tds.nhocxuongtan'}
+01-01 12:12:48.294   485  2067 D CoreBackPreview: Window{705d515 u0 Splash Screen vn.tds.nhocxuongtan}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@40b17da, mPriority=0}
+01-01 12:12:48.765   485   521 I ActivityManager: Start proc 2234:vn.tds.nhocxuongtan/u0a174 for next-top-activity {vn.tds.nhocxuongtan/vn.tds.nhocxuongtan.MainActivity}
+01-01 12:12:48.828  2234  2234 I ds.nhocxuongtan: Using CollectorTypeCC GC.
+01-01 12:12:48.829  2234  2234 W ds.nhocxuongtan: Unexpected CPU variant for x86: x86_64.
+01-01 12:12:48.829  2234  2234 W ds.nhocxuongtan: Known variants: atom, sandybridge, silvermont, kabylake, default
+01-01 12:12:49.373  2234  2234 W ziparchive: Unable to open '/data/app/~~JvdefQ7NKjt_hv91xxnmTg==/vn.tds.nhocxuongtan-wEiDpSDXOaRcV4lpbPaSBw==/base.dm': No such file or directory
+01-01 12:12:49.373  2234  2234 W ziparchive: Unable to open '/data/app/~~JvdefQ7NKjt_hv91xxnmTg==/vn.tds.nhocxuongtan-wEiDpSDXOaRcV4lpbPaSBw==/base.dm': No such file or directory
+01-01 12:12:49.592  2234  2234 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~JvdefQ7NKjt_hv91xxnmTg==/vn.tds.nhocxuongtan-wEiDpSDXOaRcV4lpbPaSBw==/base.apk. target_sdk_version=35, uses_libraries=, library_path=/data/app/~~JvdefQ7NKjt_hv91xxnmTg==/vn.tds.nhocxuongtan-wEiDpSDXOaRcV4lpbPaSBw==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/vn.tds.nhocxuongtan
+01-01 12:12:49.624  2234  2234 V GraphicsEnvironment: ANGLE Developer option for 'vn.tds.nhocxuongtan' set to: 'default'
+01-01 12:12:49.629  2234  2234 V GraphicsEnvironment: ANGLE GameManagerService for vn.tds.nhocxuongtan: false
+01-01 12:12:49.936   485   485 V GameManagerService_GamePackageConfiguration: No android.game_mode_config meta-data found for package vn.tds.nhocxuongtan
+01-01 12:12:49.938   485   485 I GameManagerService: Disabling downscale for vn.tds.nhocxuongtan
+01-01 12:12:50.189   989   989 D CarrierSvcBindHelper: onPackageAdded: vn.tds.nhocxuongtan
+01-01 12:12:50.449   485   485 V GameManagerService: Package configuration not found for vn.tds.nhocxuongtan
+01-01 12:12:50.787   989   989 D ImsResolver: maybeAddedImsService, packageName: vn.tds.nhocxuongtan
+01-01 12:12:50.900   485   506 D CoreBackPreview: Window{11dac70 u0 vn.tds.nhocxuongtan/vn.tds.nhocxuongtan.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c9787df, mPriority=0}
+01-01 12:12:51.849   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:12:51.849   960   960 D MediaPlayerList: Name of package changed: vn.tds.nhocxuongtan
+01-01 12:12:52.154   426   822 D MediaPlayerService: OMX service is not available
+01-01 12:12:52.469   960   960 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+01-01 12:12:53.376   485   512 W WindowManager: Force clearing freeze: ActivityRecord{89f5972 u0 vn.tds.nhocxuongtan/.MainActivity} t9}
+01-01 12:12:53.382   485   512 I WindowManager: Screen frozen for +909ms due to ActivityRecord{89f5972 u0 vn.tds.nhocxuongtan/.MainActivity} t9}
+01-01 12:12:53.500  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:12:53.500  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:12:53.508   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:12:53.508   960   960 D MediaPlayerList: Name of package changed: android
+01-01 12:12:53.639   485  1865 I WindowManager: finishDrawing of relaunch: Window{11dac70 u0 vn.tds.nhocxuongtan/vn.tds.nhocxuongtan.MainActivity} 2391ms
+01-01 12:12:53.855   960   960 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+01-01 12:12:53.905   960   960 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+01-01 12:12:53.946   960   960 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 1
+01-01 12:12:53.946   960   960 D MediaPlayerList: onActiveSessionsChanged: controller: com.google.android.googlequicksearchbox
+01-01 12:12:53.951   960   960 I MediaPlayerList: Adding wrapped media player: com.google.android.googlequicksearchbox at key: 1
+01-01 12:12:53.951   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:12:53.951   960   960 D MediaPlayerList: Name of package changed: com.android.systemui
+01-01 12:12:53.980  2234  2531 D SoundPool-JNI: android_media_callback: no weak ref, object released, ignoring callback
+01-01 12:12:53.982   485  2203 D CoreBackPreview: Window{11dac70 u0 vn.tds.nhocxuongtan/vn.tds.nhocxuongtan.MainActivity}: Setting back callback null
+01-01 12:12:53.982   485   507 W InputManager-JNI: Input channel object '11dac70 vn.tds.nhocxuongtan/vn.tds.nhocxuongtan.MainActivity (client)' was disposed without first being removed with the input manager!
+01-01 12:12:54.244  2234  2234 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:12:54.260   485  1631 D CoreBackPreview: Window{92b7900 u0 vn.tds.nhocxuongtan/vn.tds.nhocxuongtan.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@335ad3a, mPriority=0}
+01-01 12:12:54.505   426   449 D MediaPlayerService: OMX service is not available
+01-01 12:12:54.539   989   989 D CarrierSvcBindHelper: onPackageModified: vn.tds.nhocxuongtan
+01-01 12:12:54.681   989   989 D ImsResolver: maybeAddedImsService, packageName: vn.tds.nhocxuongtan
+01-01 12:12:54.872   960   960 I MediaPlayerList: init: Browsable Player list size is 0
+01-01 12:12:54.872   960   960 D MediaPlayerList: Initializing list of current media players
+01-01 12:12:54.944   960   960 D MediaPlayerList: Already have a controller for the player: com.google.android.googlequicksearchbox, updating instead
+01-01 12:12:54.944   960   960 I MediaPlayerList: Set active player to first default
+01-01 12:12:54.987   960   960 D MediaPlayerList: setActivePlayer(): setting player to com.google.android.googlequicksearchbox
+01-01 12:12:54.987   960   960 D MediaPlayerList: sendMediaUpdate
+01-01 12:12:54.987   960   960 I MediaPlayerList: sendMediaUpdate: Creating a one item queue for a player with no queue
+01-01 12:12:54.987   960   960 D MediaPlayerList: sendMediaUpdate state=PlaybackState {state=0, position=0, buffered position=0, speed=0.0, updated=47634, actions=2409991, custom actions=[Action:mName='Rewind 10 seconds, mIcon=2131234345, mExtras=null, Action:mName='Fast forward 30 second, mIcon=2131234125, mExtras=null, Action:mName='Skip to next episode, mIcon=2131234405, mExtras=null], active item id=-1, error=null}
+01-01 12:12:55.006  2234  2234 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:12:55.006  2234  2234 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:12:55.224   485  1632 W InputManager-JNI: Input channel object '705d515 Splash Screen vn.tds.nhocxuongtan (client)' was disposed without first being removed with the input manager!
+01-01 12:12:55.228   485  2203 D CoreBackPreview: Window{705d515 u0 Splash Screen vn.tds.nhocxuongtan EXITING}: Setting back callback null
+01-01 12:12:55.520   485   509 W ziparchive: Unable to open '/data/app/~~JvdefQ7NKjt_hv91xxnmTg==/vn.tds.nhocxuongtan-wEiDpSDXOaRcV4lpbPaSBw==/base.dm': No such file or directory
+01-01 12:12:55.533   485   509 I ActivityTaskManager: Displayed vn.tds.nhocxuongtan/.MainActivity: +6s912ms
+01-01 12:12:55.580  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.nhocxuongtan fieldId=-1 fieldName=null extras=null}, false)
+01-01 12:12:58.178   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:12:58.178   960   960 D MediaPlayerList: Name of package changed: com.google.android.youtube
+01-01 12:12:58.486   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:12:58.486   960   960 D MediaPlayerList: Name of package changed: com.google.android.googlequicksearchbox
+01-01 12:12:58.550   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:12:58.550   960   960 D MediaPlayerList: Name of package changed: com.google.android.as
+01-01 12:12:58.696   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:12:58.696   960   960 D MediaPlayerList: Name of package changed: com.google.android.apps.wellbeing
+01-01 12:12:59.495   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:12:59.495   960   960 D MediaPlayerList: Name of package changed: com.google.android.contacts
+01-01 12:13:01.146   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:01.157   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:13:01.160   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:01.161   960   960 D MediaPlayerList: Name of package changed: com.google.android.apps.youtube.music
+01-01 12:13:01.349   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:01.349   960   960 D MediaPlayerList: Name of package changed: com.google.android.inputmethod.latin
+01-01 12:13:03.698   485  1670 W BackupTransportManager: Package vn.tds.nhocxuongtan enabled setting: 0
+01-01 12:13:04.224   998  1085 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{vn.tds.nhocxuongtan/vn.tds.nhocxuongtan.MainActivity}
+01-01 12:13:10.531   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:10.531   960   960 D MediaPlayerList: Name of package changed: com.google.android.apps.messaging
+01-01 12:13:10.729   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:10.729   960   960 D MediaPlayerList: Name of package changed: com.google.android.gm
+01-01 12:13:10.761   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:10.761   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:13:22.570   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:22.570   960   960 D MediaPlayerList: Name of package changed: com.google.android.apps.messaging
+01-01 12:13:22.734  2234  2248 W ds.nhocxuongtan: Cleared Reference was only reachable from finalizer (only reported once)
+01-01 12:13:22.735  2234  2248 I ds.nhocxuongtan: Background concurrent copying GC freed 24091(1122KB) AllocSpace objects, 8(288KB) LOS objects, 49% free, 3033KB/6067KB, paused 55us,10us total 768.593ms
+01-01 12:13:23.137   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:23.137   960   960 D MediaPlayerList: Name of package changed: com.google.android.gm
+01-01 12:13:23.137   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:23.137   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:13:23.137   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:23.137   960   960 D MediaPlayerList: Name of package changed: com.google.android.cellbroadcastreceiver
+01-01 12:13:25.124  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:13:25.124  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:13:25.458   426  2699 D MediaPlayerService: OMX service is not available
+01-01 12:13:26.037   485  3619 E ActivityManager:   17% 2234/vn.tds.nhocxuongtan: 0.6% user + 16% kernel / faults: 648 minor 288 major
+01-01 12:13:29.145   960   960 W AudioMediaPlayerWrapper: The session was destroyed com.google.android.googlequicksearchbox
+01-01 12:13:29.155   960   960 D MediaPlayerList: sessionUpdatedCallback(): packageName: com.google.android.googlequicksearchbox
+01-01 12:13:29.265   960   960 D MediaPlayerList: sendMediaUpdate
+01-01 12:13:29.265   960   960 D MediaPlayerList: sendMediaUpdate state=null
+01-01 12:13:29.380   960   960 D MediaPlayerList: Removing media player com.google.android.googlequicksearchbox
+01-01 12:13:29.380   960   960 D MediaPlayerList: com.google.android.googlequicksearchbox doesn't have a browse service. Recycle player ID.
+01-01 12:13:29.382   960   960 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+01-01 12:13:34.477   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:34.477   960   960 D MediaPlayerList: Name of package changed: com.google.android.apps.messaging
+01-01 12:13:34.505   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:34.505   960   960 D MediaPlayerList: Name of package changed: com.google.android.gm
+01-01 12:13:34.522   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:34.522   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:13:34.562   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:34.562   960   960 D MediaPlayerList: Name of package changed: com.android.carrierdefaultapp
+01-01 12:13:34.580   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:34.580   960   960 D MediaPlayerList: Name of package changed: com.android.remoteprovisioner
+01-01 12:13:35.828   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:35.828   960   960 D MediaPlayerList: Name of package changed: com.google.android.partnersetup
+01-01 12:13:39.444   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:39.444   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:13:42.636   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:42.639   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:13:44.441  2234  2540 D SharedPreferencesImpl: Time required to fsync /data/user/0/vn.tds.nhocxuongtan/shared_prefs/save.xml: [<1: 0, <2: 0, <4: 1, <8: 1, <16: 1, <32: 3, <64: 3, <128: 3, <256: 0, <512: 1, <1024: 0, <2048: 0, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+01-01 12:13:46.908   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:46.909   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:13:50.631   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:50.631   960   960 D MediaPlayerList: Name of package changed: com.google.android.apps.messaging
+01-01 12:13:53.440   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:13:53.443   960   960 D MediaPlayerList: Name of package changed: com.google.android.googlequicksearchbox
+01-01 12:13:55.780  2234  2248 I ds.nhocxuongtan: Background young concurrent copying GC freed 33547(1170KB) AllocSpace objects, 34(1768KB) LOS objects, 47% free, 3168KB/6067KB, paused 286us,9us total 170.982ms
+01-01 12:14:00.358   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:00.379   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:14:01.780   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:01.780   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:14:06.409   485  1549 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity (has extras)} from uid 2000
+01-01 12:14:06.874  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:14:06.874  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:14:07.118   426   426 D MediaPlayerService: OMX service is not available
+01-01 12:14:10.367  3734  4432 I FontLog : Package vn.tds.nhocxuongtan has no metadata [CONTEXT service_id=132 ]
+01-01 12:14:12.460  1284  4453 I BlockstoreStorage: Clearing Blockstore Data for package vn.tds.nhocxuongtan [CONTEXT service_id=258 ]
+01-01 12:14:20.794   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:20.795   960   960 D MediaPlayerList: Name of package changed: com.google.android.settings.intelligence
+01-01 12:14:22.168  2234  2248 I ds.nhocxuongtan: Background young concurrent copying GC freed 30583(1019KB) AllocSpace objects, 36(1872KB) LOS objects, 49% free, 3070KB/6067KB, paused 42us,10us total 246.842ms
+01-01 12:14:22.344   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:22.344   960   960 D MediaPlayerList: Name of package changed: com.android.settings
+01-01 12:14:24.400   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:24.400   960   960 D MediaPlayerList: Name of package changed: com.google.android.googlequicksearchbox
+01-01 12:14:24.806   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:24.806   960   960 D MediaPlayerList: Name of package changed: com.google.android.gsf
+01-01 12:14:26.786   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:26.792   960   960 D MediaPlayerList: Name of package changed: com.google.android.apps.docs
+01-01 12:14:26.853   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:26.854   960   960 D MediaPlayerList: Name of package changed: com.android.traceur
+01-01 12:14:28.450   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:28.451   960   960 D MediaPlayerList: Name of package changed: com.google.android.youtube
+01-01 12:14:28.628   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:28.628   960   960 D MediaPlayerList: Name of package changed: com.android.vending
+01-01 12:14:28.646   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:28.647   960   960 D MediaPlayerList: Name of package changed: com.google.android.apps.maps
+01-01 12:14:30.529   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:30.529   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:14:33.684   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:33.684   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:14:35.672   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:35.672   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:14:37.244   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:37.244   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:14:39.149   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:39.149   960   960 D MediaPlayerList: Name of package changed: com.google.android.calendar
+01-01 12:14:42.064   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:42.064   960   960 D MediaPlayerList: Name of package changed: com.google.android.calendar
+01-01 12:14:45.473   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:45.473   960   960 D MediaPlayerList: Name of package changed: com.android.camera2
+01-01 12:14:45.529   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:45.529   960   960 D MediaPlayerList: Name of package changed: com.google.android.apps.docs
+01-01 12:14:49.676   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:49.676   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:14:50.125   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:50.125   960   960 D MediaPlayerList: Name of package changed: com.android.nfc
+01-01 12:14:50.941   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:50.942   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:14:52.006   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:52.006   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:14:52.013   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:52.013   960   960 D MediaPlayerList: Name of package changed: com.android.remoteprovisioner
+01-01 12:14:53.851   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:53.851   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:14:55.352   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:55.352   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:14:56.333   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:56.333   960   960 D MediaPlayerList: Name of package changed: com.google.android.apps.maps
+01-01 12:14:56.454   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:56.454   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:14:57.525   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:57.525   960   960 D MediaPlayerList: Name of package changed: com.google.android.apps.maps
+01-01 12:14:57.566   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:57.566   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:14:59.499   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:59.499   960   960 D MediaPlayerList: Name of package changed: com.google.android.apps.maps
+01-01 12:14:59.539   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:14:59.539   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:15:00.621   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:00.621   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:15:03.167   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:03.167   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:15:04.165   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:04.165   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:15:04.292   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:04.299   960   960 D MediaPlayerList: Name of package changed: com.google.android.apps.photos
+01-01 12:15:05.270   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:05.270   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:15:07.444   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:07.444   960   960 D MediaPlayerList: Name of package changed: com.google.android.apps.wellbeing
+01-01 12:15:07.681   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:07.696   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:15:08.579   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:08.579   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:15:09.853   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:09.853   960   960 D MediaPlayerList: Name of package changed: com.google.android.apps.wellbeing
+01-01 12:15:10.065   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:10.066   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:15:13.271   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:13.271   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:15:14.054   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:14.054   960   960 D MediaPlayerList: Name of package changed: com.google.android.gm
+01-01 12:15:14.075   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:14.075   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:15:15.206   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:15.206   960   960 D MediaPlayerList: Name of package changed: com.google.android.gm
+01-01 12:15:17.402  2234  2248 I ds.nhocxuongtan: Background young concurrent copying GC freed 33699(1142KB) AllocSpace objects, 34(1768KB) LOS objects, 49% free, 3093KB/6067KB, paused 47us,9us total 282.417ms
+01-01 12:15:20.508  2234  2540 D SharedPreferencesImpl: Time required to fsync /data/user/0/vn.tds.nhocxuongtan/shared_prefs/save.xml: [<1: 1, <2: 6, <4: 4, <8: 7, <16: 10, <32: 12, <64: 15, <128: 14, <256: 2, <512: 2, <1024: 0, <2048: 0, <4096: 0, <8192: 0, <16384: 0, >=16384: 0]
+01-01 12:15:20.549   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:20.550   960   960 D MediaPlayerList: Name of package changed: com.google.android.gm
+01-01 12:15:23.080   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:23.080   960   960 D MediaPlayerList: Name of package changed: com.google.android.googlequicksearchbox
+01-01 12:15:29.180   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:29.181   960   960 D MediaPlayerList: Name of package changed: com.google.android.permissioncontroller
+01-01 12:15:31.064   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:31.064   960   960 D MediaPlayerList: Name of package changed: com.google.android.settings.intelligence
+01-01 12:15:31.225   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:31.225   960   960 D MediaPlayerList: Name of package changed: com.google.android.settings.intelligence
+01-01 12:15:31.312   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:31.312   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:15:31.320   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:31.320   960   960 D MediaPlayerList: Name of package changed: com.google.android.projection.gearhead
+01-01 12:15:33.613   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:33.613   960   960 D MediaPlayerList: Name of package changed: com.google.android.setupwizard
+01-01 12:15:34.886   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:34.894   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:15:37.914   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:37.914   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:15:40.904   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:40.904   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:15:44.824  2234  2248 I ds.nhocxuongtan: Background young concurrent copying GC freed 33485(1175KB) AllocSpace objects, 34(1768KB) LOS objects, 48% free, 3118KB/6067KB, paused 20us,10us total 156.724ms
+01-01 12:15:55.101   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:15:55.101   960   960 D MediaPlayerList: Name of package changed: com.google.android.gm
+01-01 12:16:02.928   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:16:02.929   960   960 D MediaPlayerList: Name of package changed: com.google.android.googlequicksearchbox
+01-01 12:16:02.957  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:16:02.957  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:16:03.182   426  2652 D MediaPlayerService: OMX service is not available
+01-01 12:16:07.460   485  1633 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity (has extras)} from uid 2000
+01-01 12:16:07.609   426  3674 D MediaPlayerService: OMX service is not available
+01-01 12:16:08.585  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:16:08.585  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:16:08.823   426  3837 D MediaPlayerService: OMX service is not available
+01-01 12:16:08.922  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:16:08.922  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:16:08.985   426  3837 D MediaPlayerService: OMX service is not available
+01-01 12:16:09.057  2234  2234 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:16:10.877   763  6283 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:16:10.878   763  6283 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:16:15.526   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:16:15.526   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:16:17.222   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:16:17.222   960   960 D MediaPlayerList: Name of package changed: com.google.android.apps.messaging
+01-01 12:16:22.550  5218  5218 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:16:26.805  6438  6438 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:16:28.636  6471  6471 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:16:29.421  6492  6492 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:16:30.051  6514  6514 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:16:30.409  6535  6535 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:16:30.809  6553  6553 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:16:30.971  6570  6570 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:16:31.243  6587  6587 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:16:31.592  6604  6604 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:16:32.472  6621  6621 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:16:32.817  6642  6642 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:16:33.747  6660  6660 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:16:34.432  6680  6680 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:16:35.225  6699  6699 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:16:35.713  6716  6716 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:16:36.000  6733  6733 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:16:36.311  6751  6751 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:16:45.969  2234  2248 I ds.nhocxuongtan: Background young concurrent copying GC freed 34022(1108KB) AllocSpace objects, 34(1768KB) LOS objects, 48% free, 3154KB/6067KB, paused 70.472ms,9us total 198.726ms
+01-01 12:16:46.637   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:16:46.650   960   960 D MediaPlayerList: Name of package changed: com.google.android.as
+01-01 12:16:47.777   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:16:47.778   960   960 D MediaPlayerList: Name of package changed: com.google.android.as
+01-01 12:16:55.742   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:16:55.742   960   960 D MediaPlayerList: Name of package changed: com.google.android.settings.intelligence
+01-01 12:17:02.570  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:17:02.570  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:17:02.708   426   822 D MediaPlayerService: OMX service is not available
+01-01 12:17:12.982  2234  2248 I ds.nhocxuongtan: Background young concurrent copying GC freed 33517(1201KB) AllocSpace objects, 32(1664KB) LOS objects, 47% free, 3170KB/6067KB, paused 35us,7us total 125.958ms
+01-01 12:17:25.520  7116  7116 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:17:26.032  7134  7134 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:17:26.444  7151  7151 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:17:26.696  7169  7169 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:17:53.858  7283  7283 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:17:54.608  7303  7303 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:17:58.036   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:17:58.037   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:18:02.930  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:18:02.930  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:18:03.126   426   822 D MediaPlayerService: OMX service is not available
+01-01 12:18:03.230  2234  2234 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:18:04.164   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:18:04.164   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:18:17.226   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:18:17.226   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:18:18.679   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:18:18.687   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:18:19.813   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:18:19.814   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:18:24.889   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:18:24.889   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:18:28.000   485  2303 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity (has extras)} from uid 2000
+01-01 12:18:28.554  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:18:28.554  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:18:28.731   426  3674 D MediaPlayerService: OMX service is not available
+01-01 12:18:28.748  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:18:28.748  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:18:28.755   426  3674 D MediaPlayerService: OMX service is not available
+01-01 12:18:28.786  2234  2234 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:18:30.549   960   960 V MediaPlayerList: mPackageChangedBroadcastReceiver: action: android.intent.action.PACKAGE_CHANGED
+01-01 12:18:30.563   960   960 D MediaPlayerList: Name of package changed: com.google.android.gms
+01-01 12:19:13.606  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:19:13.606  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:19:13.692   426   449 D MediaPlayerService: OMX service is not available
+01-01 12:20:30.985  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:20:30.985  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:20:31.069   426   449 D MediaPlayerService: OMX service is not available
+01-01 12:20:34.724   485   834 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity (has extras)} from uid 2000
+01-01 12:20:34.946  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:20:34.946  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:20:34.998   426  2652 D MediaPlayerService: OMX service is not available
+01-01 12:20:35.003  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:20:35.003  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:20:35.007   426  2699 D MediaPlayerService: OMX service is not available
+01-01 12:20:35.031  2234  2234 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:20:57.971   485   834 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity (has extras)} from uid 2000
+01-01 12:20:58.075  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:20:58.075  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:20:58.184   426   822 D MediaPlayerService: OMX service is not available
+01-01 12:20:58.200  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:20:58.200  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:20:58.217   426  2699 D MediaPlayerService: OMX service is not available
+01-01 12:20:58.257  2234  2234 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:21:31.095   485  2172 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity (has extras)} from uid 2000
+01-01 12:21:31.248  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:21:31.248  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:21:31.324   426  2699 D MediaPlayerService: OMX service is not available
+01-01 12:21:31.336  2234  2234 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:21:31.336  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:21:31.336  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:21:31.346   426  2652 D MediaPlayerService: OMX service is not available
+01-01 12:21:31.360  2234  2234 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:21:31.360  2234  2234 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:22:15.400  8445  8467 I AndroidRuntime: VM exiting with result code 0, cleanup skipped.
+01-01 12:22:28.389   485  2115 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity (has extras)} from uid 2000
+01-01 12:22:28.519  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:22:28.519  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:22:28.598   426  2699 D MediaPlayerService: OMX service is not available
+01-01 12:22:28.641  2234  2234 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:22:44.701   960   960 V MediaPlayerList: onActiveSessionsChanged: number of controllers: 0
+01-01 12:22:56.926  2234  2248 I ds.nhocxuongtan: Background young concurrent copying GC freed 62984(2529KB) AllocSpace objects, 2(104KB) LOS objects, 44% free, 3357KB/6067KB, paused 70us,10us total 184.706ms
+01-01 12:22:57.372   485  1632 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity (has extras)} from uid 2000
+01-01 12:22:57.575  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:22:57.575  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:22:57.668   426  4885 D MediaPlayerService: OMX service is not available
+01-01 12:22:57.685  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:22:57.685  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:22:57.698   426   822 D MediaPlayerService: OMX service is not available
+01-01 12:22:57.738  2234  2234 W MediaPlayer: mediaplayer went away with unhandled events
+01-01 12:23:02.090  2234  2234 V MediaPlayer: resetDrmState:  mDrmInfo=null mDrmProvisioningThread=null mPrepareDrmInProgress=false mActiveDrmScheme=false
+01-01 12:23:02.092  2234  2234 V MediaPlayer: cleanDrmObj: mDrmObj=null mDrmSessionId=null
+01-01 12:23:05.052   485  2172 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=vn.tds.nhocxuongtan/.MainActivity} from uid 2000
+01-01 12:23:05.084   426  2699 D MediaPlayerService: OMX service is not available
+01-01 12:23:05.627   485   509 W ziparchive: Unable to open '/data/app/~~JvdefQ7NKjt_hv91xxnmTg==/vn.tds.nhocxuongtan-wEiDpSDXOaRcV4lpbPaSBw==/base.dm': No such file or directory
+01-01 12:23:05.786  1484  1484 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=vn.tds.nhocxuongtan fieldId=-1 fieldName=null extras=null}, false)
